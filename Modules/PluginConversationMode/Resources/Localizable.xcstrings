@@ -1,454 +1,874 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "Automation Level": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Automation Level"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Automation Level" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automation Level"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自动化级别"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动化级别"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自动化级别"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动化级别"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自动化级别"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动化级别"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自动化级别"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动化级别"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自動化レベル"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動化レベル"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "자동화 수준"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자동화 수준"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Automatisierungsstufe"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisierungsstufe"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Niveau d’automatisation"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niveau d’automatisation"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nivel de automatización"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nivel de automatización"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Livello di automazione"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nível de automação"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уровень автоматизации"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مستوى الأتمتة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otomasyon Seviyesi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatiseringsniveau"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poziom automatyzacji"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mức độ tự động hóa"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ระดับอัตโนมัติ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tingkat Otomatisasi"
           }
         }
       }
     },
-    "Autonomous": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Autonomous"
+    "Autonomous" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autonomous"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自主"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自主"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自主"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自主"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自主"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自主"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自主"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自主"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "自律型"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自律型"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "자율"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자율"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Autonom"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autonom"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Autonome"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autonome"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Autónomo"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autónomo"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autonomo"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autônomo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Автономный"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحكم الذاتي"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Özerk"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autonoom"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autonomiczny"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tự trị"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อัตโนมัติ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otonom"
           }
         }
       }
     },
-    "Autonomous Description": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Runs tools autonomously and keeps working toward the task"
+    "Autonomous Description" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Runs tools autonomously and keeps working toward the task"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可以自主执行工具，持续推进任务"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可以自主执行工具，持续推进任务"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可以自主執行工具，持續推進任務"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可以自主執行工具，持續推進任務"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可以自主執行工具，持續推進任務"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可以自主執行工具，持續推進任務"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可以自主執行工具，持續推進任務"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可以自主執行工具，持續推進任務"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ツールを自律的に実行し、タスクに向けて作業を続けます"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツールを自律的に実行し、タスクに向けて作業を続けます"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "도구를 자율적으로 실행하고 작업을 계속 진행합니다"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도구를 자율적으로 실행하고 작업을 계속 진행합니다"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Führt Werkzeuge autonom aus und arbeitet weiter an der Aufgabe"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Führt Werkzeuge autonom aus und arbeitet weiter an der Aufgabe"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Exécute les outils de façon autonome et poursuit la tâche"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exécute les outils de façon autonome et poursuit la tâche"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ejecuta herramientas de forma autónoma y sigue trabajando en la tarea"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ejecuta herramientas de forma autónoma y sigue trabajando en la tarea"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esegue gli strumenti in modo autonomo e continua a lavorare per raggiungere l'attività"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Executa ferramentas de forma autônoma e continua trabalhando na tarefa"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запускает инструменты автономно и продолжает работать над выполнением задачи."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يقوم بتشغيل الأدوات بشكل مستقل ويستمر في العمل نحو المهمة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Araçları bağımsız olarak çalıştırır ve göreve doğru çalışmaya devam eder"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voert tools autonoom uit en blijft naar de taak toe werken"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uruchamia narzędzia autonomicznie i kontynuuje pracę nad zadaniem"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chạy các công cụ một cách tự động và tiếp tục hoàn thành nhiệm vụ"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รันเครื่องมือโดยอัตโนมัติและทำงานต่อไป"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menjalankan alat secara mandiri dan terus mengerjakan tugas"
           }
         }
       }
     },
-    "Build": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Build"
+    "Build" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Build"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "构建"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "构建"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "構建"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "構建"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "構建"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "構建"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "構建"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "構建"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ビルド"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ビルド"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "빌드"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "빌드"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Build"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Build"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Compilation"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compilation"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Compilación"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compilación"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Costruisci"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Construir"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Построить"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بناء"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yapı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bouw"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buduj"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "xây dựng"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สร้าง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Membangun"
           }
         }
       }
     },
-    "Build Description": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Runs tools; high-risk actions require confirmation"
+    "Build Description" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Runs tools; high-risk actions require confirmation"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可以执行工具，高风险需要确认"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可以执行工具，高风险需要确认"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可以執行工具，高風險需要確認"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可以執行工具，高風險需要確認"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可以執行工具，高風險需要確認"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可以執行工具，高風險需要確認"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可以執行工具，高風險需要確認"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可以執行工具，高風險需要確認"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ツールを実行します。高リスクな操作には確認が必要です"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツールを実行します。高リスクな操作には確認が必要です"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "도구를 실행합니다. 고위험 작업은 확인이 필요합니다"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도구를 실행합니다. 고위험 작업은 확인이 필요합니다"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Führt Werkzeuge aus; riskante Aktionen erfordern eine Bestätigung"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Führt Werkzeuge aus; riskante Aktionen erfordern eine Bestätigung"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Exécute les outils ; les actions à haut risque nécessitent une confirmation"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exécute les outils ; les actions à haut risque nécessitent une confirmation"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ejecuta herramientas; las acciones de alto riesgo requieren confirmación"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ejecuta herramientas; las acciones de alto riesgo requieren confirmación"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esegue strumenti; le azioni ad alto rischio richiedono conferma"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Executa ferramentas; ações de alto risco requerem confirmação"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запускает инструменты; действия с высоким риском требуют подтверждения"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تشغيل الأدوات؛ تتطلب الإجراءات عالية المخاطر تأكيدًا"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Araçları çalıştırır; yüksek riskli eylemler onay gerektirir"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voert gereedschappen uit; acties met een hoog risico vereisen bevestiging"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uruchamia narzędzia; działania wysokiego ryzyka wymagają potwierdzenia"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chạy các công cụ; hành động có rủi ro cao cần được xác nhận"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เรียกใช้เครื่องมือ การดำเนินการที่มีความเสี่ยงสูงต้องได้รับการยืนยัน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menjalankan alat; tindakan berisiko tinggi memerlukan konfirmasi"
           }
         }
       }
     },
-    "Chat": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chat"
+    "Chat" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chat"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "对话"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "对话"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "對話"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "對話"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "對話"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "對話"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "對話"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "對話"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "チャット"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チャット"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "채팅"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "채팅"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chat"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chat"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Discussion"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Discussion"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chat"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chat"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chatta"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bate-papo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чат"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الدردشة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sohbet"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chatten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Czat"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trò chuyện"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แชท"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obrolan"
           }
         }
       }
     },
-    "Chat Description": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Conversation only; does not run any tools"
+    "Chat Description" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conversation only; does not run any tools"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "只进行对话，不执行任何工具"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "只进行对话，不执行任何工具"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "只進行對話，不執行任何工具"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "只進行對話，不執行任何工具"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "只進行對話，不執行任何工具"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "只進行對話，不執行任何工具"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "只進行對話，不執行任何工具"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "只進行對話，不執行任何工具"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "会話のみ。ツールは実行しません"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "会話のみ。ツールは実行しません"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "대화만 수행하며 도구를 실행하지 않습니다"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "대화만 수행하며 도구를 실행하지 않습니다"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nur Unterhaltung; es werden keine Werkzeuge ausgeführt"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur Unterhaltung; es werden keine Werkzeuge ausgeführt"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Conversation uniquement ; aucun outil n’est exécuté"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conversation uniquement ; aucun outil n’est exécuté"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Solo conversación; no ejecuta ninguna herramienta"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solo conversación; no ejecuta ninguna herramienta"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solo conversazione; non esegue alcuno strumento"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apenas conversa; não executa nenhuma ferramenta"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Только разговор; не запускает никаких инструментов"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المحادثة فقط؛ لا يتم تشغيل أي أدوات"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yalnızca konuşma; herhangi bir aracı çalıştırmaz"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alleen gesprek; voert geen gereedschap uit"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tylko rozmowa; nie obsługuje żadnych narzędzi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chỉ trò chuyện; không chạy bất kỳ công cụ nào"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การสนทนาเท่านั้น ไม่ได้ใช้เครื่องมือใดๆ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hanya percakapan; tidak menjalankan alat apa pun"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }
