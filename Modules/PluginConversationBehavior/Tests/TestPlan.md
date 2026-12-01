@@ -7,7 +7,7 @@ PluginConversationBehavior 提供 Chat 会话行为类插件：会话语言（Re
 并在合适的时机向会话时间线追加只读的界面事件。
 
 平台: macOS 14+, iOS 17+
-测试文件: 1 个，用例总数: 9
+测试文件: 2 个，用例总数: 13
 
 核心组件（源码目录）:
 - `ConversationLanguagePlugin` / `ConversationReasoningPlugin`
@@ -34,8 +34,14 @@ PluginConversationBehavior 提供 Chat 会话行为类插件：会话语言（Re
   `MessageTimelineEvent.isTimelineEvent` 必须识别它、永不回流 LLM 上下文（**#1325**）。
 - **Recorder guards**（6 条）：由 `recorderRecordsMidConversationChange`、
   `recorderSkipsUnchangedValue`、`recorderSkipsWithoutSelectedConversation`、
-  `recorderSkipsBeforeFirstUserMessage`、`recorderRecordsOffTransitions` 锁定——
+  `recorderSkipsBeforeFirstUserMessage`、`recorderRecordsOffTransitions`、
+  `recorderWithoutMessageManagerDoesNothing` 锁定——
   只有「真实会话 + 首个用户消息之后 + 值确实变化」才写一条事件。
+- **Apply integration**（4 条）：由 `midConversationChangeWritesExactlyOneEvent`、
+  `newChatChangeWritesNothing`、`unchangedSelectionWritesNothing`、
+  `forkedConversationChangeStaysInFork` 锁定——从真实按钮入口 `apply(_:)` 出发，
+  写偏好与写时间线两步必须串起来：一次调档恰好一条事件且 from/to 是真实前后值，
+  New Chat 只有全局默认没有时间线，fork 新会话调档不污染源会话。
 
 ## 测试用例清单
 
@@ -51,26 +57,31 @@ PluginConversationBehavior 提供 Chat 会话行为类插件：会话语言（Re
 | 8 | Recorder guards | 开启与关闭两个方向都记录 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `recorderRecordsOffTransitions` |
 | 9 | Recorder guards | 消息管理器缺席时静默跳过，不影响偏好写入 | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `recorderWithoutMessageManagerDoesNothing` |
 
-> 说明：全部 **9 条场景**已在本包 `swift test` 中实跑通过。
+| 10 | Apply integration | 会话中途调档：恰好写一条事件，from/to 取自切换前后 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `midConversationChangeWritesExactlyOneEvent` |
+| 11 | Apply integration | New Chat 调档只改全局默认，不写时间线 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `newChatChangeWritesNothing` |
+| 12 | Apply integration | 重选同档位不写事件 | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `unchangedSelectionWritesNothing` |
+| 13 | Apply integration | fork 出的新会话调档只写进新会话，源会话不受影响 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `forkedConversationChangeStaysInFork` |
+
+> 说明：全部 **13 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
 - P0: 已覆盖 1 / 1
-- P1: 已覆盖 7 / 7
-- P2: 已覆盖 1 / 1
-- **合计: 9 / 9**（仅表示清单场景，非源码覆盖率）
+- P1: 已覆盖 10 / 10
+- P2: 已覆盖 2 / 2
+- **合计: 13 / 13**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
 - **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（1 条）
-- **P1**: 其余功能性用例（7 条）
-- **P2**: 稳定常量、占位、文案、空集合等边界用例（1 条）
+- **P1**: 其余功能性用例（10 条）
+- **P2**: 稳定常量、占位、文案、空集合等边界用例（2 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 9 条用例位于 `Tests/PluginConversationBehaviorTests/`，需在目标平台执行 `swift test`
+- 13 条用例位于 `Tests/PluginConversationBehaviorTests/`，需在目标平台执行 `swift test`
 - 本地化用例通过注入的 `resolve` 闭包验证，不依赖编译产物中的 `.lproj`
 
 ## 测试执行
