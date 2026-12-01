@@ -316,6 +316,7 @@ let package = Package(
                 .product(name: "ProviderLLMManager", package: "LumiProviderLLMManager"),
                 .product(name: "ProviderToast", package: "LumiProviders"),
                 .product(name: "ProviderAgentLoop", package: "LumiProviderAgentLoop"),
+                .product(name: "ProviderMessage", package: "LumiProviderMessage"),
             ],
             path: "Modules/PluginConversationBehavior/Sources/PluginConversationBehavior",
             resources: [.process("../../Resources/Localizable.xcstrings")]
@@ -440,6 +441,15 @@ let package = Package(
                 .process("../../Resources/Localizable.xcstrings"),
                 .copy("../../Resources/BuiltinSkills"),
             ]
+        ),
+        .testTarget(
+            name: "PluginConversationBehaviorTests",
+            dependencies: [
+                "PluginConversationBehavior",
+                .product(name: "ProviderMessage", package: "LumiProviderMessage"),
+                .product(name: "ProviderConversation", package: "LumiProviders"),
+            ],
+            path: "Modules/PluginConversationBehavior/Tests/PluginConversationBehaviorTests"
         ),
         .testTarget(
             name: "PluginConversationInputTests",
