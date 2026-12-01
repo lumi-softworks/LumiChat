@@ -271,17 +271,12 @@ struct ModelSearchRow: View {
             }
 
             if let editAction {
-                Button(action: editAction) {
-                    Image(systemName: "square.and.pencil")
-                        .font(.system(size: 13, weight: .medium))
-                        .foregroundColor(theme.textTertiary)
-                        .frame(width: 28, height: 28)
-                        .contentShape(Rectangle())
-                }
-                .buttonStyle(.plain)
-                .help(pluginLocalization.string("Edit Models"))
-                .accessibilityLabel(pluginLocalization.string("Edit Models"))
-                .accessibilityIdentifier("lumi.model-selector.edit-models")
+                // 与工具栏设置按钮同款图标按钮（LumiUI `AppIconButton`），
+                // 不再自绘 28×28 的图标命中区。
+                AppIconButton(systemImage: "square.and.pencil", action: editAction)
+                    .help(pluginLocalization.string("Edit Models"))
+                    .accessibilityLabel(pluginLocalization.string("Edit Models"))
+                    .accessibilityIdentifier("lumi.model-selector.edit-models")
             }
         }
         // 行高锁死为搜索框高度：只剩刷新按钮时按钮本身比搜索框矮，
