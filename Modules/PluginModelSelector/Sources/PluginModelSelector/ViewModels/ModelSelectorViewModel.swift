@@ -1,6 +1,7 @@
 import Combine
 import Foundation
 import KitLLM
+import KitUserModels
 import ProviderLLMManager
 
 /// 模型选择器唯一的数据来源与交互入口。
@@ -221,6 +222,91 @@ final class ModelSelectorViewModel: ObservableObject {
 
     func isMoreFrequentlyUsed(_ lhs: String, than rhs: String) -> Bool {
         usageStore.isMoreFrequentlyUsed(lhs, than: rhs)
+    }
+
+    // MARK: - User-defined model list
+
+    /// 指定供应商是否开放用户自定义模型列表。
+    func canEditModels(providerID: String) -> Bool {
+        box.manager.provider(id: providerID) is any UserModelListProviding
+    }
+
+    /// 指定供应商的用户自定义模型 id 集合。
+    func userDefinedModelIDs(for providerID: String) -> Set<String> {
+        userModelEditor(for: providerID)?.userDefinedModelIDs ?? []
+    }
+
+    /// 指定供应商的用户自定义模型列表。
+    func userDefinedModels(for providerID: String) -> [LLMModelInfo] {
+        userModelEditor(for: providerID)?.userDefinedModels ?? []
+    }
+
+    /// 新增 / 覆盖一个用户模型并广播刷新，弹窗与设置页即时更新。
+    func addUserModel(providerID: String, model: LLMModelInfo) {
+        guard let editor = userModelEditor(for: providerID) else { return }
+        do {
+            try editor.addUserModel(model)
+            notifyUserModelsChanged(providerID: providerID)
+            toastCapability.notify(
+                pluginLocalization.string("Model added"),
+                detail: model.displayName,
+                style: .success
+            )
+        } catch {
+            toastCapability.notify(
+                pluginLocalization.string("Edit failed"),
+                detail: error.localizedDescription,
+                style: .error
+            )
+        }
+    }
+
+    /// 删除一个用户模型并广播刷新。
+    func removeUserModel(providerID: String, id: String) {
+        guard let editor = userModelEditor(for: providerID) else { return }
+        do {
+            try editor.removeUserModel(id: id)
+            notifyUserModelsChanged(providerID: providerID)
+            toastCapability.notify(
+                pluginLocalization.string("Model removed"),
+                detail: id,
+                style: .success
+            )
+        } catch {
+            toastCapability.notify(
+                pluginLocalization.string("Edit failed"),
+                detail: error.localizedDescription,
+                style: .error
+            )
+        }
+    }
+
+    /// 清空用户模型，回到供应商内置清单。
+    func resetUserModels(providerID: String) {
+        guard let editor = userModelEditor(for: providerID) else { return }
+        do {
+            try editor.resetUserModels()
+            notifyUserModelsChanged(providerID: providerID)
+            toastCapability.notify(
+                pluginLocalization.string("Models reset"),
+                detail: providerInfo(id: providerID)?.displayName ?? providerID,
+                style: .success
+            )
+        } catch {
+            toastCapability.notify(
+                pluginLocalization.string("Edit failed"),
+                detail: error.localizedDescription,
+                style: .error
+            )
+        }
+    }
+
+    private func userModelEditor(for providerID: String) -> (any UserModelListProviding)? {
+        box.manager.provider(id: providerID) as? any UserModelListProviding
+    }
+
+    private func notifyUserModelsChanged(providerID: String) {
+        box.manager.notifyModelsRefreshed(providerID: providerID)
     }
 
     // MARK: - Remote model refresh
