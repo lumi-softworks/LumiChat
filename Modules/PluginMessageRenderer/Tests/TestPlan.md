@@ -2,10 +2,10 @@
 
 ## 包概述
 
-PluginMessageRenderer 的实现包，包含 14 个主要类型；当前测试覆盖 335 条用例。
+PluginMessageRenderer 的实现包，包含 14 个主要类型；当前测试覆盖 339 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 33 个，用例总数: 335
+测试文件: 34 个，用例总数: 339
 
 核心组件（源码目录）:
 - `Capabilities/`
@@ -49,7 +49,7 @@ PluginMessageRenderer 的实现包，包含 14 个主要类型；当前测试覆
 - **ChatGPTMessageRouting**（8 条）：由 `rendererSelectionIsUnchangedByVerbosity`、`preferredRendererIDWins`、`assistantUsesChatGPTViewForV5` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **ChatGPTReasoningView**（7 条）：由 `emptyTextDoesNotRender`、`summaryIsLastNonEmptyLine`、`durationRequiresRealField` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **ChatGPTRendererAccessibility**（7 条）：由 `reducedMotionDisablesFade`、`reducedMotionDisablesShiftAndShimmer`、`globallyDisabledAnimationsAlsoOff` 等用例锁定；改动该模块时优先跑对应测试文件。
-- **ChatGPTTimelineMarker**（8 条）：由 `rendersWithContentOrMetadata`、`doesNotRenderEmptyShell`、`modelSwitchUsesRealModelName` 等用例锁定；改动该模块时优先跑对应测试文件。
+- **ChatGPTTimelineMarker**（9 条）：由 `rendersWithContentOrMetadata`、`doesNotRenderEmptyShell`、`modelSwitchUsesRealModelName` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **ChatGPTToolWorkHistoryView**（11 条）：由 `singleToolDoesNotGroup`、`multipleGroupableToolsGroup`、`mixedFamilyDoesNotGroup` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **ChatGPTUserMessageView**（8 条）：由 `routesOnlyChatGPTVerbosity`、`bubbleWidthHugsShortTextAndConstrainsLongText`、`longURLWrapsWithoutLegacyCollapse` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **MessageContextMenuStop**（15 条）：由 `canStopWhileRunning`、`canStopWhileSuspended`、`cannotStopWhenNoActiveTurn` 等用例锁定；改动该模块时优先跑对应测试文件。
@@ -58,6 +58,7 @@ PluginMessageRenderer 的实现包，包含 14 个主要类型；当前测试覆
 - **MessageImageBodyDecoding**（7 条）：由 `legacyAssistantBodyDecodesOnce`、`zcodeAssistantBodyDecodesOnce`、`toolResultWithEmptyTextDecodesOnce` 等用例锁定；改动助手正文或工具结果 body 的图片分支时优先跑对应测试文件。
 - **MessageRendererPlugin**（15 条）：由 `assistantContentVerbosity`、`v1DoesNotUseCustomToolRenderers`、`formatsToolCallArguments` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **ModelSwitchSummary**（9 条）：由 `sameModelAcrossProvidersKeepsProviders`、`labelsPrefixProvidersOnlyWhenDisambiguating`、`differentModelsStayCompact` 等用例锁定；改动该模块时优先跑对应测试文件。
+- **ReasoningEffortChangedPresentation**（3 条）：由 `iconFollowsTargetEffort`、`offAndUnknownFallBackToBrain`、`displayTextUsesPersistedSummary` 锁定；推理强度切换时间线（#1325）的图标按目标档位映射，关闭/脏数据回退 `brain.head.profile`，文案使用写入时持久化的本地化摘要。
 - **RetryTurnButton**（6 条）：由 `retryableWhenTurnMatches`、`notRetryableAfterTurnSuperseded`、`notRetryableWithoutTurnID` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **ToolApprovalAfterConversationSwitch**（5 条）：由 `approvalCardDoesNotReappearAfterSwitchingBack`、`approvalCardDoesNotReappearAfterRejecting`、`cacheDoesNotResurrectAwaitingUserResponseResult` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **ToolApprovalCancellation**（9 条）：由 `cancelledTurnClearsPendingApproval`、`terminalEventsClearPendingApproval`、`staleTerminalEventKeepsNewerTurnApproval` 等用例锁定；改动该模块时优先跑对应测试文件。
@@ -417,26 +418,31 @@ PluginMessageRenderer 的实现包，包含 14 个主要类型；当前测试覆
 | 334 | ToolCallArgumentsFormatting | 同一 id 覆盖写入不重复占用淘汰名额 | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `replacingEntryDoesNotGrowOrder` |
 | 335 | ToolCallArgumentsFormatting | body 求值不解析也不序列化参数（回归 #1186） | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `bodyDoesNotFormatArguments` |
 
-> 说明：全部 **311 条场景**已在本包 `swift test` 中实跑通过。
+| 336 | ChatGPTTimelineMarker | 推理强度切换按目标档位取图标，关闭时回退大脑轮廓（#1325） | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `reasoningEffortIconFollowsTarget` |
+| 337 | ReasoningEffortChangedPresentation | 图标按目标档位取 ReasoningEffort 的图标（#1325） | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `iconFollowsTargetEffort` |
+| 338 | ReasoningEffortChangedPresentation | 关闭与未知档位回退到大脑轮廓（#1325） | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `offAndUnknownFallBackToBrain` |
+| 339 | ReasoningEffortChangedPresentation | 正文使用写入时已本地化的摘要（#1325） | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `displayTextUsesPersistedSummary` |
+
+> 说明：全部 **339 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
 - P0: 已覆盖 53 / 53
-- P1: 已覆盖 239 / 239
-- P2: 已覆盖 43 / 43
-- **合计: 335 / 335**（仅表示清单场景，非源码覆盖率）
+- P1: 已覆盖 242 / 242
+- P2: 已覆盖 44 / 44
+- **合计: 339 / 339**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
 - **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（53 条）
-- **P1**: 其余功能性用例（239 条）
-- **P2**: 稳定常量、占位、文案、空集合等边界用例（43 条）
+- **P1**: 其余功能性用例（242 条）
+- **P2**: 稳定常量、占位、文案、空集合等边界用例（44 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 335 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 339 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 

@@ -30,6 +30,7 @@ enum CoreMessageRenderer {
         "core-agent-loop-retry",
         "core-goal-task-continuation",
         "core-model-switched",
+        "core-reasoning-effort-changed",
         "core-status-message",
         "core-error-message",
         "core-tool-message",

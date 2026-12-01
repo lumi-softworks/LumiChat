@@ -144,6 +144,8 @@ struct ZCodeTimelineMarkerView: View {
         case "agent-loop-retry": return "arrow.clockwise"
         case "goal-task-continuation": return "flag"
         case "model-switched": return "arrow.left.arrow.right"
+        case MessageTimelineEvent.reasoningEffortChangedRenderKind:
+            return ReasoningEffortChangedPresentation.iconName(for: message)
         default: return "info.circle"
         }
     }
