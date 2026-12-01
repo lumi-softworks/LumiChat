@@ -235,8 +235,6 @@ struct ModelListView: View {
 ///
 /// 高度与内边距必须与 `ProviderSearchRow` 一致，否则左右两栏的分割线无法对齐。
 struct ModelSearchRow: View {
-    @LumiTheme private var theme
-
     @Binding var text: String
     /// 是否展示搜索框；为 `false` 时只保留右侧刷新按钮。
     var showsSearchBar: Bool
@@ -257,22 +255,13 @@ struct ModelSearchRow: View {
             }
 
             if let refreshAction {
-                Button(action: refreshAction) {
-                    Image(systemName: "arrow.clockwise")
-                        .font(.system(size: 13, weight: .medium))
-                        .foregroundColor(theme.textTertiary)
-                        .frame(width: 28, height: 28)
-                        .contentShape(Rectangle())
-                }
-                .buttonStyle(.plain)
-                .help(pluginLocalization.string("Refresh Models"))
-                .accessibilityLabel(pluginLocalization.string("Refresh Models"))
-                .accessibilityIdentifier("lumi.model-selector.refresh")
+                AppIconButton(systemImage: "arrow.clockwise", action: refreshAction)
+                    .help(pluginLocalization.string("Refresh Models"))
+                    .accessibilityLabel(pluginLocalization.string("Refresh Models"))
+                    .accessibilityIdentifier("lumi.model-selector.refresh")
             }
 
             if let editAction {
-                // 与工具栏设置按钮同款图标按钮（LumiUI `AppIconButton`），
-                // 不再自绘 28×28 的图标命中区。
                 AppIconButton(systemImage: "square.and.pencil", action: editAction)
                     .help(pluginLocalization.string("Edit Models"))
                     .accessibilityLabel(pluginLocalization.string("Edit Models"))
