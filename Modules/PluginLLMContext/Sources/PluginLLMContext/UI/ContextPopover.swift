@@ -209,10 +209,19 @@ struct ContextPopover: View {
             return String(localized: "Compaction summaries", defaultValue: "压缩摘要", bundle: .module)
         case .title:
             return String(localized: "Conversation titles", defaultValue: "对话标题", bundle: .module)
+        case .microcompaction:
+            return String(localized: "Microcompaction", defaultValue: "微压缩", bundle: .module)
         }
     }
 
     private func auxiliarySpentText(_ overhead: LLMAuxiliaryOverhead) -> String {
+        // 微压缩不调用模型，没有花费；展示清理掉的 token 量。
+        if overhead.purpose == .microcompaction {
+            return String(
+                format: String(localized: "%@ tokens cleared", defaultValue: "清理 %@", bundle: .module),
+                (overhead.clearedTokens ?? 0).formattedTokensShort
+            )
+        }
         guard let spent = overhead.spentTokens else {
             return String(localized: "Usage unavailable", defaultValue: "用量不可用", bundle: .module)
         }

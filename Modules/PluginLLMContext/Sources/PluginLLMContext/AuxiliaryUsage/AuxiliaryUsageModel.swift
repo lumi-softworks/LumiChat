@@ -17,6 +17,10 @@ final class AuxiliaryUsageModel {
     var isEstimated: Bool
     var date: Date
     var sourceLastMessageID: UUID?
+    /// 微压缩清理的工具输出 token 数；其他用途为 nil。
+    var clearedTokenCount: Int? = nil
+    /// 微压缩是否避免了本轮 LLM 压缩。
+    var avoidedCompaction: Bool = false
     var schemaVersion: Int
 
     init(
@@ -33,6 +37,8 @@ final class AuxiliaryUsageModel {
         isEstimated: Bool,
         date: Date,
         sourceLastMessageID: UUID?,
+        clearedTokenCount: Int? = nil,
+        avoidedCompaction: Bool = false,
         schemaVersion: Int = 1
     ) {
         self.id = id
@@ -48,6 +54,8 @@ final class AuxiliaryUsageModel {
         self.isEstimated = isEstimated
         self.date = date
         self.sourceLastMessageID = sourceLastMessageID
+        self.clearedTokenCount = clearedTokenCount
+        self.avoidedCompaction = avoidedCompaction
         self.schemaVersion = schemaVersion
     }
 }

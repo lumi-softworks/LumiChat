@@ -53,7 +53,7 @@ let package = Package(
         .package(url: "https://github.com/lumi-softworks/LumiProviderMessageSender.git", from: "1.0.1"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderMessageStreaming.git", from: "1.0.0"),
         .package(url: "https://github.com/lumi-softworks/LumiKitAgentTool.git", from: "1.0.5"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviderLLMContext.git", from: "1.0.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviderLLMContext.git", from: "1.1.0"),
     ],
     targets: [
         .target(
@@ -540,6 +540,17 @@ let package = Package(
                 .product(name: "ProviderLLMManager", package: "LumiProviderLLMManager"),
             ],
             path: "Modules/PluginLLMProviderOpenAI/Tests/PluginLLMProviderOpenAITests"
+        ),
+        .testTarget(
+            name: "PluginLLMContextTests",
+            dependencies: [
+                "PluginLLMContext",
+                .product(name: "ProviderLLMContext", package: "LumiProviderLLMContext"),
+                .product(name: "ProviderConversation", package: "LumiProviders"),
+                .product(name: "ProviderLLMManager", package: "LumiProviderLLMManager"),
+                .product(name: "ProviderMessage", package: "LumiProviderMessage"),
+            ],
+            path: "Modules/PluginLLMContext/Tests/PluginLLMContextTests"
         ),
     ]
 )

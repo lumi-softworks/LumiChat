@@ -163,6 +163,10 @@ final class LLMContextProvider: LLMContextProviding, SuperLog {
     /// O(1) 命中即可返回，不必每次都在 MainActor 同步全量读取会话（#1256）。
     /// 首次遇到某个 source ID 时仍做一次异步权威快照核对，保住跨重启的去重保护。
     private var recordedCompactionSourceIDs: [UUID: Set<UUID>] = [:]
+    /// 每会话已记录微压缩账本的源历史末条消息 ID。
+    ///
+    /// 同一段历史会在预热、发送、重试中被反复微压缩；结果相同，账本只记一次。
+    private var recordedMicrocompactionSourceIDs: [UUID: Set<UUID>] = [:]
     /// 每会话的块加载状态。
     ///
     /// - Important: 不能只用「已加载」布尔标记 —— `loadBlocksIfNeeded`
@@ -235,6 +239,7 @@ final class LLMContextProvider: LLMContextProviding, SuperLog {
         blocks.removeValue(forKey: conversationID)
         compactionMeta.removeValue(forKey: conversationID)
         recordedCompactionSourceIDs.removeValue(forKey: conversationID)
+        recordedMicrocompactionSourceIDs.removeValue(forKey: conversationID)
         blockLoadStates.removeValue(forKey: conversationID)
         lastPreparationRequests.removeValue(forKey: conversationID)
         forcedCompactionIDs.remove(conversationID)
@@ -256,9 +261,6 @@ final class LLMContextProvider: LLMContextProviding, SuperLog {
         }
         let history = await llmHistory(for: request.conversationID)
         let key = calibrationKey(for: request)
-        // 本地完整历史的估算只用于判断"是否必须压缩"，它不是模型实际收到的内容。
-        // 压缩不会删除本地消息，所以这个值只会单调增长。
-        let localEstimate = calibratedEstimate(of: history, key: key)
         let limit = request.budget.inputTokenLimit
         let softLimit = max(Int(Double(limit) * Self.softThresholdRatio), 1_024)
         let hardLimit = max(Int(Double(limit) * Self.hardThresholdRatio), softLimit + 1)
@@ -269,6 +271,31 @@ final class LLMContextProvider: LLMContextProviding, SuperLog {
 
         guard !history.isEmpty else {
             return result(messages: history, estimate: 0, request: request)
+        }
+
+        // 零成本微压缩先于 LLM 压缩：只在缓存冷却或压缩临界区改写前缀，
+        // 尽力把用量压回硬阈值以内，省掉一次真正的摘要调用（#1322）。
+        let localHistoryEstimate = calibratedEstimate(of: history, key: key)
+        let microcompaction = Microcompaction.apply(
+            to: history,
+            estimatedTokens: localHistoryEstimate,
+            hardLimit: hardLimit,
+            lastActivity: history.last?.createdAt,
+            now: Date()
+        )
+        let workingHistory = microcompaction?.messages ?? history
+        let localEstimate = microcompaction.map {
+            calibratedEstimate(of: $0.messages, key: key)
+        } ?? localHistoryEstimate
+        if let microcompaction, request.mode != .prewarm, let sourceLastMessageID = history.last?.id {
+            await recordMicrocompactionIfNeeded(
+                microcompaction,
+                originalEstimate: localHistoryEstimate,
+                compactedEstimate: localEstimate,
+                hardLimit: hardLimit,
+                sourceLastMessageID: sourceLastMessageID,
+                request: request
+            )
         }
 
         if localEstimate >= softLimit || isEmergency || unknownWindowPrewarm {
@@ -290,7 +317,7 @@ final class LLMContextProvider: LLMContextProviding, SuperLog {
             compactionReason = .hardThreshold
         }
         if shouldUseCompactedContext,
-           let compacted = compactedHistory(history, request: request),
+           let compacted = compactedHistory(workingHistory, request: request),
            !compacted.tailTruncated {
             let compactedEstimate = calibratedEstimate(of: compacted.messages, key: key)
             if compactedEstimate <= limit,
@@ -311,12 +338,12 @@ final class LLMContextProvider: LLMContextProviding, SuperLog {
         }
 
         if localEstimate < hardLimit, !isEmergency {
-            return result(messages: history, estimate: localEstimate, request: request)
+            return result(messages: workingHistory, estimate: localEstimate, request: request)
         }
 
         // 硬阈值前等待已有预热任务，或立即执行一次折叠。
         await ensureCompaction(for: request)
-        if let compacted = compactedHistory(history, request: request) {
+        if let compacted = compactedHistory(workingHistory, request: request) {
             let compactedEstimate = calibratedEstimate(of: compacted.messages, key: key)
             if compactedEstimate <= limit, compactedEstimate < localEstimate {
                 await recordActualCompactionIfNeeded(
@@ -335,7 +362,7 @@ final class LLMContextProvider: LLMContextProviding, SuperLog {
         }
 
         let fallback = deterministicFallback(
-            history,
+            workingHistory,
             budget: request.budget,
             calibrationFactor: calibrationFactors[key] ?? 1
         )
@@ -472,6 +499,7 @@ final class LLMContextProvider: LLMContextProviding, SuperLog {
         blocks.removeAll()
         compactionMeta.removeAll()
         recordedCompactionSourceIDs.removeAll()
+        recordedMicrocompactionSourceIDs.removeAll()
         blockLoadStates.removeAll()
         lastPreparationRequests.removeAll()
         forcedCompactionIDs.removeAll()
@@ -611,6 +639,41 @@ final class LLMContextProvider: LLMContextProviding, SuperLog {
             ),
             to: request.conversationID
         )
+    }
+
+    /// 记录一次微压缩账本：清理量与被避免的压缩次数，没有花费。
+    ///
+    /// 同一段历史只记一次：预热、发送与重试会反复走到同一份清理结果，
+    /// 反复记账会把收益放大成假象。
+    private func recordMicrocompactionIfNeeded(
+        _ outcome: Microcompaction.Outcome,
+        originalEstimate: Int,
+        compactedEstimate: Int,
+        hardLimit: Int,
+        sourceLastMessageID: UUID,
+        request: LLMContextPreparationRequest
+    ) async {
+        let conversationID = request.conversationID
+        guard recordedMicrocompactionSourceIDs[conversationID]?.contains(sourceLastMessageID) != true else {
+            return
+        }
+        recordedMicrocompactionSourceIDs[conversationID, default: []].insert(sourceLastMessageID)
+
+        let cleared = max(originalEstimate - compactedEstimate, 0)
+        let entry = Microcompaction.ledgerEntry(
+            conversationID: conversationID,
+            providerID: request.providerID,
+            modelName: request.model,
+            sourceLastMessageID: sourceLastMessageID,
+            clearedTokenCount: cleared,
+            avoidedCompaction: originalEstimate >= hardLimit && compactedEstimate < hardLimit
+        )
+        await auxiliaryUsage?.record(entry)
+        if Self.verbose {
+            Self.logger.info(
+                "微压缩清理了 \(outcome.clearedResultCount, privacy: .public) 条工具结果，节省 \(cleared, privacy: .public) token"
+            )
+        }
     }
 
     /// fold-once 分层折叠：每次刷新至多折叠一批，优先推进 tier-1 覆盖水位。
