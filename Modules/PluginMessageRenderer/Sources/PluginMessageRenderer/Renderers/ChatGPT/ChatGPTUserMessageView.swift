@@ -77,7 +77,7 @@ struct ChatGPTUserMessageView: View {
             switch Self.contentPresentation(for: blocks) {
             case .plainText:
                 Text(message.content)
-                    .font(.appBody)
+                    .font(ChatBodyTypography.font)
                     .foregroundColor(message.isError ? theme.error : theme.textPrimary)
                     .lineSpacing(ChatGPTUserBubbleStyle.bodyLineSpacing)
                     .lineLimit(ChatGPTUserBubbleStyle.bodyLineLimit)

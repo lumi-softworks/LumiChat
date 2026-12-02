@@ -35,7 +35,7 @@ struct CollapsiblePlainText: View {
 
         VStack(alignment: .leading, spacing: 6) {
             Text(rendered)
-                .font(.appBody)
+                .font(ChatBodyTypography.font)
                 .foregroundColor(theme.textPrimary)
                 .lineSpacing(3)
                 .textSelection(.enabled)

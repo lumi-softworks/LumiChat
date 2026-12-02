@@ -26,7 +26,7 @@ enum ChatMarkdownTheme {
                 default: return .system(size: 14, weight: .semibold)
                 }
             },
-            bodyFont: .system(size: 14),
+            bodyFont: ChatBodyTypography.font,
             // 列表需要比普通块间距更松,避免连续条目粘成一团。
             listItemSpacing: 8,
             textColor: theme.textPrimary,
