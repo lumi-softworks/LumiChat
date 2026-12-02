@@ -48,7 +48,7 @@ let package = Package(
         .package(url: "https://github.com/lumi-softworks/LumiProviderConversationState.git", from: "1.0.0"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderLifecycleHooks.git", from: "1.0.0"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderLLMManager.git", from: "1.0.0"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviderMessage.git", from: "1.0.1"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviderMessage.git", from: "1.0.3"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderMessageRendering.git", from: "1.0.0"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderMessageSender.git", from: "1.0.1"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderMessageStreaming.git", from: "1.0.0"),
