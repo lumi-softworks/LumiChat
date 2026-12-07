@@ -11,6 +11,28 @@ import ProviderLLMManager
 /// View 不再持有 `LLMProviderManagerBox` 的 ObserverHandle 或外部 ObservableObject。
 @MainActor
 final class ModelSelectorViewModel: ObservableObject {
+    /// 等待用户确认「下载并切换」的本地模型。
+    struct PendingDownloadSelection: Equatable {
+        let providerID: String
+        let model: String
+        let displayName: String
+        /// 下载体积（字节）；元数据未提供时为 `nil`。
+        let sizeBytes: Int64?
+
+        /// 确认弹窗正文：带上体积，用户能判断现在下载是否合适。
+        var messageText: String {
+            guard let sizeBytes, sizeBytes > 0 else {
+                return String(format: pluginLocalization.string("%@ isn't downloaded yet."), displayName)
+            }
+            let size = ByteCountFormatter.string(fromByteCount: sizeBytes, countStyle: .file)
+            return String(
+                format: pluginLocalization.string("%@ isn't downloaded yet (about %@)."),
+                displayName,
+                size
+            )
+        }
+    }
+
     @Published private(set) var revision = 0
     /// 浏览游标：用户当前点开的供应商，只决定右栏展示哪些模型，不写回内核。
     ///
@@ -44,6 +66,8 @@ final class ModelSelectorViewModel: ObservableObject {
     @Published var modelSearchText = ""
     @Published var selectedScope = ProviderScope.cloud
     @Published var selectedCategory = ModelCategory.all
+    /// 等待确认的「下载并切换」请求；`nil` 表示没有待确认的选择。
+    @Published private(set) var pendingDownloadSelection: PendingDownloadSelection?
 
     /// 展示模型搜索框的模型数量下限。
     ///
@@ -386,6 +410,37 @@ final class ModelSelectorViewModel: ObservableObject {
 
     // MARK: - 用户意图
 
+    /// 用户点击模型行：本地模型尚未落盘时先挂起确认。
+    ///
+    /// 切换本身不会下载，权重要等到下一次发送才在后台拉取——用户在没有预期
+    /// 的情况下被占满带宽与磁盘。已下载、下载中、暂停中的模型直接切换。
+    func requestSelection(providerID: String, model: String) {
+        guard needsDownload(providerID: providerID, model: model) else {
+            select(providerID: providerID, model: model)
+            return
+        }
+        let info = modelInfo(for: providerID, model: model)
+        pendingDownloadSelection = PendingDownloadSelection(
+            providerID: providerID,
+            model: model,
+            displayName: info?.displayName ?? model,
+            sizeBytes: info?.downloadSizeBytes
+        )
+    }
+
+    /// 确认「下载并切换」：先落选择，再开始下载。
+    func confirmPendingDownloadSelection() {
+        guard let pending = pendingDownloadSelection else { return }
+        pendingDownloadSelection = nil
+        select(providerID: pending.providerID, model: pending.model)
+        startDownload(providerID: pending.providerID, model: pending.model)
+    }
+
+    /// 取消待确认的选择：什么都不改，模型仍保持未选中。
+    func cancelPendingDownloadSelection() {
+        pendingDownloadSelection = nil
+    }
+
     /// 在当前上下文中选择供应商与模型（写入由 capability 路由）。
     func select(providerID: String, model: String?) {
         guard let model,
@@ -408,6 +463,24 @@ final class ModelSelectorViewModel: ObservableObject {
     }
 
     // MARK: - Private
+
+    /// 该模型是否还需要先下载。
+    ///
+    /// 只有「未下载」与「失败」需要确认：下载中 / 暂停中的模型已经在拉取，
+    /// 远程供应商（`.unavailable`）没有下载这回事。
+    private func needsDownload(providerID: String, model: String) -> Bool {
+        switch downloadStatus(providerID: providerID, model: model) {
+        case .notDownloaded, .failed:
+            return true
+        case .unavailable, .downloading, .paused, .downloaded:
+            return false
+        }
+    }
+
+    private func startDownload(providerID: String, model: String) {
+        guard let downloader = box.downloader(for: providerID) else { return }
+        Task { await downloader.download(modelID: model) }
+    }
 
     private func modelInfo(for providerID: String, model: String) -> LLMModelInfo? {
         modelInfos[providerID]?.first { $0.id == model }

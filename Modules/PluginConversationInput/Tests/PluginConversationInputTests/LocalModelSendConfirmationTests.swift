@@ -9,20 +9,30 @@ import Testing
 
 // MARK: - Fixtures
 
-/// 固定内存刻度的判定夹具：16 GB 机器、8 GB 模型恰好压在 50% 线上。
+/// 固定内存刻度的判定夹具：16 GB 机器。
 private enum LocalModelWarningFixtures {
     static let gigabyte: Int64 = 1_024 * 1_024 * 1_024
     static let physicalMemory: Int64 = 16 * gigabyte
 
+    /// 权重 12 GB，估算占用 15 GB，远超 50% 线。
     static let heavyModel = LLMModelInfo(
         id: "heavy-local",
         displayName: "Heavy Local",
-        minimumMemoryBytes: 8 * gigabyte
+        minimumMemoryBytes: 8 * gigabyte,
+        downloadSizeBytes: 12 * gigabyte
     )
+    /// 档位声明 8 GB（恰好压在 50% 线上），权重只有 1 GB：曾被误报成「要卡」。
     static let lightModel = LLMModelInfo(
         id: "light-local",
         displayName: "Light Local",
-        minimumMemoryBytes: 1 * gigabyte
+        minimumMemoryBytes: 8 * gigabyte,
+        downloadSizeBytes: 1 * gigabyte
+    )
+    /// 权重体积未知时回退档位声明：8 GB 恰好压在 50% 线上。
+    static let tierOnlyModel = LLMModelInfo(
+        id: "tier-only",
+        displayName: "Tier Only",
+        minimumMemoryBytes: 8 * gigabyte
     )
     static let unknownMemoryModel = LLMModelInfo(id: "unknown-memory")
     static let zeroMemoryModel = LLMModelInfo(id: "zero-memory", minimumMemoryBytes: 0)
@@ -31,19 +41,26 @@ private enum LocalModelWarningFixtures {
         id: "mlx",
         displayName: "MLX",
         defaultModel: "heavy-local",
-        models: [heavyModel, lightModel],
+        models: [heavyModel, lightModel, tierOnlyModel],
         isLocal: true
     )
     static let cloudProvider = LLMProviderInfo(
         id: "openai",
         displayName: "OpenAI",
         defaultModel: "gpt-x",
-        models: [LLMModelInfo(id: "gpt-x", minimumMemoryBytes: 8 * gigabyte)],
+        models: [LLMModelInfo(
+            id: "gpt-x",
+            minimumMemoryBytes: 8 * gigabyte,
+            downloadSizeBytes: 12 * gigabyte
+        )],
         isLocal: false
     )
 
     static var heavyWarning: LocalModelMemoryWarning {
-        LocalModelMemoryWarning(modelName: "Heavy Local", minimumMemoryBytes: 8 * gigabyte)
+        LocalModelMemoryWarning(modelName: "Heavy Local", estimatedMemoryBytes: 15 * gigabyte)
+    }
+    static var tierOnlyWarning: LocalModelMemoryWarning {
+        LocalModelMemoryWarning(modelName: "Tier Only", estimatedMemoryBytes: 8 * gigabyte)
     }
 }
 
@@ -76,7 +93,7 @@ struct LocalModelWarningDecisionTests {
         }
     }
 
-    @Test("低于内存占比线的本地模型不提醒")
+    @Test("权重体积小的本地模型不提醒，即使档位声明压线")
     func lightLocalModelDoesNotWarn() {
         let warning = LocalModelMemoryWarning.warningIfHeavy(
             providerInfo: LocalModelWarningFixtures.localProvider,
@@ -87,7 +104,60 @@ struct LocalModelWarningDecisionTests {
         #expect(warning == nil)
     }
 
-    @Test("达到内存占比线的大本地模型提醒，并带出模型名与内存需求")
+    @Test("权重体积未知时回退档位声明，压线仍提醒")
+    func tierOnlyModelWarns() {
+        let warning = LocalModelMemoryWarning.warningIfHeavy(
+            providerInfo: LocalModelWarningFixtures.localProvider,
+            modelInfo: LocalModelWarningFixtures.tierOnlyModel,
+            physicalMemoryBytes: LocalModelWarningFixtures.physicalMemory,
+            isModelResident: nil
+        )
+        #expect(warning == LocalModelWarningFixtures.tierOnlyWarning)
+    }
+
+    @Test("物理内存读取失败时不提醒，避免拿 0 当分母")
+    func unknownPhysicalMemoryNeverWarns() {
+        let warning = LocalModelMemoryWarning.warningIfHeavy(
+            providerInfo: LocalModelWarningFixtures.localProvider,
+            modelInfo: LocalModelWarningFixtures.heavyModel,
+            physicalMemoryBytes: 0,
+            isModelResident: nil
+        )
+        #expect(warning == nil)
+    }
+
+    @Test("估算占用按权重体积放大，体积未知才回退档位声明")
+    func estimatedMemoryUsesWeightsThenFallsBackToTier() {
+        #expect(
+            LocalModelMemoryWarning.estimatedMemoryBytes(for: LocalModelWarningFixtures.heavyModel)
+                == 15 * LocalModelWarningFixtures.gigabyte
+        )
+        #expect(
+            LocalModelMemoryWarning.estimatedMemoryBytes(for: LocalModelWarningFixtures.lightModel)
+                == Int64(Double(LocalModelWarningFixtures.gigabyte) * LocalModelMemoryWarning.runtimeOverheadFactor)
+        )
+        #expect(
+            LocalModelMemoryWarning.estimatedMemoryBytes(for: LocalModelWarningFixtures.tierOnlyModel)
+                == 8 * LocalModelWarningFixtures.gigabyte
+        )
+        #expect(LocalModelMemoryWarning.estimatedMemoryBytes(for: LocalModelWarningFixtures.unknownMemoryModel) == nil)
+        #expect(LocalModelMemoryWarning.estimatedMemoryBytes(for: LocalModelWarningFixtures.zeroMemoryModel) == nil)
+    }
+
+    @Test("权重体积为零等同于未知，按档位声明估算")
+    func zeroWeightSizeFallsBackToTier() {
+        let model = LLMModelInfo(
+            id: "zero-size",
+            minimumMemoryBytes: 8 * LocalModelWarningFixtures.gigabyte,
+            downloadSizeBytes: 0
+        )
+        #expect(
+            LocalModelMemoryWarning.estimatedMemoryBytes(for: model)
+                == 8 * LocalModelWarningFixtures.gigabyte
+        )
+    }
+
+    @Test("达到内存占比线的大本地模型提醒，并带出模型名与估算占用")
     func heavyLocalModelWarns() {
         let warning = LocalModelMemoryWarning.warningIfHeavy(
             providerInfo: LocalModelWarningFixtures.localProvider,

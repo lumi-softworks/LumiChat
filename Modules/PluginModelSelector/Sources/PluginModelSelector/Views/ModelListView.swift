@@ -157,8 +157,11 @@ struct ModelListView: View {
                                 isUtilityModel: viewModel.isUtilityModel(providerID: providerID, model: model),
                                 downloadStatus: downloadStatus,
                                 onSelect: {
-                                    viewModel.select(providerID: providerID, model: model)
-                                    onSelect?(providerID, model)
+                                    viewModel.requestSelection(providerID: providerID, model: model)
+                                    // 需要确认下载时不关闭弹层：确认框要留在原地。
+                                    if viewModel.pendingDownloadSelection == nil {
+                                        onSelect?(providerID, model)
+                                    }
                                 }
                             )
                         }
@@ -174,6 +177,27 @@ struct ModelListView: View {
             }
         }
         .background(theme.background)
+        .confirmationDialog(
+            pluginLocalization.string("Download this model?"),
+            isPresented: Binding(
+                get: { viewModel.pendingDownloadSelection != nil },
+                set: { if !$0 { viewModel.cancelPendingDownloadSelection() } }
+            ),
+            titleVisibility: .visible
+        ) {
+            Button(pluginLocalization.string("Download and Switch")) {
+                guard let pending = viewModel.pendingDownloadSelection else { return }
+                viewModel.confirmPendingDownloadSelection()
+                onSelect?(pending.providerID, pending.model)
+            }
+            Button(pluginLocalization.string("Cancel"), role: .cancel) {
+                viewModel.cancelPendingDownloadSelection()
+            }
+        } message: {
+            if let pending = viewModel.pendingDownloadSelection {
+                Text(pending.messageText)
+            }
+        }
         .sheet(isPresented: Binding(
             get: { editingProviderID != nil },
             set: { presented in

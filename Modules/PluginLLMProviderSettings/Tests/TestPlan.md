@@ -5,7 +5,7 @@
 PluginLLMProviderSettings 的实现包，包含 14 个主要类型；当前测试覆盖 72 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 12 个，用例总数: 72
+测试文件: 13 个，用例总数: 84
 
 核心组件（源码目录）:
 - `Capabilities/`
@@ -50,6 +50,9 @@ PluginLLMProviderSettings 的实现包，包含 14 个主要类型；当前测�
 - **ProviderSettingsPageViewModel**（15 条）：由 `listsNewlyAddedCloudProvider`、`customProviderRevisionIncrementsOnStoreChange`、`newlyAddedProviderIsSearchable` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **ProviderSettingsScopeViewModel**（4 条）：由 `defaultsToCloudScope`、`switchingScopeSwapsListAndSelection`、`scopesKeepIndependentSelection` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **本地化资源完整性**（1 条）：由 `userFacingKeysIncludeEnglish` 锁定供应商设置页可见文案的 en 翻译；改动文案或 xcstrings 时优先跑该测试文件。
+
+- **本地化资源完整性**（1 条）：由 `userFacingKeysIncludeSimplifiedChinese` 等用例锁定；改动该模块时优先跑对应测试文件。
+- **模型下载排队与删除**（11 条）：由 `enqueuesWhileAnotherModelIsActive`、`doesNotEnqueueWhenIdle`、`repeatedClicksDoNotDuplicateQueueEntry` 等用例锁定；改动该模块时优先跑对应测试文件。
 
 ## 测试用例清单
 
@@ -127,28 +130,40 @@ PluginLLMProviderSettings 的实现包，包含 14 个主要类型；当前测�
 | 70 | ProviderDetailAPIKeyError | 保存与删除成功时清空错误并更新成功态（**回归 #563 护栏**） | 记录式桩供应商写入/删除均成功 | 保存后删除 | 两次操作均无错误，`savedAPIKey` 与存储同步更新 | P1 | ✅ 已覆盖 | `successPathsStillWork` |
 | 71 | LocalDeviceInfo | 内存按 GiB 向上取整展示，与模型内存需求口径一致 | — | 传入 32 GiB、48 GiB 与 8 GiB+1 字节 | 分别显示 32 GB、48 GB、9 GB | P2 | ✅ 已覆盖 | `memoryUsesGiBRounding` |
 | 72 | LocalDeviceInfo | 当前设备能读到芯片、内存与磁盘 | 运行于 macOS | 读取 `LocalDeviceInfo.current(cacheDirectory: nil)` | 芯片名非空，CPU 核数、内存与磁盘容量均为正 | P1 | ✅ 已覆盖 | `currentDeviceReportsHardware` |
+| 73 | 本地化资源完整性 | 供应商设置页的可见文案都有简体中文翻译 | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `userFacingKeysIncludeSimplifiedChinese` |
+| 74 | 模型下载排队与删除 | 别的模型正在下载时点击下载会进入排队，结束后移出队列 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `enqueuesWhileAnotherModelIsActive` |
+| 75 | 模型下载排队与删除 | 空闲时点击下载不进入排队 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `doesNotEnqueueWhenIdle` |
+| 76 | 模型下载排队与删除 | 同一个模型重复点击不会重复入队 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `repeatedClicksDoNotDuplicateQueueEntry` |
+| 77 | 模型下载排队与删除 | 排队的模型轮到自己时移出队列 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `dequeuedWhenItBecomesActive` |
+| 78 | 模型下载排队与删除 | 下载器回到空闲时清空队列 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `idleStateClearsQueue` |
+| 79 | 模型下载排队与删除 | 取消下载会清空排队中的模型 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `cancelClearsQueue` |
+| 80 | 模型下载排队与删除 | 失败属于别的模型时不把错误记到本次模型上 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `failureOfAnotherModelIsNotAttributed` |
+| 81 | 模型下载排队与删除 | 失败属于本次模型时记录到对应模型 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `failureOfOwnModelIsAttributed` |
+| 82 | 模型下载排队与删除 | 删除失败时把原因挂到该模型上 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `deleteFailureIsReported` |
+| 83 | 模型下载排队与删除 | 删除成功后刷新状态且不留错误 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `deleteSuccessRefreshesState` |
+| 84 | 模型下载排队与删除 | 删除前先清掉上一次操作的错误 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `deleteClearsPreviousError` |
 
-> 说明：全部 **72 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **84 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 > 变异验证：把 ViewModel 保存/删除后的回读校验短路成无条件成功，68–70 立即失败（#563）。
 
 ## 覆盖率统计
 
-- P0: 已覆盖 5 / 5
-- P1: 已覆盖 58 / 58
-- P2: 已覆盖 9 / 9
-- **合计: 72 / 72**（仅表示清单场景，非源码覆盖率）
+- P0: 已覆盖 8 / 8
+- P1: 已覆盖 66 / 66
+- P2: 已覆盖 10 / 10
+- **合计: 84 / 84**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（5 条）
-- **P1**: 其余功能性用例（57 条）
-- **P2**: 稳定常量、占位、文案、空集合等边界用例（8 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（8 条）
+- **P1**: 其余功能性用例（66 条）
+- **P2**: 稳定常量、占位、文案、空集合等边界用例（10 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 72 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 84 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 

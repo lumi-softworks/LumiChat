@@ -87,7 +87,7 @@ struct ModelListItem: View {
                     }
                 }
 
-                if let modelInfo, hasAnyCapability(modelInfo) {
+                if let modelInfo, hasAnyCapability(modelInfo) || downloadSizeText != nil {
                     capabilityRow(modelInfo)
                 }
             }
@@ -128,6 +128,20 @@ struct ModelListItem: View {
 
     // MARK: - Capability Row
 
+    /// 未下载模型的体积提示：点下去之前就能看到要占多少磁盘。
+    ///
+    /// 已下载 / 下载中的模型不重复展示：角标已经说明了状态。
+    private var downloadSizeText: String? {
+        guard let sizeBytes = modelInfo?.downloadSizeBytes, sizeBytes > 0 else { return nil }
+        switch downloadStatus {
+        case .notDownloaded, .failed:
+            let size = ByteCountFormatter.string(fromByteCount: sizeBytes, countStyle: .file)
+            return String(format: pluginLocalization.string("About %@"), size)
+        case .unavailable, .downloading, .paused, .downloaded:
+            return nil
+        }
+    }
+
     private func hasAnyCapability(_ info: LLMModelInfo) -> Bool {
         info.supportsVision || info.supportsTools
     }
@@ -140,6 +154,11 @@ struct ModelListItem: View {
             }
             if info.supportsTools {
                 AppTag("Tools", systemImage: "wrench.and.screwdriver")
+            }
+            if let downloadSizeText {
+                Text(downloadSizeText)
+                    .font(.appMicroEmphasized)
+                    .foregroundColor(theme.textTertiary)
             }
 
             Spacer()
