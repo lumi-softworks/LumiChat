@@ -13,7 +13,12 @@ struct ContextPopover: View {
     /// 幕后调用（压缩摘要 / 标题）用量；独立于上下文曲线展示开销。
     var auxiliaryEntries: [LLMAuxiliaryUsageEntry] = []
 
+    /// 正文视口高度上限：与改动前整窗 520 的观感一致（标题行约占 40）。
+    private static let maxBodyHeight: CGFloat = 480
+
     @State private var isExporting = false
+    /// 正文的实测高度，用于把视口撑到内容高度；0 表示尚未测量。
+    @State private var bodyContentHeight: CGFloat = 0
 
     private var auxiliaryOverheads: [LLMAuxiliaryOverhead] {
         LLMAuxiliaryOverhead.summarize(auxiliaryEntries)
@@ -23,13 +28,37 @@ struct ContextPopover: View {
         VStack(alignment: .leading, spacing: 0) {
             headerView(showsExportButton: true)
 
+            // 滚动视图没有固有高度：只写 `maxHeight` 会让 popover 把正文压到最小，
+            // 趋势折线图只剩一条边露在视口外。这里显式给视口高度，内容不足上限时
+            // 整段展示，超出才滚动。
             ScrollView {
                 sectionsContent
+                    .background { bodyHeightReader }
             }
+            .frame(height: bodyViewportHeight)
         }
         .background(theme.background)
         .frame(width: 360)
-        .frame(maxHeight: 520)
+    }
+
+    /// 正文视口高度：内容不足上限时贴合内容，超出时按上限滚动。
+    ///
+    /// 测量完成前（首帧）按上限给高度，避免「先小后大」的二次展开。
+    private var bodyViewportHeight: CGFloat {
+        bodyContentHeight > 0
+            ? min(bodyContentHeight, Self.maxBodyHeight)
+            : Self.maxBodyHeight
+    }
+
+    /// 测量正文实际高度：`ScrollView` 内垂直方向不受限，拿到的是完整内容高度。
+    private var bodyHeightReader: some View {
+        GeometryReader { proxy in
+            Color.clear
+                .onAppear { bodyContentHeight = proxy.size.height }
+                .onChange(of: proxy.size.height) { _, newValue in
+                    bodyContentHeight = newValue
+                }
+        }
     }
 
     // MARK: - Header
@@ -94,7 +123,7 @@ struct ContextPopover: View {
     #if os(macOS)
     /// 导出用的完整内容：宽度与弹窗一致，高度由内容撑开。
     ///
-    /// 刻意不套最大高度约束——弹窗的 `maxHeight: 520` 会把超出的内容裁掉，
+    /// 刻意不套滚动视口——弹窗的正文视口会把超出的内容滚走，
     /// 导出的图就会丢掉视口外的压缩时间线。
     var exportContent: some View {
         VStack(alignment: .leading, spacing: 0) {
@@ -254,7 +283,9 @@ struct ContextPopover: View {
             .padding(.horizontal, 16)
             .padding(.bottom, 4)
 
-            LazyVStack(alignment: .leading, spacing: 0) {
+            // 用 VStack 而不是 LazyVStack：正文视口高度由实测内容高度决定，
+            // 懒加载容器只布局可见行，报出的高度会偏小，弹窗就撑不到该有的高度。
+            VStack(alignment: .leading, spacing: 0) {
                 ForEach(Array(events.enumerated()), id: \.element.id) { index, event in
                     CompactionTimelineRow(
                         message: event,
