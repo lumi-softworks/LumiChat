@@ -75,14 +75,6 @@ enum MessageViewHelpers {
         return trimmed
     }
 
-    static func formatModelName(_ name: String) -> String {
-        let parts = name.split(separator: "-")
-        if parts.count > 2, let lastPart = parts.last, lastPart.allSatisfy({ $0.isNumber }) {
-            return parts.dropLast().joined(separator: "-")
-        }
-        return name
-    }
-
     static func metadataItems(for message: Message) -> [String] {
         var items: [String] = []
         if let providerID = message.providerID, !providerID.isEmpty {
@@ -142,7 +134,13 @@ enum MessageViewHelpers {
         case .user: return userDisplayName()
         case .assistant:
             if let modelName = message.modelName, !modelName.isEmpty {
-                return formatModelName(modelName)
+                // - Important: 模型 id 必须**逐字**展示，不做任何改写（去日期后缀、
+                //   缩写、大小写归一化等）。消息头与模型选择框是用户用来相互比对
+                //   的两个面：一旦这里改写，`deepseek-v4.1-flash-1017` 会被显示成
+                //   `deepseek-v4.1-flash`——而后者在同一个供应商里往往是另一个真实
+                //   模型，用户看到的就是「我明明选的是 A，消息头却写着 B」。
+                //   模型 id 的字符串空间不属于我们，任何启发式都可能撞上合法 id。
+                return modelName
             }
             return "Lumi"
         case .tool: return "Tool"
