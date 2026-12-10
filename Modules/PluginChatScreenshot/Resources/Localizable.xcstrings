@@ -1,874 +1,1630 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Cancel" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cancel"
+  "sourceLanguage": "en",
+  "strings": {
+    "Cancel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "取消"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "取消"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "取消"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "取消"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "キャンセル"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャンセル"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "취소"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "취소"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abbrechen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abbrechen"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Annuler"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cancelar"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Annulla"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annulla"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cancelar"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Отмена"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отмена"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إلغاء"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إلغاء"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "İptal"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İptal"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Annuleer"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuleer"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anuluj"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anuluj"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hủy bỏ"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hủy bỏ"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ยกเลิก"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ยกเลิก"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Batalkan"
-          }
-        }
-      }
-    },
-    "Capture Screenshot" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capture Screenshot"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batalkan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "捕捉屏幕截图"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "捕捉屏幕截图"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anuluj"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "捕捉屏幕截图"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "捕捉屏幕截图"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "スクリーンショットを撮る"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "스크린샷 캡처"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Screen shot aufnehmen"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Prendre une capture d’écran"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tomar captura de pantalla"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cattura schermata"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capturar captura de tela"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Сделать снимок экрана"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batalkan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "التقاط لقطة للشاشة"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ekran Görüntüsü Yakala"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schermafbeelding vastleggen"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annulla"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przechwyć zrzut ekranu"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anuluj"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chụp ảnh màn hình"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "จับภาพหน้าจอ"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tangkap Tangkapan Layar"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отмена"
           }
         }
       }
     },
-    "Capture screenshot" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capture screenshot"
+    "Capture Screenshot": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture Screenshot"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "捕捉屏幕截图"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "捕捉屏幕截图"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "捕捉屏幕截图"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "捕捉屏幕截图"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "捕捉屏幕截图"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "捕捉屏幕截图"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "捕捉屏幕截图"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "捕捉屏幕截图"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "スクリーンショットを撮る"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スクリーンショットを撮る"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "스크린샷 캡처"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "스크린샷 캡처"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Screenshot aufnehmen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen shot aufnehmen"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Prendre une capture d’écran"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prendre une capture d’écran"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tomar captura de pantalla"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tomar captura de pantalla"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cattura schermata"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cattura schermata"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capturar captura de tela"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capturar captura de tela"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Сделать снимок экрана"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сделать снимок экрана"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "التقاط لقطة للشاشة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التقاط لقطة للشاشة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ekran görüntüsü yakala"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekran Görüntüsü Yakala"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Maak een screenshot"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schermafbeelding vastleggen"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zrób zrzut ekranu"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przechwyć zrzut ekranu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chụp ảnh màn hình"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chụp ảnh màn hình"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "จับภาพหน้าจอ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "จับภาพหน้าจอ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ambil tangkapan layar"
-          }
-        }
-      }
-    },
-    "Chat Screenshot" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chat Screenshot"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tangkap Tangkapan Layar"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "聊天截图"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tomar captura de pantalla"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "聊天截图"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przechwyć zrzut ekranu"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "聊天截图"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture Screenshot"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "聊天截图"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture Screenshot"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "チャットスクリーンショット"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tomar captura de pantalla"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "채팅 스크린샷"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture Screenshot"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chat-Screenshot"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prendre une capture d’écran"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capture de discussion"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture Screenshot"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Captura de chat"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture Screenshot"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schermata della chat"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture Screenshot"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Captura de tela do bate-papo"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture Screenshot"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Скриншот чата"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tangkap Tangkapan Layar"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لقطة شاشة للدردشة"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture Screenshot"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sohbet Ekran Görüntüsü"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capturar captura de tela"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chat-screenshot"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cattura schermata"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zrzut ekranu czatu"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przechwyć zrzut ekranu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ảnh chụp màn hình cuộc trò chuyện"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture Screenshot"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ภาพหน้าจอการแชท"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tangkapan Layar Obrolan"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сделать снимок экрана"
           }
         }
       }
     },
-    "Lumi needs Screen Recording permission to capture screenshots. Please grant access in System Settings, then try again." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi needs Screen Recording permission to capture screenshots. Please grant access in System Settings, then try again."
+    "Capture screenshot": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture screenshot"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi 需要屏幕录制权限才能截屏，请在「系统设置」中授予权限后重试。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "捕捉屏幕截图"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi 需要屏幕录制权限才能截屏，请在「系统设置」中授予权限后重试。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "捕捉屏幕截图"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi 需要屏幕录制权限才能截屏，请在「系统设置」中授予权限后重试。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "捕捉屏幕截图"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi 需要屏幕录制权限才能截屏，请在「系统设置」中授予权限后重试。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "捕捉屏幕截图"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi はスクリーンショットの撮影に画面記録の権限が必要です。システム設定でアクセスを許可してから、もう一度お試しください。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スクリーンショットを撮る"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi는 스크린샷을 캡처하기 위해 화면 기록 권한이 필요합니다. 시스템 설정에서 액세스를 허용한 후 다시 시도하세요."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "스크린샷 캡처"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi benötigt die Berechtigung zur Bildschirmaufzeichnung, um Screenshots zu erstellen. Bitte erteilen Sie den Zugriff in den Systemeinstellungen und versuchen Sie es erneut."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshot aufnehmen"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi a besoin de l’autorisation d’enregistrement de l’écran pour capturer des captures. Veuillez accorder l’accès dans les Réglages système, puis réessayer."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prendre une capture d’écran"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi necesita permiso de grabación de pantalla para tomar capturas. Concede el acceso en Ajustes del sistema y vuelve a intentarlo."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tomar captura de pantalla"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi necessita dell'autorizzazione alla registrazione dello schermo per acquisire screenshot. Concedi l'accesso nelle Impostazioni di sistema, quindi riprova."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cattura schermata"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi precisa de permissão de gravação de tela para capturar imagens. Conceda acesso nas configurações do sistema e tente novamente."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capturar captura de tela"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Люми необходимо разрешение на запись экрана, чтобы делать снимки экрана. Предоставьте доступ в настройках системы и повторите попытку."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сделать снимок экрана"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "يحتاج Lumi إلى إذن تسجيل الشاشة لالتقاط لقطات الشاشة. يرجى منح حق الوصول في إعدادات النظام، ثم حاول مرة أخرى."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التقاط لقطة للشاشة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi'nin ekran görüntüsü alabilmesi için Ekran Kaydı iznine ihtiyacı var. Lütfen Sistem Ayarları'ndan erişim izni verin ve tekrar deneyin."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekran görüntüsü yakala"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi heeft toestemming voor schermopname nodig om schermafbeeldingen te maken. Verleen toegang via Systeeminstellingen en probeer het opnieuw."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maak een screenshot"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi potrzebuje pozwolenia na nagrywanie ekranu, aby przechwytywać zrzuty ekranu. Przyznaj dostęp w Ustawieniach systemu, a następnie spróbuj ponownie."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zrób zrzut ekranu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi cần có quyền Ghi màn hình để chụp ảnh màn hình. Vui lòng cấp quyền truy cập trong Cài đặt hệ thống, sau đó thử lại."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chụp ảnh màn hình"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi ต้องได้รับอนุญาตในการบันทึกหน้าจอเพื่อจับภาพหน้าจอ โปรดให้สิทธิ์การเข้าถึงในการตั้งค่าระบบ จากนั้นลองอีกครั้ง"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "จับภาพหน้าจอ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi memerlukan izin Perekaman Layar untuk mengambil tangkapan layar. Harap berikan akses di Pengaturan Sistem, lalu coba lagi."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ambil tangkapan layar"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tomar captura de pantalla"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zrób zrzut ekranu"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture screenshot"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture screenshot"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tomar captura de pantalla"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture screenshot"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prendre une capture d’écran"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture screenshot"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture screenshot"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture screenshot"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture screenshot"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ambil tangkapan layar"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture screenshot"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capturar captura de tela"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cattura schermata"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zrób zrzut ekranu"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture screenshot"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сделать снимок экрана"
           }
         }
       }
     },
-    "Open System Settings" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open System Settings"
+    "Chat Screenshot": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat Screenshot"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打开系统设置"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "聊天截图"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打开系统设置"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "聊天截图"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打开系统设置"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "聊天截图"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打开系统设置"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "聊天截图"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "システム設定を開く"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チャットスクリーンショット"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "시스템 설정 열기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "채팅 스크린샷"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Systemeinstellungen öffnen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat-Screenshot"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ouvrir les Réglages système"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture de discussion"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abrir Ajustes del sistema"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Captura de chat"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apri Impostazioni di sistema"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schermata della chat"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abra as configurações do sistema"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Captura de tela do bate-papo"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Открыть настройки системы"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скриншот чата"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "افتح إعدادات النظام"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لقطة شاشة للدردشة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sistem Ayarlarını Aç"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sohbet Ekran Görüntüsü"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open Systeeminstellingen"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat-screenshot"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Otwórz Ustawienia systemowe"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zrzut ekranu czatu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mở cài đặt hệ thống"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ảnh chụp màn hình cuộc trò chuyện"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิดการตั้งค่าระบบ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ภาพหน้าจอการแชท"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Buka Pengaturan Sistem"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tangkapan Layar Obrolan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Captura de chat"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zrzut ekranu czatu"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat Screenshot"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat Screenshot"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Captura de chat"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat Screenshot"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture de discussion"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat Screenshot"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat Screenshot"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat Screenshot"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat Screenshot"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tangkapan Layar Obrolan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat Screenshot"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Captura de tela do bate-papo"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schermata della chat"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zrzut ekranu czatu"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat Screenshot"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скриншот чата"
           }
         }
       }
     },
-    "Screen Recording Permission Required" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Screen Recording Permission Required"
+    "Lumi needs Screen Recording permission to capture screenshots. Please grant access in System Settings, then try again.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi needs Screen Recording permission to capture screenshots. Please grant access in System Settings, then try again."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "需要屏幕录制权限"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi 需要屏幕录制权限才能截屏，请在「系统设置」中授予权限后重试。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "需要屏幕录制权限"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi 需要屏幕录制权限才能截屏，请在「系统设置」中授予权限后重试。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "需要屏幕录制权限"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi 需要屏幕录制权限才能截屏，请在「系统设置」中授予权限后重试。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "需要屏幕录制权限"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi 需要屏幕录制权限才能截屏，请在「系统设置」中授予权限后重试。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "画面記録の権限が必要です"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi はスクリーンショットの撮影に画面記録の権限が必要です。システム設定でアクセスを許可してから、もう一度お試しください。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "화면 기록 권한이 필요합니다"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi는 스크린샷을 캡처하기 위해 화면 기록 권한이 필요합니다. 시스템 설정에서 액세스를 허용한 후 다시 시도하세요."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bildschirmaufzeichnungsberechtigung erforderlich"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi benötigt die Berechtigung zur Bildschirmaufzeichnung, um Screenshots zu erstellen. Bitte erteilen Sie den Zugriff in den Systemeinstellungen und versuchen Sie es erneut."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Autorisation d’enregistrement de l’écran requise"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi a besoin de l’autorisation d’enregistrement de l’écran pour capturer des captures. Veuillez accorder l’accès dans les Réglages système, puis réessayer."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se requiere permiso de grabación de pantalla"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi necesita permiso de grabación de pantalla para tomar capturas. Concede el acceso en Ajustes del sistema y vuelve a intentarlo."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "È richiesta l'autorizzazione alla registrazione dello schermo"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi necessita dell'autorizzazione alla registrazione dello schermo per acquisire screenshot. Concedi l'accesso nelle Impostazioni di sistema, quindi riprova."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Permissão de gravação de tela necessária"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi precisa de permissão de gravação de tela para capturar imagens. Conceda acesso nas configurações do sistema e tente novamente."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Требуется разрешение на запись экрана"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Люми необходимо разрешение на запись экрана, чтобы делать снимки экрана. Предоставьте доступ в настройках системы и повторите попытку."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "مطلوب إذن تسجيل الشاشة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحتاج Lumi إلى إذن تسجيل الشاشة لالتقاط لقطات الشاشة. يرجى منح حق الوصول في إعدادات النظام، ثم حاول مرة أخرى."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ekran Kayıt İzni Gerekli"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi'nin ekran görüntüsü alabilmesi için Ekran Kaydı iznine ihtiyacı var. Lütfen Sistem Ayarları'ndan erişim izni verin ve tekrar deneyin."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toestemming voor schermopname vereist"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi heeft toestemming voor schermopname nodig om schermafbeeldingen te maken. Verleen toegang via Systeeminstellingen en probeer het opnieuw."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wymagane pozwolenie na nagrywanie ekranu"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi potrzebuje pozwolenia na nagrywanie ekranu, aby przechwytywać zrzuty ekranu. Przyznaj dostęp w Ustawieniach systemu, a następnie spróbuj ponownie."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cần có quyền ghi màn hình"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi cần có quyền Ghi màn hình để chụp ảnh màn hình. Vui lòng cấp quyền truy cập trong Cài đặt hệ thống, sau đó thử lại."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ต้องได้รับอนุญาตในการบันทึกหน้าจอ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi ต้องได้รับอนุญาตในการบันทึกหน้าจอเพื่อจับภาพหน้าจอ โปรดให้สิทธิ์การเข้าถึงในการตั้งค่าระบบ จากนั้นลองอีกครั้ง"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Izin Perekaman Layar Diperlukan"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi memerlukan izin Perekaman Layar untuk mengambil tangkapan layar. Harap berikan akses di Pengaturan Sistem, lalu coba lagi."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi necesita permiso de grabación de pantalla para tomar capturas. Concede el acceso en Ajustes del sistema y vuelve a intentarlo."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi potrzebuje pozwolenia na nagrywanie ekranu, aby przechwytywać zrzuty ekranu. Przyznaj dostęp w Ustawieniach systemu, a następnie spróbuj ponownie."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi needs Screen Recording permission to capture screenshots. Please grant access in System Settings, then try again."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi needs Screen Recording permission to capture screenshots. Please grant access in System Settings, then try again."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi necesita permiso de grabación de pantalla para tomar capturas. Concede el acceso en Ajustes del sistema y vuelve a intentarlo."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi needs Screen Recording permission to capture screenshots. Please grant access in System Settings, then try again."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi a besoin de l’autorisation d’enregistrement de l’écran pour capturer des captures. Veuillez accorder l’accès dans les Réglages système, puis réessayer."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi needs Screen Recording permission to capture screenshots. Please grant access in System Settings, then try again."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi needs Screen Recording permission to capture screenshots. Please grant access in System Settings, then try again."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi needs Screen Recording permission to capture screenshots. Please grant access in System Settings, then try again."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi needs Screen Recording permission to capture screenshots. Please grant access in System Settings, then try again."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi memerlukan izin Perekaman Layar untuk mengambil tangkapan layar. Harap berikan akses di Pengaturan Sistem, lalu coba lagi."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi needs Screen Recording permission to capture screenshots. Please grant access in System Settings, then try again."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi precisa de permissão de gravação de tela para capturar imagens. Conceda acesso nas configurações do sistema e tente novamente."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi necessita dell'autorizzazione alla registrazione dello schermo per acquisire screenshot. Concedi l'accesso nelle Impostazioni di sistema, quindi riprova."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi potrzebuje pozwolenia na nagrywanie ekranu, aby przechwytywać zrzuty ekranu. Przyznaj dostęp w Ustawieniach systemu, a następnie spróbuj ponownie."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi needs Screen Recording permission to capture screenshots. Please grant access in System Settings, then try again."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Люми необходимо разрешение на запись экрана, чтобы делать снимки экрана. Предоставьте доступ в настройках системы и повторите попытку."
+          }
+        }
+      }
+    },
+    "Open System Settings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开系统设置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开系统设置"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开系统设置"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开系统设置"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "システム設定を開く"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시스템 설정 열기"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Systemeinstellungen öffnen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir les Réglages système"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Ajustes del sistema"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri Impostazioni di sistema"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abra as configurações do sistema"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть настройки системы"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح إعدادات النظام"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sistem Ayarlarını Aç"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Systeeminstellingen"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz Ustawienia systemowe"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở cài đặt hệ thống"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เปิดการตั้งค่าระบบ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Pengaturan Sistem"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Ajustes del sistema"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz Ustawienia systemowe"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Ajustes del sistema"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir les Réglages système"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Pengaturan Sistem"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abra as configurações do sistema"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri Impostazioni di sistema"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz Ustawienia systemowe"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть настройки системы"
+          }
+        }
+      }
+    },
+    "Screen Recording Permission Required": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen Recording Permission Required"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要屏幕录制权限"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要屏幕录制权限"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要屏幕录制权限"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要屏幕录制权限"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画面記録の権限が必要です"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "화면 기록 권한이 필요합니다"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bildschirmaufzeichnungsberechtigung erforderlich"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorisation d’enregistrement de l’écran requise"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se requiere permiso de grabación de pantalla"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "È richiesta l'autorizzazione alla registrazione dello schermo"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permissão de gravação de tela necessária"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Требуется разрешение на запись экрана"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مطلوب إذن تسجيل الشاشة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekran Kayıt İzni Gerekli"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toestemming voor schermopname vereist"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wymagane pozwolenie na nagrywanie ekranu"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cần có quyền ghi màn hình"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ต้องได้รับอนุญาตในการบันทึกหน้าจอ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izin Perekaman Layar Diperlukan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se requiere permiso de grabación de pantalla"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wymagane pozwolenie na nagrywanie ekranu"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen Recording Permission Required"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen Recording Permission Required"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se requiere permiso de grabación de pantalla"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen Recording Permission Required"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorisation d’enregistrement de l’écran requise"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen Recording Permission Required"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen Recording Permission Required"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen Recording Permission Required"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen Recording Permission Required"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izin Perekaman Layar Diperlukan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen Recording Permission Required"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permissão de gravação de tela necessária"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "È richiesta l'autorizzazione alla registrazione dello schermo"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wymagane pozwolenie na nagrywanie ekranu"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screen Recording Permission Required"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Требуется разрешение на запись экрана"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

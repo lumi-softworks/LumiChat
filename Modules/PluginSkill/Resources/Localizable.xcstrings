@@ -1,2501 +1,4661 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "%lld" : {
-      "localizations" : {
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+  "sourceLanguage": "en",
+  "strings": {
+    "%lld": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
-          }
-        }
-      }
-    },
-    "%lld %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld %2$@"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld %2$@"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%2$@ %1$lld"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld %2$@"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld %2$@"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld %2$@"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld%2$@"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld%2$@"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld%2$@"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld%2$@"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld %2$@"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld %2$@"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld %2$@"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld %2$@"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld %2$@"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld %2$@"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld %2$@"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld %2$@"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld %2$@"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld %2$@"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         }
       }
     },
-    "%lld skills" : {
-      "localizations" : {
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 個のスキル"
+    "%lld %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld %2$@"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "스킬 %lld개"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld Fähigkeiten"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$@ %1$lld"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld compétences"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld habilidades"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld skills"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 技能"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld%2$@"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 技能"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld%2$@"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 技能"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld%2$@"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 技能"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld%2$@"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Competenze %lld"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld habilidades"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld skills"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld مهارات"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld beceriler"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld vaardigheden"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld umiejętności"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "kỹ năng %lld"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ทักษะ %lld"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld keterampilan"
-          }
-        }
-      }
-    },
-    "%lld 个可用技能" : {
-      "localizations" : {
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 個の利用可能なスキル"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "사용 가능한 스킬 %lld개"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld verfügbare Fähigkeiten"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld compétences disponibles"
+        "da": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld %2$@"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld habilidades disponibles"
+        "el": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld %2$@"
           }
         },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 个可用技能"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 个可用技能"
+        "fi": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld %2$@"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 個可用技能"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 個可用技能"
+        "he": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld %2$@"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 個可用技能"
+        "hi": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld %2$@"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld competenze disponibili"
+        "hr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld %2$@"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld habilidades disponíveis"
+        "hu": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld %2$@"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld доступных навыков"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld المهارات المتاحة"
+        "nb": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld %2$@"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld mevcut beceriler"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld beschikbare vaardigheden"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld dostępnych umiejętności"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld kỹ năng có sẵn"
+        "sv": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld %2$@"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld ทักษะที่ใช้ได้"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld keterampilan yang tersedia"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld %2$@"
           }
         }
       }
     },
-    "Built-in & Plugin Skills" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Built-in & Plugin Skills"
+    "%lld skills": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個のスキル"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "内置与插件技能"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "스킬 %lld개"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "內建與外掛程式技能"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Fähigkeiten"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "內建與外掛程式技能"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld compétences"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "內建與外掛程式技能"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld habilidades"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "内蔵スキルとプラグインスキル"
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld skills"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "기본 제공 및 플러그인 스킬"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 技能"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Integrierte und Plugin-Fähigkeiten"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 技能"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Compétences intégrées et plugins"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 技能"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Habilidades integradas y de plugins"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 技能"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Competenze integrate e plug-in"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Competenze %lld"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Habilidades integradas e de plug-in"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld habilidades"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Встроенные и плагинные навыки"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld skills"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "مهارات مدمجة ومكونات إضافية"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld مهارات"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Yerleşik ve Eklenti Becerileri"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld beceriler"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ingebouwde en plug-invaardigheden"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld vaardigheden"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wbudowane umiejętności i wtyczki"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld umiejętności"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kỹ năng tích hợp & plugin"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kỹ năng %lld"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ทักษะในตัวและปลั๊กอิน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ทักษะ %lld"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keterampilan Bawaan & Plugin"
-          }
-        }
-      }
-    },
-    "Contributed by the app and plugins" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Contributed by the app and plugins"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld keterampilan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "由应用与插件贡献"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld habilidades"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "由應用程式與外掛程式貢獻"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld umiejętności"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "由應用程式與外掛程式貢獻"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld skills"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "由應用程式與外掛程式貢獻"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld skills"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "アプリとプラグインによる提供"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld habilidades"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "앱 및 플러그인 제공"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld skills"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Von der App und Plugins bereitgestellt"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld compétences"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fourni par l’application et les plugins"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld skills"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aportado por la app y los plugins"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld skills"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Contributo dell'app e dei plugin"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld skills"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Contribuição do aplicativo e plug-ins"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld skills"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Предоставлено приложением и плагинами"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld keterampilan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ساهم بها التطبيق والمكونات الإضافية"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld skills"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uygulama ve eklentilerin katkısıyla"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld habilidades"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bijgedragen door de app en plug-ins"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Competenze %lld"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przyczyniły się do tego aplikacja i wtyczki"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld umiejętności"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đóng góp bởi ứng dụng và plugin"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld skills"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "สนับสนุนโดยแอปและปลั๊กอิน"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dikontribusikan oleh aplikasi dan plugin"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld skills"
           }
         }
       }
     },
-    "From .lumi/skills directory" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "From .lumi/skills directory"
+    "%lld 个可用技能": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個の利用可能なスキル"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "来自 .lumi/skills 目录"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사용 가능한 스킬 %lld개"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "來自 .lumi/skills 目錄"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld verfügbare Fähigkeiten"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "來自 .lumi/skills 目錄"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld compétences disponibles"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "來自 .lumi/skills 目錄"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld habilidades disponibles"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ".lumi/skills ディレクトリから"
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个可用技能"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ".lumi/skills 디렉터리에서"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个可用技能"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aus dem Verzeichnis .lumi/skills"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個可用技能"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Du répertoire .lumi/skills"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個可用技能"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Desde el directorio .lumi/skills"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個可用技能"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dalla directory .lumi/skills"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld competenze disponibili"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Do diretório .lumi/skills"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld habilidades disponíveis"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Из каталога .lumi/skills"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld доступных навыков"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "من دليل .lumi/skills"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld المهارات المتاحة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ".lumi/skills dizininden"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld mevcut beceriler"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vanuit de map .lumi/skills"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld beschikbare vaardigheden"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Z katalogu .lumi/skills"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld dostępnych umiejętności"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Từ thư mục .lumi/skills"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld kỹ năng có sẵn"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "จากไดเร็กทอรี .lumi/skills"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ทักษะที่ใช้ได้"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dari direktori .lumi/skills"
-          }
-        }
-      }
-    },
-    "No project skills yet" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No project skills yet"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld keterampilan yang tersedia"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "项目还没有技能"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld habilidades disponibles"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "專案尚無技能"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld dostępnych umiejętności"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "專案尚無技能"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个可用技能"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "專案尚無技能"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个可用技能"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロジェクトスキルがまだありません"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld habilidades disponibles"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "아직 프로젝트 스킬이 없습니다"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个可用技能"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Noch keine Projektsfähigkeiten"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld compétences disponibles"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pas encore de compétences de projet"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个可用技能"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aún no hay habilidades del proyecto"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个可用技能"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessuna competenza sul progetto ancora"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个可用技能"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ainda não há habilidades de projeto"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个可用技能"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Навыков проекта пока нет"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld keterampilan yang tersedia"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا توجد مهارات المشروع حتى الآن"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个可用技能"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Henüz proje becerisi yok"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld habilidades disponíveis"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nog geen projectvaardigheden"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld competenze disponibili"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie masz jeszcze umiejętności projektowych"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld dostępnych umiejętności"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chưa có kỹ năng dự án"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个可用技能"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ยังไม่มีทักษะโครงการ"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Belum ada keterampilan proyek"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld доступных навыков"
           }
         }
       }
     },
-    "No projects yet" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No projects yet"
+    "Built-in & Plugin Skills": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Built-in & Plugin Skills"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "还没有项目"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内置与插件技能"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "尚無專案"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "內建與外掛程式技能"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "尚無專案"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "內建與外掛程式技能"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "尚無專案"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "內建與外掛程式技能"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロジェクトがまだありません"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内蔵スキルとプラグインスキル"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "아직 프로젝트가 없습니다"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기본 제공 및 플러그인 스킬"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Noch keine Projekte"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrierte und Plugin-Fähigkeiten"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pas encore de projets"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compétences intégrées et plugins"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aún no hay proyectos"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilidades integradas y de plugins"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessun progetto ancora"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Competenze integrate e plug-in"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ainda não há projetos"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilidades integradas e de plug-in"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Пока нет проектов"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Встроенные и плагинные навыки"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا توجد مشاريع حتى الآن"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مهارات مدمجة ومكونات إضافية"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Henüz proje yok"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yerleşik ve Eklenti Becerileri"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nog geen projecten"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingebouwde en plug-invaardigheden"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie ma jeszcze żadnych projektów"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wbudowane umiejętności i wtyczki"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chưa có dự án nào"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kỹ năng tích hợp & plugin"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ยังไม่มีโครงการ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ทักษะในตัวและปลั๊กอิน"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Belum ada proyek"
-          }
-        }
-      }
-    },
-    "No shared skills" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No shared skills"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keterampilan Bawaan & Plugin"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "没有通用技能"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilidades integradas y de plugins"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "沒有通用技能"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wbudowane umiejętności i wtyczki"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "沒有通用技能"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Built-in & Plugin Skills"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "沒有通用技能"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Built-in & Plugin Skills"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "共有スキルがありません"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilidades integradas y de plugins"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "공유 스킬이 없습니다"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Built-in & Plugin Skills"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keine gemeinsamen Fähigkeiten"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compétences intégrées et plugins"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucune compétence partagée"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Built-in & Plugin Skills"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No hay habilidades compartidas"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Built-in & Plugin Skills"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessuna competenza condivisa"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Built-in & Plugin Skills"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nenhuma habilidade compartilhada"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Built-in & Plugin Skills"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Нет общих навыков"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keterampilan Bawaan & Plugin"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا توجد مهارات مشتركة"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Built-in & Plugin Skills"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Paylaşılan beceri yok"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilidades integradas e de plug-in"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geen gedeelde vaardigheden"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Competenze integrate e plug-in"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Żadnych wspólnych umiejętności"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wbudowane umiejętności i wtyczki"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không có kỹ năng chia sẻ"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Built-in & Plugin Skills"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่มีทักษะร่วมกัน"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak ada keterampilan bersama"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Встроенные и плагинные навыки"
           }
         }
       }
     },
-    "No Skills" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No Skills"
+    "Contributed by the app and plugins": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contributed by the app and plugins"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无技能"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "由应用与插件贡献"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無技能"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "由應用程式與外掛程式貢獻"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無技能"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "由應用程式與外掛程式貢獻"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無技能"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "由應用程式與外掛程式貢獻"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "スキルがありません"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリとプラグインによる提供"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "스킬이 없습니다"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앱 및 플러그인 제공"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keine Fähigkeiten"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Von der App und Plugins bereitgestellt"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucune compétence"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fourni par l’application et les plugins"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No hay habilidades"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aportado por la app y los plugins"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessuna abilità"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contributo dell'app e dei plugin"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sem habilidades"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contribuição do aplicativo e plug-ins"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Нет навыков"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Предоставлено приложением и плагинами"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا المهارات"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ساهم بها التطبيق والمكونات الإضافية"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Beceri Yok"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uygulama ve eklentilerin katkısıyla"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geen vaardigheden"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bijgedragen door de app en plug-ins"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Brak umiejętności"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przyczyniły się do tego aplikacja i wtyczki"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không có kỹ năng"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đóng góp bởi ứng dụng và plugin"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่มีทักษะ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สนับสนุนโดยแอปและปลั๊กอิน"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak Ada Keterampilan"
-          }
-        }
-      }
-    },
-    "No skills available for the current project." : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No skills available for the current project."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dikontribusikan oleh aplikasi dan plugin"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "当前项目没有可用技能。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aportado por la app y los plugins"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "目前專案沒有可用的技能。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przyczyniły się do tego aplikacja i wtyczki"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "目前專案沒有可用的技能。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contributed by the app and plugins"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "目前專案沒有可用的技能。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contributed by the app and plugins"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "現在のプロジェクトに利用可能なスキルがありません。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aportado por la app y los plugins"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "현재 프로젝트에 사용 가능한 스킬이 없습니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contributed by the app and plugins"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Für das aktuelle Projekt sind keine Fähigkeiten verfügbar."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fourni par l’application et les plugins"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucune compétence disponible pour le projet actuel."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contributed by the app and plugins"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No hay habilidades disponibles para el proyecto actual."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contributed by the app and plugins"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessuna competenza disponibile per il progetto corrente."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contributed by the app and plugins"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nenhuma habilidade disponível para o projeto atual."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contributed by the app and plugins"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Для текущего проекта нет навыков."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dikontribusikan oleh aplikasi dan plugin"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا توجد مهارات متاحة للمشروع الحالي."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contributed by the app and plugins"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mevcut proje için kullanılabilir beceri yok."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contribuição do aplicativo e plug-ins"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Er zijn geen vaardigheden beschikbaar voor het huidige project."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contributo dell'app e dei plugin"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Brak umiejętności dostępnych dla bieżącego projektu."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przyczyniły się do tego aplikacja i wtyczki"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không có kỹ năng nào cho dự án hiện tại."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contributed by the app and plugins"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่มีทักษะสำหรับโครงการปัจจุบัน"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak ada keterampilan yang tersedia untuk proyek saat ini."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Предоставлено приложением и плагинами"
           }
         }
       }
     },
-    "Open Skills Directory" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open Skills Directory"
+    "From .lumi/skills directory": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From .lumi/skills directory"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打开技能目录"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "来自 .lumi/skills 目录"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開啟技能目錄"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "來自 .lumi/skills 目錄"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開啟技能目錄"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "來自 .lumi/skills 目錄"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開啟技能目錄"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "來自 .lumi/skills 目錄"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "スキルディレクトリを開く"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ".lumi/skills ディレクトリから"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "스킬 디렉터리 열기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ".lumi/skills 디렉터리에서"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verzeichnis der Fähigkeiten öffnen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus dem Verzeichnis .lumi/skills"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ouvrir le répertoire des compétences"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du répertoire .lumi/skills"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abrir directorio de habilidades"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desde el directorio .lumi/skills"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apri la directory delle competenze"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dalla directory .lumi/skills"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Diretório de habilidades abertas"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Do diretório .lumi/skills"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Открытый каталог навыков"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Из каталога .lumi/skills"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "افتح دليل المهارات"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "من دليل .lumi/skills"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Beceri Dizinini Aç"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ".lumi/skills dizininden"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vaardighedenlijst openen"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vanuit de map .lumi/skills"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Otwarty katalog umiejętności"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Z katalogu .lumi/skills"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mở thư mục kỹ năng"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Từ thư mục .lumi/skills"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิดไดเรกทอรีทักษะ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "จากไดเร็กทอรี .lumi/skills"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Buka Direktori Keterampilan"
-          }
-        }
-      }
-    },
-    "Project Skills" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Project Skills"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dari direktori .lumi/skills"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "项目技能"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desde el directorio .lumi/skills"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "專案技能"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Z katalogu .lumi/skills"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "專案技能"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From .lumi/skills directory"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "專案技能"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From .lumi/skills directory"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロジェクトスキル"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desde el directorio .lumi/skills"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "프로젝트 스킬"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From .lumi/skills directory"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projektfähigkeiten"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du répertoire .lumi/skills"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Compétences du projet"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From .lumi/skills directory"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Habilidades del proyecto"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From .lumi/skills directory"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Competenze di progetto"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From .lumi/skills directory"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Habilidades de projeto"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From .lumi/skills directory"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Проектные навыки"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dari direktori .lumi/skills"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "مهارات المشروع"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From .lumi/skills directory"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Proje Becerileri"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Do diretório .lumi/skills"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projectvaardigheden"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dalla directory .lumi/skills"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Umiejętności projektowe"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Z katalogu .lumi/skills"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kỹ năng dự án"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From .lumi/skills directory"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ทักษะโครงการ"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keterampilan Proyek"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Из каталога .lumi/skills"
           }
         }
       }
     },
-    "Refresh" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Refresh"
+    "No project skills yet": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project skills yet"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "刷新"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目还没有技能"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "重新整理"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案尚無技能"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "重新整理"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案尚無技能"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "重新整理"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案尚無技能"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトスキルがまだありません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "새로고침"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 프로젝트 스킬이 없습니다"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktualisieren"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Projektsfähigkeiten"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Actualiser"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore de compétences de projet"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Actualizar"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay habilidades del proyecto"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aggiorna"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna competenza sul progetto ancora"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Atualizar"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não há habilidades de projeto"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Обновить"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Навыков проекта пока нет"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تحديث"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد مهارات المشروع حتى الآن"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Yenile"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Henüz proje becerisi yok"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vernieuwen"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nog geen projectvaardigheden"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Odśwież"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie masz jeszcze umiejętności projektowych"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Làm mới"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có kỹ năng dự án"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "รีเฟรช"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ยังไม่มีทักษะโครงการ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Segarkan"
-          }
-        }
-      }
-    },
-    "Search" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Search"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum ada keterampilan proyek"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "搜索"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay habilidades del proyecto"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "搜尋"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie masz jeszcze umiejętności projektowych"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "搜尋"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project skills yet"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "搜尋"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project skills yet"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "検索"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay habilidades del proyecto"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "검색"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project skills yet"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Suchen"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore de compétences de projet"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rechercher"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project skills yet"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Buscar"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project skills yet"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cerca"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project skills yet"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pesquisar"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project skills yet"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Поиск"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum ada keterampilan proyek"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "بحث"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project skills yet"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ara"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não há habilidades de projeto"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zoeken"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna competenza sul progetto ancora"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Szukaj"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie masz jeszcze umiejętności projektowych"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tìm kiếm"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project skills yet"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ค้นหา"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cari"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Навыков проекта пока нет"
           }
         }
       }
     },
-    "Select a project" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Select a project"
+    "No projects yet": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No projects yet"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "选择一个项目"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还没有项目"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選擇專案"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚無專案"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選擇專案"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚無專案"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選擇專案"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚無專案"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロジェクトを選択"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトがまだありません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "프로젝트 선택"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 프로젝트가 없습니다"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projekt auswählen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Projekte"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choisir un projet"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore de projets"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seleccionar un proyecto"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay proyectos"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seleziona un progetto"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun progetto ancora"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecione um projeto"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não há projetos"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Выберите проект"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пока нет проектов"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اختر مشروعًا"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد مشاريع حتى الآن"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bir proje seçin"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Henüz proje yok"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecteer een project"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nog geen projecten"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wybierz projekt"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie ma jeszcze żadnych projektów"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chọn một dự án"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có dự án nào"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เลือกโครงการ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ยังไม่มีโครงการ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pilih proyek"
-          }
-        }
-      }
-    },
-    "Skills" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Skills"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum ada proyek"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "技能"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay proyectos"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "技能"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie ma jeszcze żadnych projektów"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "技能"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No projects yet"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "技能"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No projects yet"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "スキル"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay proyectos"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "스킬"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No projects yet"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fähigkeiten"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore de projets"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Compétences"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No projects yet"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Habilidades"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No projects yet"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abilità"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No projects yet"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Habilidades"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No projects yet"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Навыки"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum ada proyek"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "المهارات"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No projects yet"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Beceriler"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não há projetos"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vaardigheden"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun progetto ancora"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Umiejętności"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie ma jeszcze żadnych projektów"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kỹ năng"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No projects yet"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ทักษะ"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keterampilan"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пока нет проектов"
           }
         }
       }
     },
-    "View project skills and contributed skills" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "View project skills and contributed skills"
+    "No shared skills": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No shared skills"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "查看项目技能与插件贡献的技能"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有通用技能"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "查看專案技能與外掛程式貢獻的技能"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有通用技能"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "查看專案技能與外掛程式貢獻的技能"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有通用技能"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "查看專案技能與外掛程式貢獻的技能"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有通用技能"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロジェクトスキルと提供されたスキルを表示"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "共有スキルがありません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "프로젝트 스킬 및 제공된 스킬 보기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "공유 스킬이 없습니다"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projektfähigkeiten und bereitgestellte Fähigkeiten anzeigen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine gemeinsamen Fähigkeiten"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Voir les compétences du projet et celles fournies"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune compétence partagée"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ver habilidades del proyecto y aportadas"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay habilidades compartidas"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Visualizza le competenze del progetto e le competenze fornite"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna competenza condivisa"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Visualizar habilidades do projeto e habilidades contribuídas"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma habilidade compartilhada"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Просмотр навыков проекта и внесенных навыков"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет общих навыков"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "عرض مهارات المشروع والمهارات المساهمة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد مهارات مشتركة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Proje becerilerini ve katkıda bulunulan becerileri görüntüleyin"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paylaşılan beceri yok"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bekijk projectvaardigheden en bijgedragen vaardigheden"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen gedeelde vaardigheden"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wyświetl umiejętności projektowe i wniesione umiejętności"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Żadnych wspólnych umiejętności"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xem kỹ năng dự án và kỹ năng đóng góp"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có kỹ năng chia sẻ"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ดูทักษะของโครงการและทักษะที่มีส่วนร่วม"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่มีทักษะร่วมกัน"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lihat keterampilan proyek dan keterampilan yang dikontribusikan"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada keterampilan bersama"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay habilidades compartidas"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Żadnych wspólnych umiejętności"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No shared skills"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No shared skills"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay habilidades compartidas"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No shared skills"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune compétence partagée"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No shared skills"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No shared skills"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No shared skills"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No shared skills"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada keterampilan bersama"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No shared skills"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma habilidade compartilhada"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna competenza condivisa"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Żadnych wspólnych umiejętności"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No shared skills"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет общих навыков"
           }
         }
       }
     },
-    "无可用技能" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No skills available"
+    "No Skills": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Skills"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无可用技能"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无技能"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无可用技能"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無技能"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无可用技能"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無技能"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无可用技能"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無技能"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "利用可能なスキルがありません"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スキルがありません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "사용 가능한 스킬이 없습니다"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "스킬이 없습니다"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keine Fähigkeiten verfügbar"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Fähigkeiten"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucune compétence disponible"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune compétence"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No hay habilidades disponibles"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay habilidades"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessuna competenza disponibile"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna abilità"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nenhuma habilidade disponível"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem habilidades"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Нет доступных навыков"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет навыков"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا توجد مهارات متاحة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا المهارات"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kullanılabilir beceri yok"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beceri Yok"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geen vaardigheden beschikbaar"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen vaardigheden"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Brak dostępnych umiejętności"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak umiejętności"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không có kỹ năng nào"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có kỹ năng"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่มีทักษะที่มีอยู่"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่มีทักษะ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak ada keterampilan yang tersedia"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak Ada Keterampilan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay habilidades"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak umiejętności"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Skills"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Skills"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay habilidades"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Skills"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune compétence"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Skills"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Skills"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Skills"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Skills"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak Ada Keterampilan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Skills"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem habilidades"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna abilità"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak umiejętności"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Skills"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет навыков"
+          }
+        }
+      }
+    },
+    "No skills available for the current project.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available for the current project."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前项目没有可用技能。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前專案沒有可用的技能。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前專案沒有可用的技能。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前專案沒有可用的技能。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在のプロジェクトに利用可能なスキルがありません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 프로젝트에 사용 가능한 스킬이 없습니다."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für das aktuelle Projekt sind keine Fähigkeiten verfügbar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune compétence disponible pour le projet actuel."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay habilidades disponibles para el proyecto actual."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna competenza disponibile per il progetto corrente."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma habilidade disponível para o projeto atual."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для текущего проекта нет навыков."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد مهارات متاحة للمشروع الحالي."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mevcut proje için kullanılabilir beceri yok."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Er zijn geen vaardigheden beschikbaar voor het huidige project."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak umiejętności dostępnych dla bieżącego projektu."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có kỹ năng nào cho dự án hiện tại."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่มีทักษะสำหรับโครงการปัจจุบัน"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada keterampilan yang tersedia untuk proyek saat ini."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay habilidades disponibles para el proyecto actual."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak umiejętności dostępnych dla bieżącego projektu."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available for the current project."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available for the current project."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay habilidades disponibles para el proyecto actual."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available for the current project."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune compétence disponible pour le projet actuel."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available for the current project."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available for the current project."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available for the current project."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available for the current project."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada keterampilan yang tersedia untuk proyek saat ini."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available for the current project."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma habilidade disponível para o projeto atual."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna competenza disponibile per il progetto corrente."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak umiejętności dostępnych dla bieżącego projektu."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available for the current project."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для текущего проекта нет навыков."
+          }
+        }
+      }
+    },
+    "Open Skills Directory": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Skills Directory"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开技能目录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟技能目錄"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟技能目錄"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟技能目錄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スキルディレクトリを開く"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "스킬 디렉터리 열기"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verzeichnis der Fähigkeiten öffnen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir le répertoire des compétences"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir directorio de habilidades"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri la directory delle competenze"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diretório de habilidades abertas"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открытый каталог навыков"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح دليل المهارات"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beceri Dizinini Aç"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaardighedenlijst openen"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwarty katalog umiejętności"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở thư mục kỹ năng"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เปิดไดเรกทอรีทักษะ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Direktori Keterampilan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir directorio de habilidades"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwarty katalog umiejętności"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Skills Directory"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Skills Directory"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir directorio de habilidades"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Skills Directory"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir le répertoire des compétences"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Skills Directory"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Skills Directory"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Skills Directory"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Skills Directory"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Direktori Keterampilan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Skills Directory"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diretório de habilidades abertas"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri la directory delle competenze"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwarty katalog umiejętności"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Skills Directory"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открытый каталог навыков"
+          }
+        }
+      }
+    },
+    "Project Skills": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Skills"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目技能"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案技能"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案技能"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案技能"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトスキル"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 스킬"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projektfähigkeiten"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compétences du projet"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilidades del proyecto"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Competenze di progetto"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilidades de projeto"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проектные навыки"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مهارات المشروع"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proje Becerileri"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projectvaardigheden"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umiejętności projektowe"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kỹ năng dự án"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ทักษะโครงการ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keterampilan Proyek"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilidades del proyecto"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umiejętności projektowe"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Skills"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Skills"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilidades del proyecto"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Skills"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compétences du projet"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Skills"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Skills"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Skills"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Skills"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keterampilan Proyek"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Skills"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilidades de projeto"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Competenze di progetto"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umiejętności projektowe"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Skills"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проектные навыки"
+          }
+        }
+      }
+    },
+    "Refresh": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刷新"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新整理"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新整理"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新整理"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새로고침"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualisieren"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualiser"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiorna"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atualizar"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обновить"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحديث"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yenile"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vernieuwen"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odśwież"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Làm mới"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "รีเฟรช"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segarkan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizar"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odśwież"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizar"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualiser"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segarkan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atualizar"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiorna"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odśwież"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обновить"
+          }
+        }
+      }
+    },
+    "Search": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜尋"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜尋"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜尋"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "検索"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "검색"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suchen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pesquisar"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поиск"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بحث"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ara"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoeken"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szukaj"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tìm kiếm"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ค้นหา"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cari"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szukaj"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cari"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pesquisar"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szukaj"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поиск"
+          }
+        }
+      }
+    },
+    "Select a project": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a project"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择一个项目"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇專案"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇專案"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇專案"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトを選択"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 선택"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projekt auswählen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir un projet"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccionar un proyecto"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona un progetto"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecione um projeto"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите проект"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر مشروعًا"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir proje seçin"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecteer een project"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz projekt"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn một dự án"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เลือกโครงการ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih proyek"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccionar un proyecto"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz projekt"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a project"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a project"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccionar un proyecto"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a project"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir un projet"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a project"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a project"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a project"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a project"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih proyek"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a project"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecione um projeto"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona un progetto"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz projekt"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a project"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите проект"
+          }
+        }
+      }
+    },
+    "Skills": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skills"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "技能"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "技能"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "技能"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "技能"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スキル"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "스킬"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fähigkeiten"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compétences"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilidades"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abilità"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilidades"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Навыки"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المهارات"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beceriler"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaardigheden"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umiejętności"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kỹ năng"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ทักษะ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keterampilan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilidades"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umiejętności"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skills"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skills"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilidades"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skills"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compétences"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skills"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skills"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skills"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skills"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keterampilan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skills"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilidades"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abilità"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umiejętności"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skills"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Навыки"
+          }
+        }
+      }
+    },
+    "View project skills and contributed skills": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View project skills and contributed skills"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查看项目技能与插件贡献的技能"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查看專案技能與外掛程式貢獻的技能"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查看專案技能與外掛程式貢獻的技能"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查看專案技能與外掛程式貢獻的技能"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトスキルと提供されたスキルを表示"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 스킬 및 제공된 스킬 보기"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projektfähigkeiten und bereitgestellte Fähigkeiten anzeigen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir les compétences du projet et celles fournies"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver habilidades del proyecto y aportadas"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualizza le competenze del progetto e le competenze fornite"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualizar habilidades do projeto e habilidades contribuídas"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Просмотр навыков проекта и внесенных навыков"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض مهارات المشروع والمهارات المساهمة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proje becerilerini ve katkıda bulunulan becerileri görüntüleyin"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bekijk projectvaardigheden en bijgedragen vaardigheden"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyświetl umiejętności projektowe i wniesione umiejętności"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem kỹ năng dự án và kỹ năng đóng góp"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ดูทักษะของโครงการและทักษะที่มีส่วนร่วม"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lihat keterampilan proyek dan keterampilan yang dikontribusikan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver habilidades del proyecto y aportadas"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyświetl umiejętności projektowe i wniesione umiejętności"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View project skills and contributed skills"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View project skills and contributed skills"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver habilidades del proyecto y aportadas"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View project skills and contributed skills"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir les compétences du projet et celles fournies"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View project skills and contributed skills"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View project skills and contributed skills"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View project skills and contributed skills"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View project skills and contributed skills"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lihat keterampilan proyek dan keterampilan yang dikontribusikan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View project skills and contributed skills"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualizar habilidades do projeto e habilidades contribuídas"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualizza le competenze del progetto e le competenze fornite"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyświetl umiejętności projektowe i wniesione umiejętności"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View project skills and contributed skills"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Просмотр навыков проекта и внесенных навыков"
+          }
+        }
+      }
+    },
+    "无可用技能": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无可用技能"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无可用技能"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无可用技能"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无可用技能"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "利用可能なスキルがありません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사용 가능한 스킬이 없습니다"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Fähigkeiten verfügbar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune compétence disponible"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay habilidades disponibles"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna competenza disponibile"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma habilidade disponível"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет доступных навыков"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد مهارات متاحة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kullanılabilir beceri yok"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen vaardigheden beschikbaar"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak dostępnych umiejętności"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có kỹ năng nào"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่มีทักษะที่มีอยู่"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada keterampilan yang tersedia"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay habilidades disponibles"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak dostępnych umiejętności"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay habilidades disponibles"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune compétence disponible"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada keterampilan yang tersedia"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma habilidade disponível"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna competenza disponibile"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak dostępnych umiejętności"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No skills available"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет доступных навыков"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

@@ -1,1122 +1,2094 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "%lld requests" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld requests"
+  "sourceLanguage": "en",
+  "strings": {
+    "%lld requests": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 次请求"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 次请求"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 次請求"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 次請求"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 次請求"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 次請求"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 次請求"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 次請求"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 件のリクエスト"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 件のリクエスト"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "요청 %lld개"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "요청 %lld개"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld Anfragen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Anfragen"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld requêtes"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requêtes"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld solicitudes"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld solicitudes"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld richieste"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld richieste"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld solicitações"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld solicitações"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld запросов"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld запросов"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "عدد %lld من الطلبات"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عدد %lld من الطلبات"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld istekler"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld istekler"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld verzoeken"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld verzoeken"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld żądań"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld żądań"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "yêu cầu %lld"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "yêu cầu %lld"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "คำขอ %lld"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "คำขอ %lld"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld permintaan"
-          }
-        }
-      }
-    },
-    "Elapsed time unavailable" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elapsed time unavailable"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld permintaan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "用时不可用"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld solicitudes"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "用時不可用"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld żądań"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "用時不可用"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "用時不可用"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "経過時間を取得できません"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld solicitudes"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "경과 시간을 사용할 수 없음"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verstrichene Zeit nicht verfügbar"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requêtes"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temps écoulé indisponible"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tiempo transcurrido no disponible"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tempo trascorso non disponibile"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tempo decorrido indisponível"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Прошедшее время недоступно"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld permintaan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الوقت المنقضي غير متاح"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geçen süre kullanılamıyor"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld solicitações"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verstreken tijd niet beschikbaar"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld richieste"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Czas, który upłynął, jest niedostępny"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld żądań"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thời gian đã trôi qua không có sẵn"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เวลาที่ผ่านไปไม่สามารถใช้งานได้"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Waktu yang telah berlalu tidak tersedia"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld запросов"
           }
         }
       }
     },
-    "Elapsed time unavailable: click for details" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elapsed time unavailable: click for details"
+    "Elapsed time unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "用时不可用：点击查看详情"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用时不可用"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "用時不可用：點擊查看詳情"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用時不可用"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "用時不可用：點擊查看詳情"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用時不可用"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "用時不可用：點擊查看詳情"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用時不可用"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "経過時間を取得できません: 詳細をクリック"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "経過時間を取得できません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "경과 시간을 사용할 수 없음: 자세히 보기 클릭"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "경과 시간을 사용할 수 없음"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verstrichene Zeit nicht verfügbar: Details anzeigen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verstrichene Zeit nicht verfügbar"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temps écoulé indisponible : cliquez pour les détails"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temps écoulé indisponible"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tiempo transcurrido no disponible: haz clic para ver detalles"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo transcurrido no disponible"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tempo trascorso non disponibile: fare clic per i dettagli"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo trascorso non disponibile"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tempo decorrido indisponível: clique para detalhes"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo decorrido indisponível"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Прошедшее время недоступно: нажмите, чтобы узнать подробности"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прошедшее время недоступно"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الوقت المنقضي غير متاح: انقر للحصول على التفاصيل"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الوقت المنقضي غير متاح"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geçen süre kullanılamıyor: ayrıntılar için tıklayın"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geçen süre kullanılamıyor"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verstreken tijd niet beschikbaar: klik voor details"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verstreken tijd niet beschikbaar"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Czas, który upłynął, jest niedostępny: kliknij, aby wyświetlić szczegóły"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czas, który upłynął, jest niedostępny"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thời gian đã trôi qua không có sẵn: nhấp để biết chi tiết"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thời gian đã trôi qua không có sẵn"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เวลาที่ผ่านไปไม่พร้อมใช้งาน: คลิกเพื่อดูรายละเอียด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เวลาที่ผ่านไปไม่สามารถใช้งานได้"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Waktu yang telah berlalu tidak tersedia: klik untuk detailnya"
-          }
-        }
-      }
-    },
-    "First token wait" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "First token wait"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waktu yang telah berlalu tidak tersedia"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "等待首 token"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo transcurrido no disponible"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "等待首 token"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czas, który upłynął, jest niedostępny"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "等待首 token"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "等待首 token"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最初のトークン待ち"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo transcurrido no disponible"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "첫 토큰 대기"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Warten auf das erste Token"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temps écoulé indisponible"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Attente du premier jeton"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Espera del primer token"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Prima attesa del gettone"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Espera do primeiro token"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ожидание первого токена"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waktu yang telah berlalu tidak tersedia"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "أول رمز الانتظار"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "İlk jeton bekleme"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo decorrido indisponível"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eerste token wacht"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo trascorso non disponibile"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pierwsze oczekiwanie na token"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czas, który upłynął, jest niedostępny"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đợi mã thông báo đầu tiên"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "โทเค็นแรกรอ"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tunggu tanda pertama"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прошедшее время недоступно"
           }
         }
       }
     },
-    "Generation" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Generation"
+    "Elapsed time unavailable: click for details": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable: click for details"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "生成时长"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用时不可用：点击查看详情"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "生成時長"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用時不可用：點擊查看詳情"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "生成時長"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用時不可用：點擊查看詳情"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "生成時長"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用時不可用：點擊查看詳情"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "生成"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "経過時間を取得できません: 詳細をクリック"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "생성"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "경과 시간을 사용할 수 없음: 자세히 보기 클릭"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Generierung"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verstrichene Zeit nicht verfügbar: Details anzeigen"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Génération"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temps écoulé indisponible : cliquez pour les détails"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Generación"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo transcurrido no disponible: haz clic para ver detalles"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Generazione"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo trascorso non disponibile: fare clic per i dettagli"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geração"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo decorrido indisponível: clique para detalhes"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Поколение"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прошедшее время недоступно: нажмите, чтобы узнать подробности"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "جيل"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الوقت المنقضي غير متاح: انقر للحصول على التفاصيل"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nesil"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geçen süre kullanılamıyor: ayrıntılar için tıklayın"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Generatie"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verstreken tijd niet beschikbaar: klik voor details"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pokolenie"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czas, który upłynął, jest niedostępny: kliknij, aby wyświetlić szczegóły"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "thế hệ"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thời gian đã trôi qua không có sẵn: nhấp để biết chi tiết"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "รุ่น"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เวลาที่ผ่านไปไม่พร้อมใช้งาน: คลิกเพื่อดูรายละเอียด"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Generasi"
-          }
-        }
-      }
-    },
-    "LLM Time" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LLM Time"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waktu yang telah berlalu tidak tersedia: klik untuk detailnya"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "大模型用时"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo transcurrido no disponible: haz clic para ver detalles"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "大模型用時"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czas, który upłynął, jest niedostępny: kliknij, aby wyświetlić szczegóły"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "大模型用時"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable: click for details"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "大模型用時"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable: click for details"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LLM 時間"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo transcurrido no disponible: haz clic para ver detalles"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LLM 시간"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable: click for details"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LLM-Zeit"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temps écoulé indisponible : cliquez pour les détails"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temps LLM"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable: click for details"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tiempo de LLM"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable: click for details"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Orario LLM"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable: click for details"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Horário do LLM"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable: click for details"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Время магистратуры"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waktu yang telah berlalu tidak tersedia: klik untuk detailnya"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "وقت ماجستير"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable: click for details"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Yüksek Lisans Süresi"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo decorrido indisponível: clique para detalhes"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LLM-tijd"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo trascorso non disponibile: fare clic per i dettagli"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Czas LLM"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czas, który upłynął, jest niedostępny: kliknij, aby wyświetlić szczegóły"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Giờ LLM"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elapsed time unavailable: click for details"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เวลาแอลเอ็ม"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Waktu LLM"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прошедшее время недоступно: нажмите, чтобы узнать подробности"
           }
         }
       }
     },
-    "No conversation selected, or the model has not reported any timing yet." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No conversation selected, or the model has not reported any timing yet."
+    "First token wait": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First token wait"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未选择对话，或模型尚未上报耗时数据。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待首 token"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選擇對話，或模型尚未回報耗時數據。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待首 token"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選擇對話，或模型尚未回報耗時數據。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待首 token"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選擇對話，或模型尚未回報耗時數據。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待首 token"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "会話が選択されていないか、モデルがまだタイミング情報を報告していません。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最初のトークン待ち"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "선택된 대화가 없거나 모델이 아직 시간 정보를 보고하지 않았습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "첫 토큰 대기"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keine Unterhaltung ausgewählt oder das Modell hat noch keine Zeiten gemeldet."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warten auf das erste Token"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucune conversation sélectionnée ou le modèle n’a pas encore signalé de durées."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attente du premier jeton"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se seleccionó ninguna conversación o el modelo aún no ha informado de tiempos."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espera del primer token"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessuna conversazione selezionata oppure la modella non ha ancora segnalato alcun orario."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prima attesa del gettone"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nenhuma conversa selecionada ou a modelo ainda não relatou nenhum momento."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espera do primeiro token"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Разговор не выбран, или модель еще не сообщила о времени."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ожидание первого токена"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لم يتم تحديد أي محادثة، أو أن النموذج لم يبلغ عن أي توقيت حتى الآن."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أول رمز الانتظار"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hiçbir konuşma seçilmedi veya model henüz herhangi bir zamanlama bildirmedi."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İlk jeton bekleme"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Er is geen gesprek geselecteerd, of het model heeft nog geen timing gerapporteerd."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eerste token wacht"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie wybrano żadnej rozmowy lub model nie zgłosił jeszcze żadnego terminu."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pierwsze oczekiwanie na token"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chưa có cuộc trò chuyện nào được chọn hoặc mô hình chưa báo cáo bất kỳ thời gian nào."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đợi mã thông báo đầu tiên"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ยังไม่ได้เลือกการสนทนา หรือแบบจำลองยังไม่ได้รายงานช่วงเวลาใดๆ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "โทเค็นแรกรอ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak ada percakapan yang dipilih, atau model belum melaporkan waktunya."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tunggu tanda pertama"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espera del primer token"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pierwsze oczekiwanie na token"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First token wait"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First token wait"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espera del primer token"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First token wait"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attente du premier jeton"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First token wait"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First token wait"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First token wait"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First token wait"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tunggu tanda pertama"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First token wait"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espera do primeiro token"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prima attesa del gettone"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pierwsze oczekiwanie na token"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First token wait"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ожидание первого токена"
           }
         }
       }
     },
-    "Total LLM time: %@ (%lld requests)" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total LLM time: %@ (%lld requests)"
+    "Generation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generation"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "大模型总用时：%@（%lld 次请求）"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "生成时长"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "大模型總用時：%@（%lld 次請求）"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "生成時長"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "大模型總用時：%@（%lld 次請求）"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "生成時長"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "大模型總用時：%@（%lld 次請求）"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "生成時長"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LLM 合計時間: %@ (%lld リクエスト)"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "生成"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LLM 총 시간: %@ (%lld회 요청)"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "생성"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gesamte LLM-Zeit: %@ (%lld Anfragen)"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generierung"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temps LLM total : %@ (%lld requêtes)"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Génération"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tiempo total de LLM: %@ (%lld solicitudes)"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generación"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total LLM time: %@ (%lld requests)"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generazione"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tempo total de LLM: %@ (%lld solicitações)"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geração"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Общее время LLM: %@ (%lld запросов)"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поколение"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إجمالي وقت LLM: %@ (%lld طلبات)"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جيل"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toplam LLM süresi: %@ (%lld istekleri)"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nesil"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Totale LLM-tijd: %@ (%lld verzoeken)"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generatie"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Całkowity czas LLM: %@ (%lld żądań)"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokolenie"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total LLM time: %@ (%lld requests)"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "thế hệ"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เวลา LLM ทั้งหมด: %@ (%lld คำขอ)"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "รุ่น"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total LLM time: %@ (%lld requests)"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generasi"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generación"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokolenie"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generation"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generation"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generación"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generation"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Génération"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generation"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generation"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generation"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generation"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generasi"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generation"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geração"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generazione"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokolenie"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generation"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поколение"
           }
         }
       }
     },
-    "Total time" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total time"
+    "LLM Time": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM Time"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "总用时"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大模型用时"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "總用時"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大模型用時"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "總用時"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大模型用時"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "總用時"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大模型用時"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "合計時間"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM 時間"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "총 시간"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM 시간"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gesamtzeit"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM-Zeit"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temps total"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temps LLM"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tiempo total"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo de LLM"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tempo totale"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orario LLM"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tempo total"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horário do LLM"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Общее время"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Время магистратуры"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الوقت الإجمالي"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وقت ماجستير"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toplam süre"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yüksek Lisans Süresi"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Totale tijd"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM-tijd"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Całkowity czas"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czas LLM"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tổng thời gian"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giờ LLM"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เวลาทั้งหมด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เวลาแอลเอ็ม"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total waktu"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waktu LLM"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo de LLM"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czas LLM"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM Time"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM Time"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo de LLM"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM Time"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temps LLM"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM Time"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM Time"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM Time"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM Time"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waktu LLM"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM Time"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horário do LLM"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orario LLM"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czas LLM"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM Time"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Время магистратуры"
+          }
+        }
+      }
+    },
+    "No conversation selected, or the model has not reported any timing yet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the model has not reported any timing yet."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未选择对话，或模型尚未上报耗时数据。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選擇對話，或模型尚未回報耗時數據。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選擇對話，或模型尚未回報耗時數據。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選擇對話，或模型尚未回報耗時數據。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会話が選択されていないか、モデルがまだタイミング情報を報告していません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택된 대화가 없거나 모델이 아직 시간 정보를 보고하지 않았습니다."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Unterhaltung ausgewählt oder das Modell hat noch keine Zeiten gemeldet."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune conversation sélectionnée ou le modèle n’a pas encore signalé de durées."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se seleccionó ninguna conversación o el modelo aún no ha informado de tiempos."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna conversazione selezionata oppure la modella non ha ancora segnalato alcun orario."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma conversa selecionada ou a modelo ainda não relatou nenhum momento."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разговор не выбран, или модель еще не сообщила о времени."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم تحديد أي محادثة، أو أن النموذج لم يبلغ عن أي توقيت حتى الآن."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiçbir konuşma seçilmedi veya model henüz herhangi bir zamanlama bildirmedi."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Er is geen gesprek geselecteerd, of het model heeft nog geen timing gerapporteerd."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano żadnej rozmowy lub model nie zgłosił jeszcze żadnego terminu."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có cuộc trò chuyện nào được chọn hoặc mô hình chưa báo cáo bất kỳ thời gian nào."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ยังไม่ได้เลือกการสนทนา หรือแบบจำลองยังไม่ได้รายงานช่วงเวลาใดๆ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada percakapan yang dipilih, atau model belum melaporkan waktunya."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se seleccionó ninguna conversación o el modelo aún no ha informado de tiempos."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano żadnej rozmowy lub model nie zgłosił jeszcze żadnego terminu."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the model has not reported any timing yet."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the model has not reported any timing yet."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se seleccionó ninguna conversación o el modelo aún no ha informado de tiempos."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the model has not reported any timing yet."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune conversation sélectionnée ou le modèle n’a pas encore signalé de durées."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the model has not reported any timing yet."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the model has not reported any timing yet."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the model has not reported any timing yet."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the model has not reported any timing yet."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada percakapan yang dipilih, atau model belum melaporkan waktunya."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the model has not reported any timing yet."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma conversa selecionada ou a modelo ainda não relatou nenhum momento."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna conversazione selezionata oppure la modella non ha ancora segnalato alcun orario."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano żadnej rozmowy lub model nie zgłosił jeszcze żadnego terminu."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the model has not reported any timing yet."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разговор не выбран, или модель еще не сообщила о времени."
+          }
+        }
+      }
+    },
+    "Total LLM time: %@ (%lld requests)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total LLM time: %@ (%lld requests)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大模型总用时：%@（%lld 次请求）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大模型總用時：%@（%lld 次請求）"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大模型總用時：%@（%lld 次請求）"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大模型總用時：%@（%lld 次請求）"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM 合計時間: %@ (%lld リクエスト)"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM 총 시간: %@ (%lld회 요청)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesamte LLM-Zeit: %@ (%lld Anfragen)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temps LLM total : %@ (%lld requêtes)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo total de LLM: %@ (%lld solicitudes)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total LLM time: %@ (%lld requests)"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo total de LLM: %@ (%lld solicitações)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Общее время LLM: %@ (%lld запросов)"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إجمالي وقت LLM: %@ (%lld طلبات)"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toplam LLM süresi: %@ (%lld istekleri)"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totale LLM-tijd: %@ (%lld verzoeken)"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Całkowity czas LLM: %@ (%lld żądań)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total LLM time: %@ (%lld requests)"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เวลา LLM ทั้งหมด: %@ (%lld คำขอ)"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total LLM time: %@ (%lld requests)"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo total de LLM: %@ (%lld solicitudes)"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Całkowity czas LLM: %@ (%lld żądań)"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total LLM time: %@ (%lld requests)"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total LLM time: %@ (%lld requests)"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo total de LLM: %@ (%lld solicitudes)"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total LLM time: %@ (%lld requests)"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temps LLM total : %@ (%lld requêtes)"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total LLM time: %@ (%lld requests)"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total LLM time: %@ (%lld requests)"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total LLM time: %@ (%lld requests)"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total LLM time: %@ (%lld requests)"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total LLM time: %@ (%lld requests)"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total LLM time: %@ (%lld requests)"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo total de LLM: %@ (%lld solicitações)"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total LLM time: %@ (%lld requests)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Całkowity czas LLM: %@ (%lld żądań)"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total LLM time: %@ (%lld requests)"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Общее время LLM: %@ (%lld запросов)"
+          }
+        }
+      }
+    },
+    "Total time": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total time"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "总用时"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "總用時"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "總用時"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "總用時"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "合計時間"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "총 시간"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesamtzeit"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temps total"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo total"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo totale"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo total"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Общее время"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الوقت الإجمالي"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toplam süre"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totale tijd"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Całkowity czas"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tổng thời gian"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เวลาทั้งหมด"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total waktu"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo total"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Całkowity czas"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total time"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total time"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo total"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total time"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temps total"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total time"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total time"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total time"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total time"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total waktu"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total time"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo total"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo totale"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Całkowity czas"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total time"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Общее время"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

@@ -1,1122 +1,2094 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "%lld requests" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld requests"
+  "sourceLanguage": "en",
+  "strings": {
+    "%lld requests": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 次请求"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 次请求"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 次請求"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 次請求"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 次請求"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 次請求"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 次請求"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 次請求"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 件のリクエスト"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 件のリクエスト"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "요청 %lld개"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "요청 %lld개"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld Anfragen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Anfragen"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld requêtes"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requêtes"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld solicitudes"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld solicitudes"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld richieste"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld richieste"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld solicitações"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld solicitações"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld запросов"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld запросов"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "عدد %lld من الطلبات"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عدد %lld من الطلبات"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld istekler"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld istekler"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld verzoeken"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld verzoeken"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld żądań"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld żądań"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "yêu cầu %lld"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "yêu cầu %lld"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "คำขอ %lld"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "คำขอ %lld"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld permintaan"
-          }
-        }
-      }
-    },
-    "Input" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Input"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld permintaan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "输入"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld solicitudes"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "輸入"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld żądań"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "輸入"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "輸入"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "入力"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld solicitudes"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "입력"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eingabe"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requêtes"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Entrée"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Entrada"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ingresso"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Entrada"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ввод"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld permintaan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الإدخال"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Giriş"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld solicitações"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Invoer"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld richieste"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wejście"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld żądań"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "đầu vào"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อินพุต"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Masukan"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld запросов"
           }
         }
       }
     },
-    "No conversation selected, or the provider has not reported token usage yet." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No conversation selected, or the provider has not reported token usage yet."
+    "Input": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未选择对话，或供应商尚未上报 token 用量。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選擇對話，或供應商尚未回報 token 用量。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選擇對話，或供應商尚未回報 token 用量。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選擇對話，或供應商尚未回報 token 用量。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "会話が選択されていないか、プロバイダーがまだトークン使用量を報告していません。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "선택된 대화가 없거나 제공자가 아직 토큰 사용량을 보고하지 않았습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "입력"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keine Unterhaltung ausgewählt oder der Anbieter hat noch keine Token-Nutzung gemeldet."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eingabe"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucune conversation sélectionnée ou le fournisseur n’a pas encore signalé d’utilisation de jetons."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrée"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se seleccionó ninguna conversación o el proveedor aún no ha informado del uso de tokens."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessuna conversazione selezionata oppure il provider non ha ancora segnalato l'utilizzo del token."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingresso"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nenhuma conversa selecionada ou o provedor ainda não relatou o uso do token."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ни один разговор не выбран, или провайдер еще не сообщил об использовании токена."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ввод"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لم يتم تحديد أي محادثة، أو لم يبلغ الموفر عن استخدام الرمز المميز حتى الآن."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإدخال"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hiçbir konuşma seçilmedi veya sağlayıcı henüz belirteç kullanımını bildirmedi."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giriş"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Er is geen gesprek geselecteerd of de provider heeft het tokengebruik nog niet gerapporteerd."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invoer"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie wybrano żadnej rozmowy lub dostawca nie zgłosił jeszcze użycia tokena."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wejście"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chưa có cuộc trò chuyện nào được chọn hoặc nhà cung cấp chưa báo cáo việc sử dụng mã thông báo."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "đầu vào"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ยังไม่ได้เลือกการสนทนา หรือผู้ให้บริการยังไม่ได้รายงานการใช้โทเค็น"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อินพุต"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak ada percakapan yang dipilih, atau penyedia belum melaporkan penggunaan token."
-          }
-        }
-      }
-    },
-    "Output" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Output"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masukan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "输出"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "輸出"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wejście"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "輸出"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "輸出"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "出力"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "출력"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ausgabe"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrée"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sortie"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Salida"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uscita"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Saída"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Выход"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masukan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الإخراج"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Çıkış"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uitvoer"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingresso"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wyjście"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wejście"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "đầu ra"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เอาท์พุต"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keluaran"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ввод"
           }
         }
       }
     },
-    "Token Usage" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token Usage"
+    "No conversation selected, or the provider has not reported token usage yet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the provider has not reported token usage yet."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未选择对话，或供应商尚未上报 token 用量。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選擇對話，或供應商尚未回報 token 用量。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選擇對話，或供應商尚未回報 token 用量。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選擇對話，或供應商尚未回報 token 用量。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "トークン使用量"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会話が選択されていないか、プロバイダーがまだトークン使用量を報告していません。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "토큰 사용량"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택된 대화가 없거나 제공자가 아직 토큰 사용량을 보고하지 않았습니다."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token-Nutzung"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Unterhaltung ausgewählt oder der Anbieter hat noch keine Token-Nutzung gemeldet."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Utilisation des jetons"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune conversation sélectionnée ou le fournisseur n’a pas encore signalé d’utilisation de jetons."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uso de tokens"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se seleccionó ninguna conversación o el proveedor aún no ha informado del uso de tokens."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Utilizzo dei gettoni"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna conversazione selezionata oppure il provider non ha ancora segnalato l'utilizzo del token."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uso de token"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma conversa selecionada ou o provedor ainda não relatou o uso do token."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Использование токена"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ни один разговор не выбран, или провайдер еще не сообщил об использовании токена."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "استخدام الرمز المميز"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم تحديد أي محادثة، أو لم يبلغ الموفر عن استخدام الرمز المميز حتى الآن."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jeton Kullanımı"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiçbir konuşma seçilmedi veya sağlayıcı henüz belirteç kullanımını bildirmedi."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tokengebruik"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Er is geen gesprek geselecteerd of de provider heeft het tokengebruik nog niet gerapporteerd."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Użycie tokena"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano żadnej rozmowy lub dostawca nie zgłosił jeszcze użycia tokena."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sử dụng mã thông báo"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có cuộc trò chuyện nào được chọn hoặc nhà cung cấp chưa báo cáo việc sử dụng mã thông báo."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การใช้โทเค็น"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ยังไม่ได้เลือกการสนทนา หรือผู้ให้บริการยังไม่ได้รายงานการใช้โทเค็น"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Penggunaan Token"
-          }
-        }
-      }
-    },
-    "Token usage unavailable" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token usage unavailable"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada percakapan yang dipilih, atau penyedia belum melaporkan penggunaan token."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量不可用"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se seleccionó ninguna conversación o el proveedor aún no ha informado del uso de tokens."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量不可用"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano żadnej rozmowy lub dostawca nie zgłosił jeszcze użycia tokena."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量不可用"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the provider has not reported token usage yet."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量不可用"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the provider has not reported token usage yet."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "トークン使用量を取得できません"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se seleccionó ninguna conversación o el proveedor aún no ha informado del uso de tokens."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "토큰 사용량을 사용할 수 없음"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the provider has not reported token usage yet."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token-Nutzung nicht verfügbar"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune conversation sélectionnée ou le fournisseur n’a pas encore signalé d’utilisation de jetons."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Utilisation des jetons indisponible"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the provider has not reported token usage yet."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uso de tokens no disponible"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the provider has not reported token usage yet."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Utilizzo del token non disponibile"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the provider has not reported token usage yet."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uso de token indisponível"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the provider has not reported token usage yet."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Использование токена недоступно"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada percakapan yang dipilih, atau penyedia belum melaporkan penggunaan token."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "استخدام الرمز المميز غير متاح"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the provider has not reported token usage yet."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jeton kullanımı mevcut değil"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma conversa selecionada ou o provedor ainda não relatou o uso do token."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tokengebruik niet beschikbaar"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna conversazione selezionata oppure il provider non ha ancora segnalato l'utilizzo del token."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Użycie tokena jest niedostępne"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano żadnej rozmowy lub dostawca nie zgłosił jeszcze użycia tokena."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Việc sử dụng mã thông báo không khả dụng"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected, or the provider has not reported token usage yet."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การใช้โทเค็นไม่พร้อมใช้งาน"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Penggunaan token tidak tersedia"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ни один разговор не выбран, или провайдер еще не сообщил об использовании токена."
           }
         }
       }
     },
-    "Token usage unavailable: click for details" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token usage unavailable: click for details"
+    "Output": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量不可用：点击查看详情"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输出"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量不可用：點擊查看詳情"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸出"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量不可用：點擊查看詳情"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸出"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量不可用：點擊查看詳情"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸出"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "トークン使用量を取得できません: 詳細をクリック"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出力"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "토큰 사용량을 사용할 수 없음: 자세히 보기 클릭"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "출력"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token-Nutzung nicht verfügbar: Details anzeigen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgabe"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Utilisation des jetons indisponible : cliquez pour les détails"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sortie"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uso de tokens no disponible: haz clic para ver detalles"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salida"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Utilizzo del token non disponibile: fare clic per i dettagli"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uscita"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uso de token indisponível: clique para obter detalhes"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saída"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Использование токена недоступно: нажмите, чтобы узнать подробности."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выход"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "استخدام الرمز غير متاح: انقر للحصول على التفاصيل"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإخراج"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jeton kullanımı mevcut değil: ayrıntılar için tıklayın"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çıkış"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tokengebruik niet beschikbaar: klik voor details"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uitvoer"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Użycie tokena jest niedostępne: kliknij, aby uzyskać szczegółowe informacje"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyjście"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Việc sử dụng mã thông báo không khả dụng: nhấp để biết chi tiết"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "đầu ra"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การใช้โทเค็นไม่พร้อมใช้งาน: คลิกเพื่อดูรายละเอียด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เอาท์พุต"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Penggunaan token tidak tersedia: klik untuk detailnya"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keluaran"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salida"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyjście"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salida"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sortie"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keluaran"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saída"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uscita"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyjście"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выход"
           }
         }
       }
     },
-    "Total tokens" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total tokens"
+    "Token Usage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Usage"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "总 token 数"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "總 token 數"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "總 token 數"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "總 token 數"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "トークン合計"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トークン使用量"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "총 토큰"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "토큰 사용량"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gesamte Token"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token-Nutzung"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total des jetons"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisation des jetons"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total de tokens"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso de tokens"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gettoni totali"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilizzo dei gettoni"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Totais de fichas"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso de token"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Всего токенов"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Использование токена"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "مجموع الرموز"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استخدام الرمز المميز"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toplam jeton"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeton Kullanımı"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Totaal tokens"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokengebruik"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Suma tokenów"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Użycie tokena"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tổng số token"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sử dụng mã thông báo"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "โทเค็นทั้งหมด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การใช้โทเค็น"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jumlah token"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penggunaan Token"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso de tokens"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Użycie tokena"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Usage"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Usage"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso de tokens"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Usage"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisation des jetons"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Usage"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Usage"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Usage"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Usage"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penggunaan Token"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Usage"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso de token"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilizzo dei gettoni"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Użycie tokena"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Usage"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Использование токена"
           }
         }
       }
     },
-    "Total tokens: %@ (%lld requests)" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total tokens: %@ (%lld requests)"
+    "Token usage unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "总 token 数：%@（%lld 次请求）"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量不可用"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "總 token 數：%@（%lld 次請求）"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量不可用"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "總 token 數：%@（%lld 次請求）"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量不可用"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "總 token 數：%@（%lld 次請求）"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量不可用"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "トークン合計: %@ (%lld リクエスト)"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トークン使用量を取得できません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "총 토큰: %@ (%lld회 요청)"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "토큰 사용량을 사용할 수 없음"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gesamte Token: %@ (%lld Anfragen)"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token-Nutzung nicht verfügbar"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total des jetons : %@ (%lld requêtes)"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisation des jetons indisponible"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total de tokens: %@ (%lld solicitudes)"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso de tokens no disponible"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token totali: %@ (%lld richieste)"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilizzo del token non disponibile"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total de tokens: %@ (%lld solicitações)"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso de token indisponível"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Всего токенов: %@ (%lld запросов)"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Использование токена недоступно"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إجمالي الرموز المميزة: %@ (%lld طلبات)"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استخدام الرمز المميز غير متاح"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toplam belirteçler: %@ (%lld istekleri)"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeton kullanımı mevcut değil"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Totaal aantal tokens: %@ (%lld verzoeken)"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokengebruik niet beschikbaar"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Łączna liczba tokenów: %@ (%lld żądań)"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Użycie tokena jest niedostępne"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total tokens: %@ (%lld requests)"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Việc sử dụng mã thông báo không khả dụng"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "โทเค็นทั้งหมด: %@ (%lld คำขอ)"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การใช้โทเค็นไม่พร้อมใช้งาน"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total tokens: %@ (%lld requests)"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penggunaan token tidak tersedia"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso de tokens no disponible"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Użycie tokena jest niedostępne"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso de tokens no disponible"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisation des jetons indisponible"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penggunaan token tidak tersedia"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso de token indisponível"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilizzo del token non disponibile"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Użycie tokena jest niedostępne"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Использование токена недоступно"
+          }
+        }
+      }
+    },
+    "Token usage unavailable: click for details": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable: click for details"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量不可用：点击查看详情"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量不可用：點擊查看詳情"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量不可用：點擊查看詳情"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量不可用：點擊查看詳情"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トークン使用量を取得できません: 詳細をクリック"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "토큰 사용량을 사용할 수 없음: 자세히 보기 클릭"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token-Nutzung nicht verfügbar: Details anzeigen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisation des jetons indisponible : cliquez pour les détails"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso de tokens no disponible: haz clic para ver detalles"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilizzo del token non disponibile: fare clic per i dettagli"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso de token indisponível: clique para obter detalhes"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Использование токена недоступно: нажмите, чтобы узнать подробности."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استخدام الرمز غير متاح: انقر للحصول على التفاصيل"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeton kullanımı mevcut değil: ayrıntılar için tıklayın"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokengebruik niet beschikbaar: klik voor details"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Użycie tokena jest niedostępne: kliknij, aby uzyskać szczegółowe informacje"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Việc sử dụng mã thông báo không khả dụng: nhấp để biết chi tiết"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การใช้โทเค็นไม่พร้อมใช้งาน: คลิกเพื่อดูรายละเอียด"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penggunaan token tidak tersedia: klik untuk detailnya"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso de tokens no disponible: haz clic para ver detalles"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Użycie tokena jest niedostępne: kliknij, aby uzyskać szczegółowe informacje"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable: click for details"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable: click for details"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso de tokens no disponible: haz clic para ver detalles"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable: click for details"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisation des jetons indisponible : cliquez pour les détails"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable: click for details"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable: click for details"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable: click for details"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable: click for details"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penggunaan token tidak tersedia: klik untuk detailnya"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable: click for details"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso de token indisponível: clique para obter detalhes"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilizzo del token non disponibile: fare clic per i dettagli"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Użycie tokena jest niedostępne: kliknij, aby uzyskać szczegółowe informacje"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage unavailable: click for details"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Использование токена недоступно: нажмите, чтобы узнать подробности."
+          }
+        }
+      }
+    },
+    "Total tokens": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "总 token 数"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "總 token 數"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "總 token 數"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "總 token 數"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トークン合計"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "총 토큰"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesamte Token"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total des jetons"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total de tokens"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gettoni totali"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totais de fichas"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Всего токенов"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مجموع الرموز"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toplam jeton"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totaal tokens"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suma tokenów"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tổng số token"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "โทเค็นทั้งหมด"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jumlah token"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total de tokens"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suma tokenów"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total de tokens"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total des jetons"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jumlah token"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totais de fichas"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gettoni totali"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suma tokenów"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Всего токенов"
+          }
+        }
+      }
+    },
+    "Total tokens: %@ (%lld requests)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens: %@ (%lld requests)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "总 token 数：%@（%lld 次请求）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "總 token 數：%@（%lld 次請求）"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "總 token 數：%@（%lld 次請求）"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "總 token 數：%@（%lld 次請求）"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トークン合計: %@ (%lld リクエスト)"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "총 토큰: %@ (%lld회 요청)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesamte Token: %@ (%lld Anfragen)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total des jetons : %@ (%lld requêtes)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total de tokens: %@ (%lld solicitudes)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token totali: %@ (%lld richieste)"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total de tokens: %@ (%lld solicitações)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Всего токенов: %@ (%lld запросов)"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إجمالي الرموز المميزة: %@ (%lld طلبات)"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toplam belirteçler: %@ (%lld istekleri)"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totaal aantal tokens: %@ (%lld verzoeken)"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Łączna liczba tokenów: %@ (%lld żądań)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens: %@ (%lld requests)"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "โทเค็นทั้งหมด: %@ (%lld คำขอ)"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens: %@ (%lld requests)"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total de tokens: %@ (%lld solicitudes)"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Łączna liczba tokenów: %@ (%lld żądań)"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens: %@ (%lld requests)"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens: %@ (%lld requests)"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total de tokens: %@ (%lld solicitudes)"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens: %@ (%lld requests)"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total des jetons : %@ (%lld requêtes)"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens: %@ (%lld requests)"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens: %@ (%lld requests)"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens: %@ (%lld requests)"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens: %@ (%lld requests)"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens: %@ (%lld requests)"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens: %@ (%lld requests)"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total de tokens: %@ (%lld solicitações)"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token totali: %@ (%lld richieste)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Łączna liczba tokenów: %@ (%lld żądań)"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokens: %@ (%lld requests)"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Всего токенов: %@ (%lld запросов)"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

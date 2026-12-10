@@ -1,1256 +1,2336 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Export Conversation" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Export Conversation"
+  "sourceLanguage": "en",
+  "strings": {
+    "Export Conversation": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Conversation"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "导出对话"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出对话"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "匯出對話"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯出對話"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "匯出對話"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯出對話"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "匯出對話"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯出對話"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "会話を書き出す"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会話を書き出す"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "대화 내보내기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대화 내보내기"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unterhaltung exportieren"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unterhaltung exportieren"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Exporter la conversation"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporter la conversation"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Exportar conversación"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar conversación"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esporta conversazione"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esporta conversazione"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Exportar conversa"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar conversa"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Экспортный разговор"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Экспортный разговор"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تصدير المحادثة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصدير المحادثة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Konuşmayı Dışa Aktar"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konuşmayı Dışa Aktar"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gesprek exporteren"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesprek exporteren"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eksportuj rozmowę"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksportuj rozmowę"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xuất cuộc trò chuyện"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xuất cuộc trò chuyện"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ส่งออกการสนทนา"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ส่งออกการสนทนา"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ekspor Percakapan"
-          }
-        }
-      }
-    },
-    "Choose how this conversation should be exported." : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choose how this conversation should be exported."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekspor Percakapan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "选择导出用途，生成适合对应场景的内容。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar conversación"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選擇匯出用途，產生適合對應場景的內容。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksportuj rozmowę"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選擇匯出用途，產生適合對應場景的內容。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Conversation"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選擇匯出用途，產生適合對應場景的內容。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Conversation"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "この会話の書き出し方法を選択してください。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar conversación"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이 대화의 내보내기 방식을 선택하세요."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Conversation"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wählen Sie, wie dieses Gespräch exportiert werden soll."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporter la conversation"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choisissez comment exporter cette conversation."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Conversation"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elige cómo exportar esta conversación."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Conversation"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Scegli come esportare questa conversazione."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Conversation"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Escolha como esta conversa deve ser exportada."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Conversation"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Выберите, как следует экспортировать этот разговор."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekspor Percakapan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اختر كيفية تصدير هذه المحادثة."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Conversation"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bu görüşmenin nasıl dışa aktarılacağını seçin."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar conversa"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kies hoe dit gesprek moet worden geëxporteerd."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esporta conversazione"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wybierz sposób eksportowania tej rozmowy."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksportuj rozmowę"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chọn cách xuất cuộc trò chuyện này."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Conversation"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เลือกวิธีการส่งออกการสนทนานี้"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pilih bagaimana percakapan ini harus diekspor."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Экспортный разговор"
           }
         }
       }
     },
-    "Development & Debugging" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Development & Debugging"
+    "Choose how this conversation should be exported.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose how this conversation should be exported."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "开发调试"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择导出用途，生成适合对应场景的内容。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開發除錯"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇匯出用途，產生適合對應場景的內容。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開發除錯"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇匯出用途，產生適合對應場景的內容。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開發除錯"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇匯出用途，產生適合對應場景的內容。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開発とデバッグ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この会話の書き出し方法を選択してください。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "개발 및 디버깅"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 대화의 내보내기 방식을 선택하세요."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Entwicklung und Debugging"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wählen Sie, wie dieses Gespräch exportiert werden soll."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Développement et débogage"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez comment exporter cette conversation."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Desarrollo y depuración"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige cómo exportar esta conversación."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sviluppo e debug"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli come esportare questa conversazione."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Desenvolvimento e depuração"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolha como esta conversa deve ser exportada."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Разработка и отладка"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите, как следует экспортировать этот разговор."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "التطوير والتصحيح"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر كيفية تصدير هذه المحادثة."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geliştirme ve Hata Ayıklama"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu görüşmenin nasıl dışa aktarılacağını seçin."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ontwikkeling en foutopsporing"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kies hoe dit gesprek moet worden geëxporteerd."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rozwój i debugowanie"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz sposób eksportowania tej rozmowy."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Phát triển & gỡ lỗi"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn cách xuất cuộc trò chuyện này."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การพัฒนาและการดีบัก"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เลือกวิธีการส่งออกการสนทนานี้"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pengembangan & Debugging"
-          }
-        }
-      }
-    },
-    "Keeps tool calls, reasoning, IDs, and paths for troubleshooting." : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih bagaimana percakapan ini harus diekspor."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "保留工具调用、推理过程、ID 与路径等技术细节，便于排查问题。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige cómo exportar esta conversación."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "保留工具呼叫、推理過程、ID 與路徑等技術細節，便於排查問題。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz sposób eksportowania tej rozmowy."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "保留工具呼叫、推理過程、ID 與路徑等技術細節，便於排查問題。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose how this conversation should be exported."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "保留工具呼叫、推理過程、ID 與路徑等技術細節，便於排查問題。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose how this conversation should be exported."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "トラブルシューティング用にツール呼び出し、推論、ID、パスを保持します。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige cómo exportar esta conversación."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "문제 해결을 위해 도구 호출, 추론, ID, 경로를 유지합니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose how this conversation should be exported."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Behält Tool-Aufrufe, Überlegungen, IDs und Pfade zur Fehlerbehebung."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez comment exporter cette conversation."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conserve les appels d’outils, le raisonnement, les identifiants et les chemins pour le dépannage."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose how this conversation should be exported."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conserva las llamadas a herramientas, el razonamiento, los ID y las rutas para solucionar problemas."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose how this conversation should be exported."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conserva le chiamate agli strumenti, i ragionamenti, gli ID e i percorsi per la risoluzione dei problemi."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose how this conversation should be exported."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mantém chamadas de ferramentas, raciocínios, IDs e caminhos para solução de problemas."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose how this conversation should be exported."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Сохраняет вызовы инструментов, рассуждения, идентификаторы и пути для устранения неполадок."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih bagaimana percakapan ini harus diekspor."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "يحتفظ باستدعاءات الأداة والمنطق والمعرفات والمسارات لاستكشاف الأخطاء وإصلاحها."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose how this conversation should be exported."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sorun gidermeye yönelik araç çağrılarını, akıl yürütmeyi, kimlikleri ve yolları tutar."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolha como esta conversa deve ser exportada."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bewaart tooloproepen, redeneringen, ID's en paden voor probleemoplossing."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli come esportare questa conversazione."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przechowuje wywołania narzędzi, rozumowanie, identyfikatory i ścieżki rozwiązywania problemów."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz sposób eksportowania tej rozmowy."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Giữ các cuộc gọi công cụ, lý luận, ID và đường dẫn để khắc phục sự cố."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose how this conversation should be exported."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เก็บการเรียกเครื่องมือ การใช้เหตุผล รหัส และเส้นทางสำหรับการแก้ไขปัญหา"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Menyimpan panggilan alat, alasan, ID, dan jalur untuk pemecahan masalah."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите, как следует экспортировать этот разговор."
           }
         }
       }
     },
-    "Share Conversation" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Share Conversation"
+    "Development & Debugging": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Development & Debugging"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "分享对话"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开发调试"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "分享對話"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開發除錯"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "分享對話"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開發除錯"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "分享對話"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開發除錯"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "会話を共有"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開発とデバッグ"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "대화 공유"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "개발 및 디버깅"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unterhaltung teilen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entwicklung und Debugging"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Partager la conversation"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Développement et débogage"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Compartir conversación"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desarrollo y depuración"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Condividi conversazione"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sviluppo e debug"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Compartilhar conversa"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desenvolvimento e depuração"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Поделиться беседой"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разработка и отладка"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "مشاركة المحادثة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التطوير والتصحيح"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Konuşmayı Paylaş"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geliştirme ve Hata Ayıklama"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deel een gesprek"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ontwikkeling en foutopsporing"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Udostępnij rozmowę"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozwój i debugowanie"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chia sẻ cuộc trò chuyện"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phát triển & gỡ lỗi"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แบ่งปันการสนทนา"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การพัฒนาและการดีบัก"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bagikan Percakapan"
-          }
-        }
-      }
-    },
-    "A clean transcript without tool calls, reasoning, or technical metadata." : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A clean transcript without tool calls, reasoning, or technical metadata."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pengembangan & Debugging"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "生成干净整洁的对话记录，自动隐藏工具调用、推理过程与技术元数据。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desarrollo y depuración"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "產生乾淨整潔的對話記錄，自動隱藏工具呼叫、推理過程與技術中繼資料。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozwój i debugowanie"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "產生乾淨整潔的對話記錄，自動隱藏工具呼叫、推理過程與技術中繼資料。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Development & Debugging"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "產生乾淨整潔的對話記錄，自動隱藏工具呼叫、推理過程與技術中繼資料。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Development & Debugging"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ツール呼び出し、推論、技術的メタデータのないクリーンな文字起こし。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desarrollo y depuración"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "도구 호출, 추론, 기술 메타데이터가 없는 깔끔한 기록입니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Development & Debugging"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eine saubere Transkription ohne Tool-Aufrufe, Überlegungen oder technische Metadaten."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Développement et débogage"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Une transcription propre, sans appels d’outils, raisonnement ni métadonnées techniques."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Development & Debugging"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Una transcripción limpia sin llamadas a herramientas, razonamiento ni metadatos técnicos."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Development & Debugging"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Una trascrizione pulita senza chiamate di strumenti, ragionamenti o metadati tecnici."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Development & Debugging"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uma transcrição limpa, sem chamadas de ferramentas, raciocínio ou metadados técnicos."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Development & Debugging"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Чистая расшифровка без вызовов инструментов, рассуждений или технических метаданных."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pengembangan & Debugging"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "نص نظيف بدون استدعاءات الأدوات أو الاستدلال أو البيانات التعريفية الفنية."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Development & Debugging"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Araç çağrıları, akıl yürütme veya teknik meta veriler içermeyen temiz bir transkript."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desenvolvimento e depuração"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Een schoon transcript zonder tool calls, redenering of technische metadata."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sviluppo e debug"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Czysty zapis bez wywołań narzędzi, rozumowania i metadanych technicznych."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozwój i debugowanie"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Một bản ghi rõ ràng không có lệnh gọi công cụ, lý luận hoặc siêu dữ liệu kỹ thuật."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Development & Debugging"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การถอดเสียงที่ชัดเจนโดยไม่ต้องเรียกใช้เครื่องมือ การให้เหตุผล หรือเมตาดาต้าทางเทคนิค"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Transkrip yang bersih tanpa panggilan alat, alasan, atau metadata teknis."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разработка и отладка"
           }
         }
       }
     },
-    "Export current conversation as HTML" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Export current conversation as HTML"
+    "Keeps tool calls, reasoning, IDs, and paths for troubleshooting.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "将当前对话导出为 HTML"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保留工具调用、推理过程、ID 与路径等技术细节，便于排查问题。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "將目前對話匯出為 HTML"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保留工具呼叫、推理過程、ID 與路徑等技術細節，便於排查問題。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "將目前對話匯出為 HTML"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保留工具呼叫、推理過程、ID 與路徑等技術細節，便於排查問題。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "將目前對話匯出為 HTML"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保留工具呼叫、推理過程、ID 與路徑等技術細節，便於排查問題。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "現在の会話を HTML として書き出す"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トラブルシューティング用にツール呼び出し、推論、ID、パスを保持します。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "현재 대화를 HTML로 내보내기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "문제 해결을 위해 도구 호출, 추론, ID, 경로를 유지합니다."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktuelle Unterhaltung als HTML exportieren"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Behält Tool-Aufrufe, Überlegungen, IDs und Pfade zur Fehlerbehebung."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Exporter la conversation actuelle en HTML"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conserve les appels d’outils, le raisonnement, les identifiants et les chemins pour le dépannage."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Exportar la conversación actual como HTML"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conserva las llamadas a herramientas, el razonamiento, los ID y las rutas para solucionar problemas."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esporta la conversazione corrente come HTML"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conserva le chiamate agli strumenti, i ragionamenti, gli ID e i percorsi per la risoluzione dei problemi."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Exporte a conversa atual como HTML"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantém chamadas de ferramentas, raciocínios, IDs e caminhos para solução de problemas."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Экспортировать текущий разговор в формате HTML"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохраняет вызовы инструментов, рассуждения, идентификаторы и пути для устранения неполадок."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تصدير المحادثة الحالية بتنسيق HTML"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحتفظ باستدعاءات الأداة والمنطق والمعرفات والمسارات لاستكشاف الأخطاء وإصلاحها."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mevcut konuşmayı HTML olarak dışa aktar"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sorun gidermeye yönelik araç çağrılarını, akıl yürütmeyi, kimlikleri ve yolları tutar."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Exporteer het huidige gesprek als HTML"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bewaart tooloproepen, redeneringen, ID's en paden voor probleemoplossing."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eksportuj bieżącą rozmowę jako HTML"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przechowuje wywołania narzędzi, rozumowanie, identyfikatory i ścieżki rozwiązywania problemów."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xuất cuộc hội thoại hiện tại dưới dạng HTML"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giữ các cuộc gọi công cụ, lý luận, ID và đường dẫn để khắc phục sự cố."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ส่งออกการสนทนาปัจจุบันเป็น HTML"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เก็บการเรียกเครื่องมือ การใช้เหตุผล รหัส และเส้นทางสำหรับการแก้ไขปัญหา"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ekspor percakapan saat ini sebagai HTML"
-          }
-        }
-      }
-    },
-    "Exporting conversation" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Exporting…"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menyimpan panggilan alat, alasan, ID, dan jalur untuk pemecahan masalah."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在导出…"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conserva las llamadas a herramientas, el razonamiento, los ID y las rutas para solucionar problemas."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在匯出…"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przechowuje wywołania narzędzi, rozumowanie, identyfikatory i ścieżki rozwiązywania problemów."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在匯出…"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在匯出…"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "書き出し中…"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conserva las llamadas a herramientas, el razonamiento, los ID y las rutas para solucionar problemas."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "내보내는 중…"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Export läuft…"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conserve les appels d’outils, le raisonnement, les identifiants et les chemins pour le dépannage."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Export en cours…"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Exportando…"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esportazione…"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Exportando…"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Экспорт…"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menyimpan panggilan alat, alasan, ID, dan jalur untuk pemecahan masalah."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "جارٍ التصدير…"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dışa aktarılıyor…"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantém chamadas de ferramentas, raciocínios, IDs e caminhos para solução de problemas."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Exporteren…"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conserva le chiamate agli strumenti, i ragionamenti, gli ID e i percorsi per la risoluzione dei problemi."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eksportuję…"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przechowuje wywołania narzędzi, rozumowanie, identyfikatory i ścieżki rozwiązywania problemów."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đang xuất…"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "กำลังส่งออก..."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mengekspor…"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохраняет вызовы инструментов, рассуждения, идентификаторы и пути для устранения неполадок."
           }
         }
       }
     },
-    "Conversation exported" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conversation exported"
+    "Share Conversation": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share Conversation"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "对话已导出"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享对话"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "對話已匯出"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享對話"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "對話已匯出"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享對話"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "對話已匯出"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享對話"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "会話を書き出しました"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会話を共有"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "대화를 내보냈습니다"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대화 공유"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unterhaltung exportiert"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unterhaltung teilen"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conversation exportée"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partager la conversation"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conversación exportada"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartir conversación"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conversazione esportata"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Condividi conversazione"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conversa exportada"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartilhar conversa"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Разговор экспортирован."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поделиться беседой"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تم تصدير المحادثة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مشاركة المحادثة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Konuşma dışa aktarıldı"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konuşmayı Paylaş"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gesprek geëxporteerd"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deel een gesprek"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rozmowa została wyeksportowana"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Udostępnij rozmowę"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đã xuất cuộc trò chuyện"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chia sẻ cuộc trò chuyện"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ส่งออกการสนทนาแล้ว"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แบ่งปันการสนทนา"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Percakapan diekspor"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bagikan Percakapan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartir conversación"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Udostępnij rozmowę"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share Conversation"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share Conversation"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartir conversación"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share Conversation"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partager la conversation"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share Conversation"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share Conversation"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share Conversation"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share Conversation"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bagikan Percakapan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share Conversation"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartilhar conversa"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Condividi conversazione"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Udostępnij rozmowę"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share Conversation"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поделиться беседой"
           }
         }
       }
     },
-    "Conversation export failed" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conversation export failed"
+    "A clean transcript without tool calls, reasoning, or technical metadata.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "对话导出失败"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "生成干净整洁的对话记录，自动隐藏工具调用、推理过程与技术元数据。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "對話匯出失敗"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "產生乾淨整潔的對話記錄，自動隱藏工具呼叫、推理過程與技術中繼資料。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "對話匯出失敗"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "產生乾淨整潔的對話記錄，自動隱藏工具呼叫、推理過程與技術中繼資料。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "對話匯出失敗"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "產生乾淨整潔的對話記錄，自動隱藏工具呼叫、推理過程與技術中繼資料。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "会話の書き出しに失敗しました"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツール呼び出し、推論、技術的メタデータのないクリーンな文字起こし。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "대화 내보내기 실패"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구 호출, 추론, 기술 메타데이터가 없는 깔끔한 기록입니다."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Export der Unterhaltung fehlgeschlagen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine saubere Transkription ohne Tool-Aufrufe, Überlegungen oder technische Metadaten."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Échec de l’export de la conversation"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une transcription propre, sans appels d’outils, raisonnement ni métadonnées techniques."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Error al exportar la conversación"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una transcripción limpia sin llamadas a herramientas, razonamiento ni metadatos técnicos."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esportazione della conversazione non riuscita"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una trascrizione pulita senza chiamate di strumenti, ragionamenti o metadati tecnici."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Falha na exportação da conversa"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma transcrição limpa, sem chamadas de ferramentas, raciocínio ou metadados técnicos."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Не удалось экспортировать разговор."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чистая расшифровка без вызовов инструментов, рассуждений или технических метаданных."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "فشل تصدير المحادثة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نص نظيف بدون استدعاءات الأدوات أو الاستدلال أو البيانات التعريفية الفنية."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Konuşma dışa aktarımı başarısız oldu"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Araç çağrıları, akıl yürütme veya teknik meta veriler içermeyen temiz bir transkript."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Het exporteren van het gesprek is mislukt"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Een schoon transcript zonder tool calls, redenering of technische metadata."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eksport rozmowy nie powiódł się"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czysty zapis bez wywołań narzędzi, rozumowania i metadanych technicznych."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xuất cuộc hội thoại không thành công"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Một bản ghi rõ ràng không có lệnh gọi công cụ, lý luận hoặc siêu dữ liệu kỹ thuật."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การส่งออกการสนทนาล้มเหลว"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การถอดเสียงที่ชัดเจนโดยไม่ต้องเรียกใช้เครื่องมือ การให้เหตุผล หรือเมตาดาต้าทางเทคนิค"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ekspor percakapan gagal"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transkrip yang bersih tanpa panggilan alat, alasan, atau metadata teknis."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una transcripción limpia sin llamadas a herramientas, razonamiento ni metadatos técnicos."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czysty zapis bez wywołań narzędzi, rozumowania i metadanych technicznych."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una transcripción limpia sin llamadas a herramientas, razonamiento ni metadatos técnicos."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une transcription propre, sans appels d’outils, raisonnement ni métadonnées techniques."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transkrip yang bersih tanpa panggilan alat, alasan, atau metadata teknis."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma transcrição limpa, sem chamadas de ferramentas, raciocínio ou metadados técnicos."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una trascrizione pulita senza chiamate di strumenti, ragionamenti o metadati tecnici."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czysty zapis bez wywołań narzędzi, rozumowania i metadanych technicznych."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чистая расшифровка без вызовов инструментов, рассуждений или технических метаданных."
+          }
+        }
+      }
+    },
+    "Export current conversation as HTML": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export current conversation as HTML"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将当前对话导出为 HTML"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將目前對話匯出為 HTML"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將目前對話匯出為 HTML"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將目前對話匯出為 HTML"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在の会話を HTML として書き出す"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 대화를 HTML로 내보내기"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuelle Unterhaltung als HTML exportieren"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporter la conversation actuelle en HTML"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar la conversación actual como HTML"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esporta la conversazione corrente come HTML"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporte a conversa atual como HTML"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Экспортировать текущий разговор в формате HTML"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصدير المحادثة الحالية بتنسيق HTML"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mevcut konuşmayı HTML olarak dışa aktar"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporteer het huidige gesprek als HTML"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksportuj bieżącą rozmowę jako HTML"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xuất cuộc hội thoại hiện tại dưới dạng HTML"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ส่งออกการสนทนาปัจจุบันเป็น HTML"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekspor percakapan saat ini sebagai HTML"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar la conversación actual como HTML"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksportuj bieżącą rozmowę jako HTML"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export current conversation as HTML"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export current conversation as HTML"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar la conversación actual como HTML"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export current conversation as HTML"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporter la conversation actuelle en HTML"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export current conversation as HTML"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export current conversation as HTML"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export current conversation as HTML"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export current conversation as HTML"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekspor percakapan saat ini sebagai HTML"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export current conversation as HTML"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporte a conversa atual como HTML"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esporta la conversazione corrente come HTML"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksportuj bieżącą rozmowę jako HTML"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export current conversation as HTML"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Экспортировать текущий разговор в формате HTML"
+          }
+        }
+      }
+    },
+    "Exporting conversation": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporting…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在导出…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在匯出…"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在匯出…"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在匯出…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "書き出し中…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "내보내는 중…"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export läuft…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export en cours…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportando…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esportazione…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportando…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Экспорт…"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ التصدير…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dışa aktarılıyor…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporteren…"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksportuję…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang xuất…"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "กำลังส่งออก..."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mengekspor…"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportando…"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksportuję…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporting…"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporting…"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportando…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporting…"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export en cours…"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporting…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporting…"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporting…"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporting…"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mengekspor…"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporting…"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportando…"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esportazione…"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksportuję…"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporting…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Экспорт…"
+          }
+        }
+      }
+    },
+    "Conversation exported": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation exported"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "对话已导出"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "對話已匯出"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "對話已匯出"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "對話已匯出"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会話を書き出しました"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대화를 내보냈습니다"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unterhaltung exportiert"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation exportée"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversación exportada"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversazione esportata"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversa exportada"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разговор экспортирован."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم تصدير المحادثة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konuşma dışa aktarıldı"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesprek geëxporteerd"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozmowa została wyeksportowana"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã xuất cuộc trò chuyện"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ส่งออกการสนทนาแล้ว"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Percakapan diekspor"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversación exportada"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozmowa została wyeksportowana"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation exported"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation exported"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversación exportada"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation exported"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation exportée"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation exported"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation exported"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation exported"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation exported"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Percakapan diekspor"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation exported"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversa exportada"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversazione esportata"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozmowa została wyeksportowana"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation exported"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разговор экспортирован."
+          }
+        }
+      }
+    },
+    "Conversation export failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation export failed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "对话导出失败"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "對話匯出失敗"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "對話匯出失敗"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "對話匯出失敗"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会話の書き出しに失敗しました"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대화 내보내기 실패"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export der Unterhaltung fehlgeschlagen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échec de l’export de la conversation"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error al exportar la conversación"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esportazione della conversazione non riuscita"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha na exportação da conversa"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось экспортировать разговор."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشل تصدير المحادثة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konuşma dışa aktarımı başarısız oldu"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Het exporteren van het gesprek is mislukt"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksport rozmowy nie powiódł się"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xuất cuộc hội thoại không thành công"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การส่งออกการสนทนาล้มเหลว"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekspor percakapan gagal"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error al exportar la conversación"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksport rozmowy nie powiódł się"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation export failed"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation export failed"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error al exportar la conversación"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation export failed"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échec de l’export de la conversation"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation export failed"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation export failed"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation export failed"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation export failed"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekspor percakapan gagal"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation export failed"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha na exportação da conversa"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esportazione della conversazione non riuscita"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksport rozmowy nie powiódł się"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation export failed"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось экспортировать разговор."
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

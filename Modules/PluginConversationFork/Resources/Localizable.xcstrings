@@ -1,1755 +1,3267 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "%lld messages" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld messages"
+  "sourceLanguage": "en",
+  "strings": {
+    "%lld messages": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld messages"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 条消息"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 条消息"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 條消息"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 條消息"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 條消息"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 條消息"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 條消息"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 條消息"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 件のメッセージ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 件のメッセージ"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "메시지 %lld개"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "메시지 %lld개"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld Nachrichten"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Nachrichten"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld messages"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld messages"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld mensajes"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld mensajes"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld messaggi"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld messaggi"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld mensagens"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld mensagens"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld сообщений"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld сообщений"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "عدد الرسائل %lld"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عدد الرسائل %lld"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld mesajlar"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld mesajlar"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld berichten"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld berichten"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld wiadomości"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld wiadomości"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "tin nhắn %lld"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tin nhắn %lld"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld ข้อความ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ข้อความ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld pesan"
-          }
-        }
-      }
-    },
-    "%lld requests" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld requests"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld pesan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 轮提问"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld mensajes"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 輪提問"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld wiadomości"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 輪提問"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld messages"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 輪提問"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld messages"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld 件のリクエスト"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld mensajes"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "요청 %lld개"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld messages"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld Anfragen"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld messages"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld requêtes"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld messages"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld solicitudes"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld messages"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld richieste"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld messages"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld solicitações"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld messages"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld запросов"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld pesan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "عدد %lld من الطلبات"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld messages"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld istekler"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld mensagens"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld verzoeken"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld messaggi"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld żądań"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld wiadomości"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "yêu cầu %lld"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld messages"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "คำขอ %lld"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld permintaan"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld сообщений"
           }
         }
       }
     },
-    "A summary of this conversation will be generated and sent as the first message in a new chat. The current conversation stays unchanged." : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A summary of this conversation will be generated and sent as the first message in a new chat. The current conversation stays unchanged."
+    "%lld requests": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "将生成当前对话的摘要，并作为新对话的首条消息发送。当前对话保持不变。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 轮提问"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "將產生目前對話的摘要，並作為新對話的首條訊息傳送。目前對話保持不變。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 輪提問"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "將產生目前對話的摘要，並作為新對話的首條訊息傳送。目前對話保持不變。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 輪提問"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "將產生目前對話的摘要，並作為新對話的首條訊息傳送。目前對話保持不變。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 輪提問"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "この会話の要約が生成され、新しいチャットの最初のメッセージとして送信されます。現在の会話は変更されません。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 件のリクエスト"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이 대화의 요약이 생성되어 새 채팅의 첫 메시지로 전송됩니다. 현재 대화는 변경되지 않습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "요청 %lld개"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eine Zusammenfassung dieses Gesprächs wird erstellt und als erste Nachricht in einem neuen Chat gesendet. Das aktuelle Gespräch bleibt unverändert."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Anfragen"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Un résumé de cette conversation sera généré et envoyé comme premier message dans un nouveau chat. La conversation actuelle reste inchangée."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requêtes"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se generará un resumen de esta conversación y se enviará como primer mensaje en un chat nuevo. La conversación actual no cambia."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld solicitudes"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Un riepilogo di questa conversazione verrà generato e inviato come primo messaggio in una nuova chat. La conversazione corrente rimane invariata."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld richieste"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Um resumo desta conversa será gerado e enviado como primeira mensagem em um novo chat. A conversa atual permanece inalterada."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld solicitações"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Краткое изложение этого разговора будет создано и отправлено в качестве первого сообщения в новом чате. Текущий разговор остается неизменным."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld запросов"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "سيتم إنشاء ملخص لهذه المحادثة وإرساله كرسالة أولى في محادثة جديدة. المحادثة الحالية تبقى دون تغيير."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عدد %lld من الطلبات"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bu görüşmenin bir özeti oluşturulacak ve yeni bir sohbetteki ilk mesaj olarak gönderilecek. Mevcut görüşme değişmeden kalır."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld istekler"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Er wordt een samenvatting van dit gesprek gegenereerd en verzonden als het eerste bericht in een nieuwe chat. Het huidige gesprek blijft ongewijzigd."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld verzoeken"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Podsumowanie tej rozmowy zostanie wygenerowane i wysłane jako pierwsza wiadomość na nowym czacie. Bieżąca rozmowa pozostaje niezmieniona."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld żądań"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bản tóm tắt về cuộc trò chuyện này sẽ được tạo và gửi dưới dạng tin nhắn đầu tiên trong cuộc trò chuyện mới. Cuộc trò chuyện hiện tại không thay đổi."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "yêu cầu %lld"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "บทสรุปของการสนทนานี้จะถูกสร้างขึ้นและส่งเป็นข้อความแรกในการแชทใหม่ การสนทนาปัจจุบันยังคงไม่เปลี่ยนแปลง"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "คำขอ %lld"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ringkasan percakapan ini akan dibuat dan dikirim sebagai pesan pertama dalam obrolan baru. Percakapan saat ini tetap tidak berubah."
-          }
-        }
-      }
-    },
-    "Cancel" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cancel"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld permintaan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "取消"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld solicitudes"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "取消"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld żądań"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "取消"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "取消"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "キャンセル"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld solicitudes"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "취소"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abbrechen"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requêtes"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Annuler"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cancelar"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Annulla"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cancelar"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Отмена"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld permintaan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إلغاء"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "İptal"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld solicitações"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Annuleer"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld richieste"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anuluj"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld żądań"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hủy bỏ"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld requests"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ยกเลิก"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Batalkan"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld запросов"
           }
         }
       }
     },
-    "Continue in a new conversation" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Continue in a new conversation"
+    "A summary of this conversation will be generated and sent as the first message in a new chat. The current conversation stays unchanged.": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A summary of this conversation will be generated and sent as the first message in a new chat. The current conversation stays unchanged."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在新对话中继续"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将生成当前对话的摘要，并作为新对话的首条消息发送。当前对话保持不变。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在新對話中繼續"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將產生目前對話的摘要，並作為新對話的首條訊息傳送。目前對話保持不變。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在新對話中繼續"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將產生目前對話的摘要，並作為新對話的首條訊息傳送。目前對話保持不變。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在新對話中繼續"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將產生目前對話的摘要，並作為新對話的首條訊息傳送。目前對話保持不變。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "新しい会話で続ける"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この会話の要約が生成され、新しいチャットの最初のメッセージとして送信されます。現在の会話は変更されません。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "새 대화에서 계속"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 대화의 요약이 생성되어 새 채팅의 첫 메시지로 전송됩니다. 현재 대화는 변경되지 않습니다."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In einer neuen Unterhaltung fortfahren"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine Zusammenfassung dieses Gesprächs wird erstellt und als erste Nachricht in einem neuen Chat gesendet. Das aktuelle Gespräch bleibt unverändert."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Continuer dans une nouvelle conversation"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un résumé de cette conversation sera généré et envoyé comme premier message dans un nouveau chat. La conversation actuelle reste inchangée."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Continuar en una conversación nueva"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se generará un resumen de esta conversación y se enviará como primer mensaje en un chat nuevo. La conversación actual no cambia."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Continua in una nuova conversazione"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un riepilogo di questa conversazione verrà generato e inviato come primo messaggio in una nuova chat. La conversazione corrente rimane invariata."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Continuar em uma nova conversa"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um resumo desta conversa será gerado e enviado como primeira mensagem em um novo chat. A conversa atual permanece inalterada."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Продолжить в новом разговоре"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Краткое изложение этого разговора будет создано и отправлено в качестве первого сообщения в новом чате. Текущий разговор остается неизменным."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "استمر في محادثة جديدة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيتم إنشاء ملخص لهذه المحادثة وإرساله كرسالة أولى في محادثة جديدة. المحادثة الحالية تبقى دون تغيير."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Yeni bir görüşmede devam et"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu görüşmenin bir özeti oluşturulacak ve yeni bir sohbetteki ilk mesaj olarak gönderilecek. Mevcut görüşme değişmeden kalır."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ga verder in een nieuw gesprek"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Er wordt een samenvatting van dit gesprek gegenereerd en verzonden als het eerste bericht in een nieuwe chat. Het huidige gesprek blijft ongewijzigd."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kontynuuj w nowej rozmowie"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podsumowanie tej rozmowy zostanie wygenerowane i wysłane jako pierwsza wiadomość na nowym czacie. Bieżąca rozmowa pozostaje niezmieniona."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tiếp tục trong cuộc trò chuyện mới"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bản tóm tắt về cuộc trò chuyện này sẽ được tạo và gửi dưới dạng tin nhắn đầu tiên trong cuộc trò chuyện mới. Cuộc trò chuyện hiện tại không thay đổi."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ดำเนินการต่อในการสนทนาใหม่"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "บทสรุปของการสนทนานี้จะถูกสร้างขึ้นและส่งเป็นข้อความแรกในการแชทใหม่ การสนทนาปัจจุบันยังคงไม่เปลี่ยนแปลง"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lanjutkan dalam percakapan baru"
-          }
-        }
-      }
-    },
-    "Done" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Done"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ringkasan percakapan ini akan dibuat dan dikirim sebagai pesan pertama dalam obrolan baru. Percakapan saat ini tetap tidak berubah."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "完成"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se generará un resumen de esta conversación y se enviará como primer mensaje en un chat nuevo. La conversación actual no cambia."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "完成"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podsumowanie tej rozmowy zostanie wygenerowane i wysłane jako pierwsza wiadomość na nowym czacie. Bieżąca rozmowa pozostaje niezmieniona."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "完成"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A summary of this conversation will be generated and sent as the first message in a new chat. The current conversation stays unchanged."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "完成"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A summary of this conversation will be generated and sent as the first message in a new chat. The current conversation stays unchanged."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "完了"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se generará un resumen de esta conversación y se enviará como primer mensaje en un chat nuevo. La conversación actual no cambia."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "완료"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A summary of this conversation will be generated and sent as the first message in a new chat. The current conversation stays unchanged."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fertig"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un résumé de cette conversation sera généré et envoyé comme premier message dans un nouveau chat. La conversation actuelle reste inchangée."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Terminé"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A summary of this conversation will be generated and sent as the first message in a new chat. The current conversation stays unchanged."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hecho"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A summary of this conversation will be generated and sent as the first message in a new chat. The current conversation stays unchanged."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fatto"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A summary of this conversation will be generated and sent as the first message in a new chat. The current conversation stays unchanged."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Concluído"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A summary of this conversation will be generated and sent as the first message in a new chat. The current conversation stays unchanged."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Готово"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ringkasan percakapan ini akan dibuat dan dikirim sebagai pesan pertama dalam obrolan baru. Percakapan saat ini tetap tidak berubah."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تم"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A summary of this conversation will be generated and sent as the first message in a new chat. The current conversation stays unchanged."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bitti"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um resumo desta conversa será gerado e enviado como primeira mensagem em um novo chat. A conversa atual permanece inalterada."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Klaar"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un riepilogo di questa conversazione verrà generato e inviato come primo messaggio in una nuova chat. La conversazione corrente rimane invariata."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gotowe"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podsumowanie tej rozmowy zostanie wygenerowane i wysłane jako pierwsza wiadomość na nowym czacie. Bieżąca rozmowa pozostaje niezmieniona."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xong"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A summary of this conversation will be generated and sent as the first message in a new chat. The current conversation stays unchanged."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เสร็จแล้ว"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selesai"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Краткое изложение этого разговора будет создано и отправлено в качестве первого сообщения в новом чате. Текущий разговор остается неизменным."
           }
         }
       }
     },
-    "Last request" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Last request"
+    "Cancel": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最后一条提问"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最後一條提問"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最後一條提問"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最後一條提問"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最後のリクエスト"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャンセル"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "마지막 요청"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "취소"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Letzte Anfrage"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abbrechen"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dernière requête"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Última solicitud"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ultima richiesta"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annulla"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Última solicitação"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Последний запрос"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отмена"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الطلب الأخير"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إلغاء"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Son istek"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İptal"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Laatste verzoek"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuleer"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ostatnia prośba"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anuluj"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Yêu cầu cuối cùng"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hủy bỏ"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "คำขอครั้งสุดท้าย"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ยกเลิก"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Permintaan terakhir"
-          }
-        }
-      }
-    },
-    "No conversation selected" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No conversation selected"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batalkan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未选中对话"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選中對話"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anuluj"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選中對話"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選中對話"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "会話が選択されていません"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "선택된 대화가 없습니다"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keine Unterhaltung ausgewählt"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucune conversation sélectionnée"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se seleccionó ninguna conversación"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessuna conversazione selezionata"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nenhuma conversa selecionada"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ни один разговор не выбран"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batalkan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لم يتم تحديد أي محادثة"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hiçbir görüşme seçilmedi"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geen gesprek geselecteerd"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annulla"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie wybrano żadnej rozmowy"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anuluj"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không có cuộc trò chuyện nào được chọn"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่ได้เลือกการสนทนา"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak ada percakapan yang dipilih"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отмена"
           }
         }
       }
     },
-    "Select a conversation first, then continue it in a new chat." : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Select a conversation first, then continue it in a new chat."
+    "Continue in a new conversation": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue in a new conversation"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "请先选择一个对话，再将其续接到新对话。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在新对话中继续"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請先選擇一個對話，再將其續接到新對話。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在新對話中繼續"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請先選擇一個對話，再將其續接到新對話。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在新對話中繼續"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請先選擇一個對話，再將其續接到新對話。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在新對話中繼續"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "まず会話を選択し、新しいチャットで続けてください。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しい会話で続ける"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "먼저 대화를 선택한 다음 새 채팅에서 이어가세요."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새 대화에서 계속"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wählen Sie zuerst eine Unterhaltung aus und setzen Sie sie dann in einem neuen Chat fort."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In einer neuen Unterhaltung fortfahren"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sélectionnez d’abord une conversation, puis poursuivez-la dans un nouveau chat."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer dans une nouvelle conversation"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecciona primero una conversación y continúala en un chat nuevo."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar en una conversación nueva"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seleziona prima una conversazione, quindi continuala in una nuova chat."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continua in una nuova conversazione"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecione primeiro uma conversa e depois continue-a em um novo bate-papo."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar em uma nova conversa"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Сначала выберите разговор, а затем продолжите его в новом чате."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Продолжить в новом разговоре"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "حدد المحادثة أولاً، ثم تابعها في محادثة جديدة."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استمر في محادثة جديدة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Önce bir sohbet seçin, ardından yeni bir sohbette devam edin."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yeni bir görüşmede devam et"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecteer eerst een gesprek en zet het vervolgens voort in een nieuwe chat."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ga verder in een nieuw gesprek"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Najpierw wybierz rozmowę, a następnie kontynuuj ją w nowym czacie."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontynuuj w nowej rozmowie"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trước tiên hãy chọn một cuộc trò chuyện, sau đó tiếp tục cuộc trò chuyện đó trong cuộc trò chuyện mới."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiếp tục trong cuộc trò chuyện mới"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เลือกการสนทนาก่อน จากนั้นจึงดำเนินการต่อในการแชทใหม่"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ดำเนินการต่อในการสนทนาใหม่"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pilih percakapan terlebih dahulu, lalu lanjutkan di obrolan baru."
-          }
-        }
-      }
-    },
-    "Send a message first, then continue it in a new chat." : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Send a message first, then continue it in a new chat."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lanjutkan dalam percakapan baru"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "请先发送一条消息，再将其续接到新对话。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar en una conversación nueva"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請先發送一條消息，再將其續接到新對話。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontynuuj w nowej rozmowie"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請先發送一條消息，再將其續接到新對話。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue in a new conversation"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請先發送一條消息，再將其續接到新對話。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue in a new conversation"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "まずメッセージを送信し、新しいチャットで続けてください。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar en una conversación nueva"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "먼저 메시지를 보낸 다음 새 채팅에서 이어가세요."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue in a new conversation"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Senden Sie zuerst eine Nachricht und setzen Sie sie dann in einem neuen Chat fort."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer dans une nouvelle conversation"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Envoyez d’abord un message, puis poursuivez-le dans un nouveau chat."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue in a new conversation"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Envía un mensaje primero y continúalo en un chat nuevo."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue in a new conversation"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Invia prima un messaggio, poi continualo in una nuova chat."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue in a new conversation"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Envie uma mensagem primeiro e depois continue em um novo bate-papo."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue in a new conversation"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Сначала отправьте сообщение, а затем продолжите его в новом чате."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lanjutkan dalam percakapan baru"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "أرسل رسالة أولاً، ثم تابعها في محادثة جديدة."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue in a new conversation"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Önce bir mesaj gönderin, ardından yeni bir sohbette mesaja devam edin."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar em uma nova conversa"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stuur eerst een bericht en ga er vervolgens mee verder in een nieuwe chat."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continua in una nuova conversazione"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Najpierw wyślij wiadomość, a następnie kontynuuj ją na nowym czacie."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontynuuj w nowej rozmowie"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gửi tin nhắn trước, sau đó tiếp tục tin nhắn trong cuộc trò chuyện mới."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue in a new conversation"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ส่งข้อความก่อนแล้วจึงดำเนินการต่อในการแชทใหม่"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kirim pesan terlebih dahulu, lalu lanjutkan di chat baru."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Продолжить в новом разговоре"
           }
         }
       }
     },
-    "Summarize the current conversation and continue it in a new chat" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Summarize the current conversation and continue it in a new chat"
+    "Done": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "总结当前对话并在新聊天中继续"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "總結目前對話並在新聊天中繼續"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "總結目前對話並在新聊天中繼續"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "總結目前對話並在新聊天中繼續"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "現在の会話を要約し、新しいチャットで続ける"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完了"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "현재 대화를 요약하고 새 채팅에서 이어가기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "완료"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktuelle Unterhaltung zusammenfassen und in einem neuen Chat fortsetzen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fertig"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Résumer la conversation actuelle et la poursuivre dans un nouveau chat"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminé"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Resumir la conversación actual y continuarla en un chat nuevo"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hecho"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Riassumi la conversazione corrente e continuala in una nuova chat"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fatto"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Resuma a conversa atual e continue em um novo chat"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concluído"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Подведите итоги текущего разговора и продолжите его в новом чате"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Готово"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "قم بتلخيص المحادثة الحالية ومواصلتها في دردشة جديدة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mevcut konuşmayı özetleyin ve yeni bir sohbette devam edin"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitti"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vat het huidige gesprek samen en zet het voort in een nieuwe chat"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klaar"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Podsumuj bieżącą rozmowę i kontynuuj ją na nowym czacie"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gotowe"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tóm tắt cuộc trò chuyện hiện tại và tiếp tục cuộc trò chuyện đó trong cuộc trò chuyện mới"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xong"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "สรุปการสนทนาปัจจุบันและดำเนินการต่อในการแชทใหม่"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เสร็จแล้ว"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ringkaslah percakapan saat ini dan lanjutkan dalam obrolan baru"
-          }
-        }
-      }
-    },
-    "Summarizing conversation…" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Summarizing conversation…"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selesai"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在总结对话…"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hecho"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在總結對話…"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gotowe"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在總結對話…"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在總結對話…"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "会話を要約中…"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hecho"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "대화를 요약하는 중…"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unterhaltung wird zusammengefasst…"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminé"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Résumé de la conversation en cours…"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Resumiendo la conversación…"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Conversazione riassuntiva..."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Resumindo a conversa…"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Подведение итогов разговора…"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selesai"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تلخيص المحادثة..."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Konuşmayı özetlemek…"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concluído"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Samenvattend gesprek…"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fatto"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Podsumowując rozmowę…"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gotowe"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tóm tắt cuộc trò chuyện…"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "กำลังสรุปการสนทนา..."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Meringkas percakapan…"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Готово"
           }
         }
       }
     },
-    "Summary generation failed, used a compact fallback." : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Summary generation failed, used a compact fallback."
+    "Last request": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last request"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "摘要生成失败，已改用精简摘要。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最后一条提问"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "摘要產生失敗，已改用精簡摘要。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最後一條提問"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "摘要產生失敗，已改用精簡摘要。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最後一條提問"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "摘要產生失敗，已改用精簡摘要。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最後一條提問"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "要約の生成に失敗したため、簡易版を使用しました。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最後のリクエスト"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "요약 생성에 실패해 간단한 대체값을 사용했습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마지막 요청"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zusammenfassung fehlgeschlagen; eine kompakte Alternative wurde verwendet."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte Anfrage"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Échec de la génération du résumé ; un repli compact a été utilisé."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dernière requête"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Error al generar el resumen; se usó una alternativa compacta."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última solicitud"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La generazione del riepilogo non è riuscita, è stato utilizzato un fallback compatto."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ultima richiesta"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A geração do resumo falhou, utilizou um substituto compacto."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última solicitação"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Не удалось создать сводку, использовался компактный резервный вариант."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Последний запрос"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "فشل إنشاء الملخص، وتم استخدام خيار احتياطي مضغوط."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الطلب الأخير"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Özet oluşturma başarısız oldu, kompakt bir geri dönüş kullanıldı."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Son istek"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Het genereren van samenvattingen is mislukt, er is gebruik gemaakt van een compacte fallback."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laatste verzoek"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wygenerowanie podsumowania nie powiodło się, użyto kompaktowego rozwiązania zastępczego."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostatnia prośba"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tạo bản tóm tắt không thành công, đã sử dụng bản dự phòng nhỏ gọn."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yêu cầu cuối cùng"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การสร้างสรุปล้มเหลว ใช้ทางเลือกแบบย่อ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "คำขอครั้งสุดท้าย"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pembuatan ringkasan gagal, menggunakan fallback ringkas."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permintaan terakhir"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última solicitud"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostatnia prośba"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last request"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last request"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última solicitud"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last request"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dernière requête"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last request"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last request"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last request"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last request"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permintaan terakhir"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last request"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última solicitação"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ultima richiesta"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostatnia prośba"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last request"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Последний запрос"
           }
         }
       }
     },
-    "This conversation is empty" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "This conversation is empty"
+    "No conversation selected": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "当前对话为空"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未选中对话"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "目前對話為空"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選中對話"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "目前對話為空"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選中對話"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "目前對話為空"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選中對話"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "この会話は空です"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会話が選択されていません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이 대화가 비어 있습니다"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택된 대화가 없습니다"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Diese Unterhaltung ist leer"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Unterhaltung ausgewählt"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cette conversation est vide"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune conversation sélectionnée"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esta conversación está vacía"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se seleccionó ninguna conversación"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Questa conversazione è vuota"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna conversazione selezionata"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esta conversa está vazia"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma conversa selecionada"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Этот разговор пуст"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ни один разговор не выбран"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "هذه المحادثة فارغة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم تحديد أي محادثة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bu konuşma boş"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiçbir görüşme seçilmedi"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dit gesprek is leeg"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen gesprek geselecteerd"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ta rozmowa jest pusta"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano żadnej rozmowy"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cuộc trò chuyện này trống"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có cuộc trò chuyện nào được chọn"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การสนทนานี้ว่างเปล่า"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่ได้เลือกการสนทนา"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Percakapan ini kosong"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada percakapan yang dipilih"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se seleccionó ninguna conversación"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano żadnej rozmowy"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se seleccionó ninguna conversación"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune conversation sélectionnée"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada percakapan yang dipilih"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma conversa selecionada"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna conversazione selezionata"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano żadnej rozmowy"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ни один разговор не выбран"
+          }
+        }
+      }
+    },
+    "Select a conversation first, then continue it in a new chat.": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a conversation first, then continue it in a new chat."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请先选择一个对话，再将其续接到新对话。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先選擇一個對話，再將其續接到新對話。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先選擇一個對話，再將其續接到新對話。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先選擇一個對話，再將其續接到新對話。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まず会話を選択し、新しいチャットで続けてください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "먼저 대화를 선택한 다음 새 채팅에서 이어가세요."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wählen Sie zuerst eine Unterhaltung aus und setzen Sie sie dann in einem neuen Chat fort."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionnez d’abord une conversation, puis poursuivez-la dans un nouveau chat."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecciona primero una conversación y continúala en un chat nuevo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona prima una conversazione, quindi continuala in una nuova chat."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecione primeiro uma conversa e depois continue-a em um novo bate-papo."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сначала выберите разговор, а затем продолжите его в новом чате."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حدد المحادثة أولاً، ثم تابعها في محادثة جديدة."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önce bir sohbet seçin, ardından yeni bir sohbette devam edin."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecteer eerst een gesprek en zet het vervolgens voort in een nieuwe chat."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najpierw wybierz rozmowę, a następnie kontynuuj ją w nowym czacie."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trước tiên hãy chọn một cuộc trò chuyện, sau đó tiếp tục cuộc trò chuyện đó trong cuộc trò chuyện mới."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เลือกการสนทนาก่อน จากนั้นจึงดำเนินการต่อในการแชทใหม่"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih percakapan terlebih dahulu, lalu lanjutkan di obrolan baru."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecciona primero una conversación y continúala en un chat nuevo."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najpierw wybierz rozmowę, a następnie kontynuuj ją w nowym czacie."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a conversation first, then continue it in a new chat."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a conversation first, then continue it in a new chat."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecciona primero una conversación y continúala en un chat nuevo."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a conversation first, then continue it in a new chat."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionnez d’abord une conversation, puis poursuivez-la dans un nouveau chat."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a conversation first, then continue it in a new chat."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a conversation first, then continue it in a new chat."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a conversation first, then continue it in a new chat."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a conversation first, then continue it in a new chat."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih percakapan terlebih dahulu, lalu lanjutkan di obrolan baru."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a conversation first, then continue it in a new chat."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecione primeiro uma conversa e depois continue-a em um novo bate-papo."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona prima una conversazione, quindi continuala in una nuova chat."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najpierw wybierz rozmowę, a następnie kontynuuj ją w nowym czacie."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a conversation first, then continue it in a new chat."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сначала выберите разговор, а затем продолжите его в новом чате."
+          }
+        }
+      }
+    },
+    "Send a message first, then continue it in a new chat.": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send a message first, then continue it in a new chat."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请先发送一条消息，再将其续接到新对话。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先發送一條消息，再將其續接到新對話。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先發送一條消息，再將其續接到新對話。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先發送一條消息，再將其續接到新對話。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まずメッセージを送信し、新しいチャットで続けてください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "먼저 메시지를 보낸 다음 새 채팅에서 이어가세요."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Senden Sie zuerst eine Nachricht und setzen Sie sie dann in einem neuen Chat fort."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyez d’abord un message, puis poursuivez-le dans un nouveau chat."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envía un mensaje primero y continúalo en un chat nuevo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invia prima un messaggio, poi continualo in una nuova chat."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envie uma mensagem primeiro e depois continue em um novo bate-papo."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сначала отправьте сообщение, а затем продолжите его в новом чате."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أرسل رسالة أولاً، ثم تابعها في محادثة جديدة."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önce bir mesaj gönderin, ardından yeni bir sohbette mesaja devam edin."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stuur eerst een bericht en ga er vervolgens mee verder in een nieuwe chat."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najpierw wyślij wiadomość, a następnie kontynuuj ją na nowym czacie."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gửi tin nhắn trước, sau đó tiếp tục tin nhắn trong cuộc trò chuyện mới."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ส่งข้อความก่อนแล้วจึงดำเนินการต่อในการแชทใหม่"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kirim pesan terlebih dahulu, lalu lanjutkan di chat baru."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envía un mensaje primero y continúalo en un chat nuevo."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najpierw wyślij wiadomość, a następnie kontynuuj ją na nowym czacie."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send a message first, then continue it in a new chat."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send a message first, then continue it in a new chat."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envía un mensaje primero y continúalo en un chat nuevo."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send a message first, then continue it in a new chat."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyez d’abord un message, puis poursuivez-le dans un nouveau chat."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send a message first, then continue it in a new chat."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send a message first, then continue it in a new chat."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send a message first, then continue it in a new chat."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send a message first, then continue it in a new chat."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kirim pesan terlebih dahulu, lalu lanjutkan di chat baru."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send a message first, then continue it in a new chat."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envie uma mensagem primeiro e depois continue em um novo bate-papo."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invia prima un messaggio, poi continualo in una nuova chat."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najpierw wyślij wiadomość, a następnie kontynuuj ją na nowym czacie."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send a message first, then continue it in a new chat."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сначала отправьте сообщение, а затем продолжите его в новом чате."
+          }
+        }
+      }
+    },
+    "Summarize the current conversation and continue it in a new chat": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarize the current conversation and continue it in a new chat"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "总结当前对话并在新聊天中继续"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "總結目前對話並在新聊天中繼續"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "總結目前對話並在新聊天中繼續"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "總結目前對話並在新聊天中繼續"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在の会話を要約し、新しいチャットで続ける"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 대화를 요약하고 새 채팅에서 이어가기"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuelle Unterhaltung zusammenfassen und in einem neuen Chat fortsetzen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Résumer la conversation actuelle et la poursuivre dans un nouveau chat"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumir la conversación actual y continuarla en un chat nuevo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riassumi la conversazione corrente e continuala in una nuova chat"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resuma a conversa atual e continue em um novo chat"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Подведите итоги текущего разговора и продолжите его в новом чате"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قم بتلخيص المحادثة الحالية ومواصلتها في دردشة جديدة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mevcut konuşmayı özetleyin ve yeni bir sohbette devam edin"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vat het huidige gesprek samen en zet het voort in een nieuwe chat"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podsumuj bieżącą rozmowę i kontynuuj ją na nowym czacie"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tóm tắt cuộc trò chuyện hiện tại và tiếp tục cuộc trò chuyện đó trong cuộc trò chuyện mới"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สรุปการสนทนาปัจจุบันและดำเนินการต่อในการแชทใหม่"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ringkaslah percakapan saat ini dan lanjutkan dalam obrolan baru"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumir la conversación actual y continuarla en un chat nuevo"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podsumuj bieżącą rozmowę i kontynuuj ją na nowym czacie"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarize the current conversation and continue it in a new chat"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarize the current conversation and continue it in a new chat"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumir la conversación actual y continuarla en un chat nuevo"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarize the current conversation and continue it in a new chat"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Résumer la conversation actuelle et la poursuivre dans un nouveau chat"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarize the current conversation and continue it in a new chat"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarize the current conversation and continue it in a new chat"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarize the current conversation and continue it in a new chat"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarize the current conversation and continue it in a new chat"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ringkaslah percakapan saat ini dan lanjutkan dalam obrolan baru"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarize the current conversation and continue it in a new chat"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resuma a conversa atual e continue em um novo chat"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riassumi la conversazione corrente e continuala in una nuova chat"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podsumuj bieżącą rozmowę i kontynuuj ją na nowym czacie"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarize the current conversation and continue it in a new chat"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Подведите итоги текущего разговора и продолжите его в новом чате"
+          }
+        }
+      }
+    },
+    "Summarizing conversation…": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarizing conversation…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在总结对话…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在總結對話…"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在總結對話…"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在總結對話…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会話を要約中…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대화를 요약하는 중…"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unterhaltung wird zusammengefasst…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Résumé de la conversation en cours…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumiendo la conversación…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversazione riassuntiva..."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumindo a conversa…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Подведение итогов разговора…"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تلخيص المحادثة..."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konuşmayı özetlemek…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Samenvattend gesprek…"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podsumowując rozmowę…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tóm tắt cuộc trò chuyện…"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "กำลังสรุปการสนทนา..."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meringkas percakapan…"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumiendo la conversación…"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podsumowując rozmowę…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarizing conversation…"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarizing conversation…"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumiendo la conversación…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarizing conversation…"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Résumé de la conversation en cours…"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarizing conversation…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarizing conversation…"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarizing conversation…"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarizing conversation…"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meringkas percakapan…"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarizing conversation…"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumindo a conversa…"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversazione riassuntiva..."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podsumowując rozmowę…"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarizing conversation…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Подведение итогов разговора…"
+          }
+        }
+      }
+    },
+    "Summary generation failed, used a compact fallback.": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summary generation failed, used a compact fallback."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摘要生成失败，已改用精简摘要。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摘要產生失敗，已改用精簡摘要。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摘要產生失敗，已改用精簡摘要。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摘要產生失敗，已改用精簡摘要。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要約の生成に失敗したため、簡易版を使用しました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "요약 생성에 실패해 간단한 대체값을 사용했습니다."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zusammenfassung fehlgeschlagen; eine kompakte Alternative wurde verwendet."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échec de la génération du résumé ; un repli compact a été utilisé."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error al generar el resumen; se usó una alternativa compacta."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La generazione del riepilogo non è riuscita, è stato utilizzato un fallback compatto."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A geração do resumo falhou, utilizou um substituto compacto."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось создать сводку, использовался компактный резервный вариант."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشل إنشاء الملخص، وتم استخدام خيار احتياطي مضغوط."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Özet oluşturma başarısız oldu, kompakt bir geri dönüş kullanıldı."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Het genereren van samenvattingen is mislukt, er is gebruik gemaakt van een compacte fallback."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wygenerowanie podsumowania nie powiodło się, użyto kompaktowego rozwiązania zastępczego."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tạo bản tóm tắt không thành công, đã sử dụng bản dự phòng nhỏ gọn."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การสร้างสรุปล้มเหลว ใช้ทางเลือกแบบย่อ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pembuatan ringkasan gagal, menggunakan fallback ringkas."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error al generar el resumen; se usó una alternativa compacta."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wygenerowanie podsumowania nie powiodło się, użyto kompaktowego rozwiązania zastępczego."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summary generation failed, used a compact fallback."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summary generation failed, used a compact fallback."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error al generar el resumen; se usó una alternativa compacta."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summary generation failed, used a compact fallback."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échec de la génération du résumé ; un repli compact a été utilisé."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summary generation failed, used a compact fallback."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summary generation failed, used a compact fallback."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summary generation failed, used a compact fallback."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summary generation failed, used a compact fallback."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pembuatan ringkasan gagal, menggunakan fallback ringkas."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summary generation failed, used a compact fallback."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A geração do resumo falhou, utilizou um substituto compacto."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La generazione del riepilogo non è riuscita, è stato utilizzato un fallback compatto."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wygenerowanie podsumowania nie powiodło się, użyto kompaktowego rozwiązania zastępczego."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summary generation failed, used a compact fallback."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось создать сводку, использовался компактный резервный вариант."
+          }
+        }
+      }
+    },
+    "This conversation is empty": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This conversation is empty"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前对话为空"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前對話為空"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前對話為空"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前對話為空"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この会話は空です"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 대화가 비어 있습니다"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Unterhaltung ist leer"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette conversation est vide"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta conversación está vacía"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questa conversazione è vuota"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta conversa está vazia"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Этот разговор пуст"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذه المحادثة فارغة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu konuşma boş"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dit gesprek is leeg"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta rozmowa jest pusta"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuộc trò chuyện này trống"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การสนทนานี้ว่างเปล่า"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Percakapan ini kosong"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta conversación está vacía"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta rozmowa jest pusta"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This conversation is empty"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This conversation is empty"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta conversación está vacía"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This conversation is empty"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette conversation est vide"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This conversation is empty"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This conversation is empty"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This conversation is empty"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This conversation is empty"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Percakapan ini kosong"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This conversation is empty"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta conversa está vazia"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questa conversazione è vuota"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta rozmowa jest pusta"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This conversation is empty"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Этот разговор пуст"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }
