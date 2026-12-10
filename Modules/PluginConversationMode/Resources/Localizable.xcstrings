@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nivel de automatización"
+            "value": "Nivell d'automatització"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poziom automatyzacji"
+            "value": "Úroveň automatizace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "Automatiseringsniveau"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "Επίπεδο αυτοματισμού"
           }
         },
         "es-419": {
@@ -156,79 +156,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "Automaatiotaso"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niveau d’automatisation"
+            "value": "Niveau d'automatisation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "רמת אוטומציה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "ऑटोमेशन स्तर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "Razina automatizacije"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "Automatizálási szint"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tingkat Otomatisasi"
+            "value": "Tahap Automasi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "Automatiseringsnivå"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nível de automação"
+            "value": "Nível de automatização"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Livello di automazione"
+            "value": "Nivel de automatizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poziom automatyzacji"
+            "value": "Úroveň automatizácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "Automatiseringsnivå"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Уровень автоматизации"
+            "value": "Рівень автоматизації"
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autónomo"
+            "value": "Autònom"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autonomiczny"
+            "value": "Autonomní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autonomous"
+            "value": "Autonom"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autonomous"
+            "value": "Αυτόνομο"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autonomous"
+            "value": "Autonominen"
           }
         },
         "fr-CA": {
@@ -400,67 +400,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autonomous"
+            "value": "אוטונומי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autonomous"
+            "value": "स्वायत्त"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autonomous"
+            "value": "Autonomno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autonomous"
+            "value": "Autonóm"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otonom"
+            "value": "Autonomi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autonomous"
+            "value": "Autonom"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autônomo"
+            "value": "Autónomo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autonomo"
+            "value": "Autonom"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autonomiczny"
+            "value": "Autonómny"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autonomous"
+            "value": "Autonom"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Автономный"
+            "value": "Автономний"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ejecuta herramientas de forma autónoma y sigue trabajando en la tarea"
+            "value": "Executa eines de manera autònoma i continua treballant en la tasca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uruchamia narzędzia autonomicznie i kontynuuje pracę nad zadaniem"
+            "value": "Spouští nástroje autonomně a pokračuje v práci na úkolu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools autonomously and keeps working toward the task"
+            "value": "Kører værktøjer autonomt og fortsætter mod opgaven"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools autonomously and keeps working toward the task"
+            "value": "Εκτελεί εργαλεία αυτόνομα και συνεχίζει προς τον στόχο"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools autonomously and keeps working toward the task"
+            "value": "Suorittaa työkaluja itsenäisesti ja jatkaa tehtävän parissa"
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools autonomously and keeps working toward the task"
+            "value": "מריץ כלים באופן אוטונומי וממשיך בעבודה על המשימה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools autonomously and keeps working toward the task"
+            "value": "टूल स्वायत्त रूप से चलाता है और कार्य की दिशा में काम करता रहता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools autonomously and keeps working toward the task"
+            "value": "Autonomno izvršava alate i nastavlja raditi na zadatku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools autonomously and keeps working toward the task"
+            "value": "Önállóan futtatja az eszközöket, és tovább dolgozik a feladaton"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menjalankan alat secara mandiri dan terus mengerjakan tugas"
+            "value": "Menjalankan alat secara autonomi dan terus bekerja ke arah tugasan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools autonomously and keeps working toward the task"
+            "value": "Kjører verktøy autonomt og fortsetter å jobbe mot oppgaven"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Executa ferramentas de forma autônoma e continua trabalhando na tarefa"
+            "value": "Executa ferramentas de forma autónoma e continua a trabalhar na tarefa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esegue gli strumenti in modo autonomo e continua a lavorare per raggiungere l'attività"
+            "value": "Rulează uneltele autonom și continuă să lucreze la sarcină"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uruchamia narzędzia autonomicznie i kontynuuje pracę nad zadaniem"
+            "value": "Spúšťa nástroje autonómne a pokračuje v práci na úlohe"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools autonomously and keeps working toward the task"
+            "value": "Kör verktyg autonomt och fortsätter arbeta mot uppgiften"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Запускает инструменты автономно и продолжает работать над выполнением задачи."
+            "value": "Запускає інструменти автономно й продовжує працювати над завданням"
           }
         }
       }
@@ -822,79 +822,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compilación"
+            "value": "Construeix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buduj"
+            "value": "Stavět"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "Byg"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "Κατασκευή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compilación"
+            "value": "Construir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "Rakenna"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compilation"
+            "value": "Construire"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "בנייה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "बिल्ड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "Gradi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "Építés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Membangun"
+            "value": "Bina"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "Bygg"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Costruisci"
+            "value": "Construiește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buduj"
+            "value": "Stavať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Build"
+            "value": "Bygg"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Построить"
+            "value": "Будувати"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ejecuta herramientas; las acciones de alto riesgo requieren confirmación"
+            "value": "Executa eines; les accions d'alt risc requereixen confirmació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uruchamia narzędzia; działania wysokiego ryzyka wymagają potwierdzenia"
+            "value": "Spouští nástroje; rizikové akce vyžadují potvrzení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools; high-risk actions require confirmation"
+            "value": "Kører værktøjer; handlinger med høj risiko kræver bekræftelse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools; high-risk actions require confirmation"
+            "value": "Εκτελεί εργαλεία· οι ενέργειες υψηλού κινδύνου απαιτούν επιβεβαίωση"
           }
         },
         "es-419": {
@@ -1084,79 +1084,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools; high-risk actions require confirmation"
+            "value": "Suorittaa työkaluja; korkean riskin toimet vaativat vahvistuksen"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exécute les outils ; les actions à haut risque nécessitent une confirmation"
+            "value": "Exécute les outils ; les actions à risque élevé exigent une confirmation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools; high-risk actions require confirmation"
+            "value": "מריץ כלים; פעולות בסיכון גבוה דורשות אישור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools; high-risk actions require confirmation"
+            "value": "टूल चलाता है; उच्च-जोखिम क्रियाओं के लिए पुष्टि आवश्यक है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools; high-risk actions require confirmation"
+            "value": "Izvršava alate; radnje visokog rizika zahtijevaju potvrdu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools; high-risk actions require confirmation"
+            "value": "Eszközöket futtat; a nagy kockázatú műveletek megerősítést igényelnek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menjalankan alat; tindakan berisiko tinggi memerlukan konfirmasi"
+            "value": "Menjalankan alat; tindakan berisiko tinggi memerlukan pengesahan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools; high-risk actions require confirmation"
+            "value": "Kjører verktøy; høyrisikohandlinger krever bekreftelse"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Executa ferramentas; ações de alto risco requerem confirmação"
+            "value": "Executa ferramentas; as ações de alto risco exigem confirmação"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esegue strumenti; le azioni ad alto rischio richiedono conferma"
+            "value": "Rulează unelte; acțiunile cu risc ridicat necesită confirmare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uruchamia narzędzia; działania wysokiego ryzyka wymagają potwierdzenia"
+            "value": "Spúšťa nástroje; rizikové akcie vyžadujú potvrdenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runs tools; high-risk actions require confirmation"
+            "value": "Kör verktyg; högriskåtgärder kräver bekräftelse"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Запускает инструменты; действия с высоким риском требуют подтверждения"
+            "value": "Запускає інструменти; дії з високим ризиком потребують підтвердження"
           }
         }
       }
@@ -1286,13 +1286,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat"
+            "value": "Xat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czat"
+            "value": "Chat"
           }
         },
         "da": {
@@ -1304,7 +1304,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat"
+            "value": "Συνομιλία"
           }
         },
         "es-419": {
@@ -1322,37 +1322,37 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Discussion"
+            "value": "Clavardage"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat"
+            "value": "צ'אט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat"
+            "value": "चैट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat"
+            "value": "Razgovor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat"
+            "value": "Csevegés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obrolan"
+            "value": "Sembang"
           }
         },
         "nb": {
@@ -1364,25 +1364,25 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bate-papo"
+            "value": "Chat"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chatta"
+            "value": "Chat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czat"
+            "value": "Chat"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat"
+            "value": "Chatt"
           }
         },
         "uk": {
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Solo conversación; no ejecuta ninguna herramienta"
+            "value": "Només conversa; no executa cap eina"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tylko rozmowa; nie obsługuje żadnych narzędzi"
+            "value": "Pouze konverzace; nespouští žádné nástroje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation only; does not run any tools"
+            "value": "Kun samtale; kører ingen værktøjer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation only; does not run any tools"
+            "value": "Μόνο συνομιλία· δεν εκτελεί εργαλεία"
           }
         },
         "es-419": {
@@ -1548,79 +1548,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation only; does not run any tools"
+            "value": "Vain keskustelu; ei suorita työkaluja"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation uniquement ; aucun outil n’est exécuté"
+            "value": "Conversation seulement ; n'exécute aucun outil"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation only; does not run any tools"
+            "value": "שיחה בלבד; אינו מריץ כלים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation only; does not run any tools"
+            "value": "केवल बातचीत; कोई टूल नहीं चलाता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation only; does not run any tools"
+            "value": "Samo razgovor; ne izvršava alate"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation only; does not run any tools"
+            "value": "Csak beszélgetés; nem futtat eszközöket"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hanya percakapan; tidak menjalankan alat apa pun"
+            "value": "Perbualan sahaja; tidak menjalankan alat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation only; does not run any tools"
+            "value": "Kun samtale; kjører ingen verktøy"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apenas conversa; não executa nenhuma ferramenta"
+            "value": "Apenas conversa; não executa ferramentas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Solo conversazione; non esegue alcuno strumento"
+            "value": "Doar conversație; nu rulează unelte"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tylko rozmowa; nie obsługuje żadnych narzędzi"
+            "value": "Iba konverzácia; nespúšťa žiadne nástroje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation only; does not run any tools"
+            "value": "Endast konversation; kör inga verktyg"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Только разговор; не запускает никаких инструментов"
+            "value": "Лише розмова; не запускає інструменти"
           }
         }
       }

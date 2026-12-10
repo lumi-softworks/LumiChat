@@ -126,37 +126,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extra alto"
+            "value": "Molt alt"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bardzo wysoka"
+            "value": "Velmi vysoké"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extra High"
+            "value": "Ekstra høj"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extra High"
+            "value": "Πολύ υψηλό"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extra alto"
+            "value": "Muy alto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extra High"
+            "value": "Erittäin korkea"
           }
         },
         "fr-CA": {
@@ -168,67 +168,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extra High"
+            "value": "גבוה במיוחד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extra High"
+            "value": "अतिरिक्त उच्च"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extra High"
+            "value": "Vrlo visoko"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extra High"
+            "value": "Extra magas"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekstra Tinggi"
+            "value": "Sangat Tinggi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extra High"
+            "value": "Ekstra høy"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extra Alto"
+            "value": "Muito alto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Molto alto"
+            "value": "Foarte ridicat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bardzo wysoka"
+            "value": "Veľmi vysoké"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extra High"
+            "value": "Extra hög"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Очень высокий"
+            "value": "Дуже високий"
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alto"
+            "value": "Alt"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wysoka"
+            "value": "Vysoké"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "High"
+            "value": "Høj"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "High"
+            "value": "Υψηλό"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "High"
+            "value": "Korkea"
           }
         },
         "fr-CA": {
@@ -400,25 +400,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "High"
+            "value": "גבוה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "High"
+            "value": "उच्च"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "High"
+            "value": "Visoko"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "High"
+            "value": "Magas"
           }
         },
         "ms": {
@@ -430,7 +430,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "High"
+            "value": "Høy"
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alto"
+            "value": "Ridicat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wysoka"
+            "value": "Vysoké"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "High"
+            "value": "Hög"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Высокий"
+            "value": "Високий"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bajo"
+            "value": "Baix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niski"
+            "value": "Nízké"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "Lav"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "Χαμηλό"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "Matala"
           }
         },
         "fr-CA": {
@@ -632,25 +632,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "נמוך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "निम्न"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "Nisko"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "Alacsony"
           }
         },
         "ms": {
@@ -662,7 +662,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "Lav"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basso"
+            "value": "Scăzut"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niski"
+            "value": "Nízke"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "Låg"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Низкий"
+            "value": "Низький"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Máx"
+            "value": "Màx"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maks"
+            "value": "Max"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max"
+            "value": "Maks"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max"
+            "value": "Μέγ"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max"
+            "value": "Maks"
           }
         },
         "fr-CA": {
@@ -864,19 +864,19 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max"
+            "value": "מקס"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max"
+            "value": "अधिकतम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max"
+            "value": "Maks"
           }
         },
         "hu": {
@@ -894,25 +894,25 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max"
+            "value": "Maks"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Máx."
+            "value": "Máx"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Massimo"
+            "value": "Max"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maks"
+            "value": "Max"
           }
         },
         "sv": {
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medio"
+            "value": "Mitjà"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Średni"
+            "value": "Střední"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Mellem"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Μεσαίο"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Keskitaso"
           }
         },
         "fr-CA": {
@@ -1096,37 +1096,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "בינוני"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "मध्यम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Srednje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Közepes"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sedang"
+            "value": "Sederhana"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Middels"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medio"
+            "value": "Mediu"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Średni"
+            "value": "Stredné"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Medel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Средний"
+            "value": "Середній"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desactivado"
+            "value": "Desactivat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyłączone"
+            "value": "Vypnuto"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off"
+            "value": "Fra"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off"
+            "value": "Ανενεργό"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off"
+            "value": "Pois"
           }
         },
         "fr-CA": {
@@ -1328,25 +1328,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off"
+            "value": "כבוי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off"
+            "value": "बंद"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off"
+            "value": "Isključeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off"
+            "value": "Kikapcsolva"
           }
         },
         "ms": {
@@ -1358,37 +1358,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off"
+            "value": "Av"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desligado"
+            "value": "Desativado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spento"
+            "value": "Dezactivat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyłączone"
+            "value": "Vypnuté"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Off"
+            "value": "Av"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выкл."
+            "value": "Вимкнено"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esfuerzo de razonamiento"
+            "value": "Esforç de raonament"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wysiłek rozumowania"
+            "value": "Úsilí o uvažování"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning Effort"
+            "value": "Resonneringsindsats"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning Effort"
+            "value": "Προσπάθεια συλλογισμού"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning Effort"
+            "value": "Päättelyteho"
           }
         },
         "fr-CA": {
@@ -1560,37 +1560,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning Effort"
+            "value": "מאמץ חשיבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning Effort"
+            "value": "तर्क प्रयास"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning Effort"
+            "value": "Napor zaključivanja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning Effort"
+            "value": "Gondolkodási erőfeszítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upaya Penalaran"
+            "value": "Usaha Penaakulan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning Effort"
+            "value": "Resonneringsinnsats"
           }
         },
         "pt-PT": {
@@ -1602,25 +1602,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sforzo di ragionamento"
+            "value": "Efort de raționament"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wysiłek rozumowania"
+            "value": "Úsilie o uvažovanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning Effort"
+            "value": "Resonemangsinsats"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рассуждающее усилие"
+            "value": "Зусилля міркування"
           }
         }
       }
@@ -1750,109 +1750,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esfuerzo de razonamiento desactivado"
+            "value": "L'esforç de raonament està desactivat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wysiłek rozumowania wyłączony"
+            "value": "Úsilí o uvažování je vypnuto"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort turned off"
+            "value": "Resonneringsindsats slået fra"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort turned off"
+            "value": "Η προσπάθεια συλλογισμού είναι απενεργοποιημένη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esfuerzo de razonamiento desactivado"
+            "value": "El esfuerzo de razonamiento está desactivado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort turned off"
+            "value": "Päättelyteho on pois käytöstä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Effort de raisonnement désactivé"
+            "value": "L'effort de raisonnement est désactivé"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort turned off"
+            "value": "מאמץ החשיבה כבוי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort turned off"
+            "value": "तर्क प्रयास बंद है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort turned off"
+            "value": "Napor zaključivanja je isključen"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort turned off"
+            "value": "A gondolkodási erőfeszítés kikapcsolva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upaya penalaran dimatikan"
+            "value": "Usaha penaakulan dimatikan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort turned off"
+            "value": "Resonneringsinnsats er slått av"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esforço de raciocínio desativado"
+            "value": "O esforço de raciocínio está desativado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sforzo di ragionamento disattivato"
+            "value": "Efortul de raționament este dezactivat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wysiłek rozumowania wyłączony"
+            "value": "Úsilie o uvažovanie je vypnuté"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort turned off"
+            "value": "Resonemangsinsatsen är avstängd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рассуждающее усилие отключено"
+            "value": "Зусилля міркування вимкнено"
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esfuerzo de razonamiento: %@ → %@"
+            "value": "Esforç de raonament: %@ → %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wysiłek rozumowania: %@ → %@"
+            "value": "Úsilí o uvažování: %@ → %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort: %@ → %@"
+            "value": "Resonneringsindsats: %@ → %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort: %@ → %@"
+            "value": "Προσπάθεια συλλογισμού: %@ → %@"
           }
         },
         "es-419": {
@@ -2012,49 +2012,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort: %@ → %@"
+            "value": "Päättelyteho: %@ → %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Effort de raisonnement: %@ → %@"
+            "value": "Effort de raisonnement : %@ → %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort: %@ → %@"
+            "value": "מאמץ חשיבה: %@ → %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort: %@ → %@"
+            "value": "तर्क प्रयास: %@ → %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort: %@ → %@"
+            "value": "Napor zaključivanja: %@ → %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort: %@ → %@"
+            "value": "Gondolkodási erőfeszítés: %@ → %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upaya Penalaran: %@ → %@"
+            "value": "Usaha penaakulan: %@ → %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort: %@ → %@"
+            "value": "Resonneringsinnsats: %@ → %@"
           }
         },
         "pt-PT": {
@@ -2066,25 +2066,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sforzo di ragionamento: %@ → %@"
+            "value": "Efort de raționament: %@ → %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wysiłek rozumowania: %@ → %@"
+            "value": "Úsilie o uvažovanie: %@ → %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reasoning effort: %@ → %@"
+            "value": "Resonemangsinsats: %@ → %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рассуждающее усилие: %@ → %@"
+            "value": "Зусилля міркування: %@ → %@"
           }
         }
       }
@@ -2214,37 +2214,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idioma de respuesta"
+            "value": "Idioma de la resposta"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Język odpowiedzi"
+            "value": "Jazyk odpovědi"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Response Language"
+            "value": "Sprog for svar"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Response Language"
+            "value": "Γλώσσα απόκρισης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idioma de respuesta"
+            "value": "Idioma de la respuesta"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Response Language"
+            "value": "Vastauksen kieli"
           }
         },
         "fr-CA": {
@@ -2256,67 +2256,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Response Language"
+            "value": "שפת התגובה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Response Language"
+            "value": "प्रतिक्रिया भाषा"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Response Language"
+            "value": "Jezik odgovora"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Response Language"
+            "value": "Válasz nyelve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bahasa Respon"
+            "value": "Bahasa Respons"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Response Language"
+            "value": "Språk for svar"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Linguagem de resposta"
+            "value": "Idioma da resposta"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Linguaggio di risposta"
+            "value": "Limba răspunsului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Język odpowiedzi"
+            "value": "Jazyk odpovede"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Response Language"
+            "value": "Språk för svar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Язык ответа"
+            "value": "Мова відповіді"
           }
         }
       }
@@ -2446,109 +2446,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelo de razonamiento continuo: Off usa el menor esfuerzo."
+            "value": "Model que sempre pensa: «Desactivat» utilitza l'esforç més baix."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model zawsze myślący: Off wymaga najmniejszego wysiłku."
+            "value": "Model, který vždy uvažuje: Vypnuto používá nejnižší úsilí."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Always-thinking model: Off uses the lowest effort."
+            "value": "Model, der altid tænker: Fra bruger den laveste indsats."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Always-thinking model: Off uses the lowest effort."
+            "value": "Μοντέλο που σκέφτεται πάντα: Το «Ανενεργό» χρησιμοποιεί την ελάχιστη προσπάθεια."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelo de razonamiento continuo: Off usa el menor esfuerzo."
+            "value": "Modelo que siempre piensa: Desactivado usa el esfuerzo más bajo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Always-thinking model: Off uses the lowest effort."
+            "value": "Aina ajatteleva malli: Pois käyttää pienintä panostusta."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modèle à pensée continue : Off utilise le moins d’effort."
+            "value": "Modèle qui réfléchit toujours : Désactivé utilise l'effort le plus faible."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Always-thinking model: Off uses the lowest effort."
+            "value": "מודל שחושב תמיד: כבוי משתמש במאמץ הנמוך ביותר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Always-thinking model: Off uses the lowest effort."
+            "value": "हमेशा सोचने वाला मॉडल: बंद सबसे कम प्रयास उपयोग करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Always-thinking model: Off uses the lowest effort."
+            "value": "Model koji uvijek razmišlja: Isključeno koristi najmanji napor."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Always-thinking model: Off uses the lowest effort."
+            "value": "Mindig gondolkodó modell: Kikapcsolva a legalacsonyabb erőfeszítést használja."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model yang selalu berpikir: Off menggunakan upaya paling rendah."
+            "value": "Model sentiasa berfikir: Mati menggunakan usaha paling rendah."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Always-thinking model: Off uses the lowest effort."
+            "value": "Modell som alltid tenker: Av bruker laveste innsats."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelo sempre pensando: Off usa o menor esforço."
+            "value": "Modelo que pensa sempre: Desativado usa o esforço mais baixo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modello sempre pensato: Off utilizza lo sforzo minimo."
+            "value": "Model care gândește mereu: Dezactivat folosește efortul minim."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model zawsze myślący: Off wymaga najmniejszego wysiłku."
+            "value": "Model, ktorý vždy uvažuje: Vypnuté používa najnižšie úsilie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Always-thinking model: Off uses the lowest effort."
+            "value": "Modell som alltid tänker: Av använder lägsta insatsen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Модель «Всегда думающая»: в режиме «Выкл.» требуется минимальное усилие."
+            "value": "Модель, що завжди думає: «Вимкнено» використовує найменші зусилля."
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este modelo no puede desactivar el razonamiento."
+            "value": "Aquest model no pot desactivar el raonament."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ten model nie może wyłączyć myślenia."
+            "value": "Tento model nemůže vypnout uvažování."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This model cannot turn thinking off."
+            "value": "Denne model kan ikke slå tænkning fra."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This model cannot turn thinking off."
+            "value": "Αυτό το μοντέλο δεν μπορεί να απενεργοποιήσει τη σκέψη."
           }
         },
         "es-419": {
@@ -2708,7 +2708,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This model cannot turn thinking off."
+            "value": "Tämä malli ei voi kytkeä ajattelua pois."
           }
         },
         "fr-CA": {
@@ -2720,67 +2720,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This model cannot turn thinking off."
+            "value": "מודל זה אינו יכול לכבות את החשיבה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This model cannot turn thinking off."
+            "value": "यह मॉडल सोच बंद नहीं कर सकता।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This model cannot turn thinking off."
+            "value": "Ovaj model ne može isključiti razmišljanje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This model cannot turn thinking off."
+            "value": "Ez a modell nem tudja kikapcsolni a gondolkodást."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model ini tidak bisa mematikan pemikiran."
+            "value": "Model ini tidak boleh mematikan pemikiran."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This model cannot turn thinking off."
+            "value": "Denne modellen kan ikke slå av tenking."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este modelo não pode desligar o pensamento."
+            "value": "Este modelo não pode desativar o raciocínio."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo modello non può spegnere il pensiero."
+            "value": "Acest model nu poate dezactiva gândirea."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ten model nie może wyłączyć myślenia."
+            "value": "Tento model nemôže vypnúť uvažovanie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This model cannot turn thinking off."
+            "value": "Den här modellen kan inte stänga av tänkande."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Эта модель не может отключить мышление."
+            "value": "Ця модель не може вимкнути міркування."
           }
         }
       }

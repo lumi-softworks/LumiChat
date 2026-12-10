@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld solicitudes"
+            "value": "%lld sol·licituds"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld żądań"
+            "value": "%lld požadavků"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld anmodninger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld αιτήματα"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld pyyntöä"
           }
         },
         "fr-CA": {
@@ -168,25 +168,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld בקשות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld अनुरोध"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld zahtjeva"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld kérés"
           }
         },
         "ms": {
@@ -198,37 +198,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld forespørsler"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld solicitações"
+            "value": "%lld pedidos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld richieste"
+            "value": "%lld cereri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld żądań"
+            "value": "%lld požiadaviek"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld förfrågningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld запросов"
+            "value": "%lld запитів"
           }
         }
       }
@@ -364,7 +364,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wejście"
+            "value": "Vstup"
           }
         },
         "da": {
@@ -376,7 +376,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input"
+            "value": "Είσοδος"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input"
+            "value": "Syöte"
           }
         },
         "fr-CA": {
@@ -400,37 +400,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input"
+            "value": "קלט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input"
+            "value": "इनपुट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input"
+            "value": "Unos"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input"
+            "value": "Bemenet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Masukan"
+            "value": "Input"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input"
+            "value": "Inndata"
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ingresso"
+            "value": "Intrare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wejście"
+            "value": "Vstup"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input"
+            "value": "Inmatning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ввод"
+            "value": "Вхід"
           }
         }
       }
@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se seleccionó ninguna conversación o el proveedor aún no ha informado del uso de tokens."
+            "value": "No s'ha seleccionat cap conversa o el proveïdor encara no ha informat de l'ús de tokens."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie wybrano żadnej rozmowy lub dostawca nie zgłosił jeszcze użycia tokena."
+            "value": "Není vybrána žádná konverzace nebo poskytovatel zatím nehlásí využití tokenů."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the provider has not reported token usage yet."
+            "value": "Ingen samtale valgt, eller udbyderen har ikke rapporteret tokenforbrug endnu."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the provider has not reported token usage yet."
+            "value": "Δεν έχει επιλεγεί συνομιλία ή ο πάροχος δεν έχει αναφέρει ακόμη χρήση διακριτικών."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se seleccionó ninguna conversación o el proveedor aún no ha informado del uso de tokens."
+            "value": "No se ha seleccionado ninguna conversación o el proveedor aún no ha informado del uso de tokens."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the provider has not reported token usage yet."
+            "value": "Keskustelua ei valittu tai palveluntarjoaja ei ole vielä ilmoittanut tokenien käyttöä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucune conversation sélectionnée ou le fournisseur n’a pas encore signalé d’utilisation de jetons."
+            "value": "Aucune conversation sélectionnée, ou le fournisseur n'a pas encore signalé d'utilisation de jetons."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the provider has not reported token usage yet."
+            "value": "לא נבחרה שיחה, או שהספק עדיין לא דיווח על שימוש באסימונים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the provider has not reported token usage yet."
+            "value": "कोई बातचीत चयनित नहीं है, या प्रदाता ने अभी तक टोकन उपयोग रिपोर्ट नहीं किया है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the provider has not reported token usage yet."
+            "value": "Nije odabran razgovor ili pružatelj još nije prijavio korištenje tokena."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the provider has not reported token usage yet."
+            "value": "Nincs kiválasztott beszélgetés, vagy a szolgáltató még nem jelzett tokenhasználatot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada percakapan yang dipilih, atau penyedia belum melaporkan penggunaan token."
+            "value": "Tiada perbualan dipilih, atau pembekal belum melaporkan penggunaan token."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the provider has not reported token usage yet."
+            "value": "Ingen samtale valgt, eller leverandøren har ikke rapportert tokenbruk ennå."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma conversa selecionada ou o provedor ainda não relatou o uso do token."
+            "value": "Nenhuma conversa selecionada ou o fornecedor ainda não comunicou a utilização de tokens."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna conversazione selezionata oppure il provider non ha ancora segnalato l'utilizzo del token."
+            "value": "Nicio conversație selectată sau furnizorul nu a raportat încă utilizarea tokenurilor."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie wybrano żadnej rozmowy lub dostawca nie zgłosił jeszcze użycia tokena."
+            "value": "Nie je vybraná žiadna konverzácia alebo poskytovateľ zatiaľ nehlási využitie tokenov."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the provider has not reported token usage yet."
+            "value": "Ingen konversation vald, eller så har leverantören inte rapporterat tokenanvändning än."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ни один разговор не выбран, или провайдер еще не сообщил об использовании токена."
+            "value": "Розмову не вибрано, або провайдер ще не повідомив про використання токенів."
           }
         }
       }
@@ -822,13 +822,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salida"
+            "value": "Sortida"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyjście"
+            "value": "Výstup"
           }
         },
         "da": {
@@ -840,7 +840,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output"
+            "value": "Έξοδος"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output"
+            "value": "Tuloste"
           }
         },
         "fr-CA": {
@@ -864,37 +864,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output"
+            "value": "פלט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output"
+            "value": "आउटपुट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output"
+            "value": "Izlaz"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output"
+            "value": "Kimenet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keluaran"
+            "value": "Output"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output"
+            "value": "Utdata"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uscita"
+            "value": "Ieșire"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyjście"
+            "value": "Výstup"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output"
+            "value": "Utdata"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выход"
+            "value": "Вивід"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uso de tokens"
+            "value": "Ús de tokens"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Użycie tokena"
+            "value": "Využití tokenů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token Usage"
+            "value": "Tokenforbrug"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token Usage"
+            "value": "Χρήση διακριτικών"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token Usage"
+            "value": "Tokenien käyttö"
           }
         },
         "fr-CA": {
@@ -1096,25 +1096,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token Usage"
+            "value": "שימוש באסימונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token Usage"
+            "value": "टोकन उपयोग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token Usage"
+            "value": "Korištenje tokena"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token Usage"
+            "value": "Tokenhasználat"
           }
         },
         "ms": {
@@ -1126,37 +1126,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token Usage"
+            "value": "Tokenbruk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uso de token"
+            "value": "Utilização de tokens"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utilizzo dei gettoni"
+            "value": "Utilizarea tokenurilor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Użycie tokena"
+            "value": "Využitie tokenov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token Usage"
+            "value": "Tokenanvändning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Использование токена"
+            "value": "Використання токенів"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uso de tokens no disponible"
+            "value": "Ús de tokens no disponible"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Użycie tokena jest niedostępne"
+            "value": "Využití tokenů není k dispozici"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable"
+            "value": "Tokenforbrug ikke tilgængeligt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable"
+            "value": "Η χρήση διακριτικών δεν είναι διαθέσιμη"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable"
+            "value": "Tokenien käyttö ei saatavilla"
           }
         },
         "fr-CA": {
@@ -1328,25 +1328,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable"
+            "value": "שימוש באסימונים לא זמין"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable"
+            "value": "टोकन उपयोग उपलब्ध नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable"
+            "value": "Korištenje tokena nije dostupno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable"
+            "value": "Tokenhasználat nem érhető el"
           }
         },
         "ms": {
@@ -1358,37 +1358,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable"
+            "value": "Tokenbruk utilgjengelig"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uso de token indisponível"
+            "value": "Utilização de tokens indisponível"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utilizzo del token non disponibile"
+            "value": "Utilizarea tokenurilor indisponibilă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Użycie tokena jest niedostępne"
+            "value": "Využitie tokenov nie je k dispozícii"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable"
+            "value": "Tokenanvändning ej tillgänglig"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Использование токена недоступно"
+            "value": "Використання токенів недоступне"
           }
         }
       }
@@ -1518,37 +1518,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uso de tokens no disponible: haz clic para ver detalles"
+            "value": "Ús de tokens no disponible: fes clic per veure'n els detalls"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Użycie tokena jest niedostępne: kliknij, aby uzyskać szczegółowe informacje"
+            "value": "Využití tokenů není k dispozici: kliknutím zobrazíte podrobnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable: click for details"
+            "value": "Tokenforbrug ikke tilgængeligt – klik for detaljer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable: click for details"
+            "value": "Η χρήση διακριτικών δεν είναι διαθέσιμη: κάντε κλικ για λεπτομέρειες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uso de tokens no disponible: haz clic para ver detalles"
+            "value": "Uso de tokens no disponible: haz clic para ver los detalles"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable: click for details"
+            "value": "Tokenien käyttö ei saatavilla: napsauta lisätietoja"
           }
         },
         "fr-CA": {
@@ -1560,67 +1560,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable: click for details"
+            "value": "שימוש באסימונים לא זמין: לחץ לפרטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable: click for details"
+            "value": "टोकन उपयोग उपलब्ध नहीं: विवरण के लिए क्लिक करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable: click for details"
+            "value": "Korištenje tokena nije dostupno: klikni za pojedinosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable: click for details"
+            "value": "Tokenhasználat nem érhető el: kattints a részletekért"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penggunaan token tidak tersedia: klik untuk detailnya"
+            "value": "Penggunaan token tidak tersedia: klik untuk butiran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable: click for details"
+            "value": "Tokenbruk utilgjengelig: klikk for detaljer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uso de token indisponível: clique para obter detalhes"
+            "value": "Utilização de tokens indisponível: clique para obter detalhes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utilizzo del token non disponibile: fare clic per i dettagli"
+            "value": "Utilizarea tokenurilor indisponibilă: fă clic pentru detalii"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Użycie tokena jest niedostępne: kliknij, aby uzyskać szczegółowe informacje"
+            "value": "Využitie tokenov nie je k dispozícii: kliknutím zobrazíte podrobnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token usage unavailable: click for details"
+            "value": "Tokenanvändning ej tillgänglig: klicka för detaljer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Использование токена недоступно: нажмите, чтобы узнать подробности."
+            "value": "Використання токенів недоступне: натисніть для подробиць"
           }
         }
       }
@@ -1750,67 +1750,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total de tokens"
+            "value": "Tokens totals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suma tokenów"
+            "value": "Celkové tokeny"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens"
+            "value": "Samlede tokens"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens"
+            "value": "Συνολικά διακριτικά"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total de tokens"
+            "value": "Tokens totales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens"
+            "value": "Tokenit yhteensä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total des jetons"
+            "value": "Jetons totaux"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens"
+            "value": "סך האסימונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens"
+            "value": "कुल टोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens"
+            "value": "Ukupni tokeni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens"
+            "value": "Összes token"
           }
         },
         "ms": {
@@ -1822,37 +1822,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens"
+            "value": "Totalt antall tokens"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Totais de fichas"
+            "value": "Total de tokens"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gettoni totali"
+            "value": "Total tokenuri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suma tokenów"
+            "value": "Celkové tokeny"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens"
+            "value": "Totalt antal tokens"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Всего токенов"
+            "value": "Загальна кількість токенів"
           }
         }
       }
@@ -1982,109 +1982,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total de tokens: %@ (%lld solicitudes)"
+            "value": "Tokens totals: %1$@ (%2$lld sol·licituds)"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Łączna liczba tokenów: %@ (%lld żądań)"
+            "value": "Celkové tokeny: %1$@ (%2$lld požadavků)"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens: %@ (%lld requests)"
+            "value": "Samlede tokens: %1$@ (%2$lld anmodninger)"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens: %@ (%lld requests)"
+            "value": "Συνολικά διακριτικά: %1$@ (%2$lld αιτήματα)"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total de tokens: %@ (%lld solicitudes)"
+            "value": "Tokens totales: %1$@ (%2$lld solicitudes)"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens: %@ (%lld requests)"
+            "value": "Tokenit yhteensä: %1$@ (%2$lld pyyntöä)"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total des jetons : %@ (%lld requêtes)"
+            "value": "Jetons totaux : %1$@ (%2$lld requêtes)"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens: %@ (%lld requests)"
+            "value": "סך האסימונים: %1$@ (%2$lld בקשות)"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens: %@ (%lld requests)"
+            "value": "कुल टोकन: %1$@ (%2$lld अनुरोध)"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens: %@ (%lld requests)"
+            "value": "Ukupni tokeni: %1$@ (%2$lld zahtjeva)"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens: %@ (%lld requests)"
+            "value": "Összes token: %1$@ (%2$lld kérés)"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens: %@ (%lld requests)"
+            "value": "Jumlah token: %1$@ (%2$lld permintaan)"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens: %@ (%lld requests)"
+            "value": "Totalt antall tokens: %1$@ (%2$lld forespørsler)"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total de tokens: %@ (%lld solicitações)"
+            "value": "Total de tokens: %1$@ (%2$lld pedidos)"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token totali: %@ (%lld richieste)"
+            "value": "Total tokenuri: %1$@ (%2$lld cereri)"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Łączna liczba tokenów: %@ (%lld żądań)"
+            "value": "Celkové tokeny: %1$@ (%2$lld požiadaviek)"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total tokens: %@ (%lld requests)"
+            "value": "Totalt antal tokens: %1$@ (%2$lld förfrågningar)"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Всего токенов: %@ (%lld запросов)"
+            "value": "Загальна кількість токенів: %1$@ (%2$lld запитів)"
           }
         }
       }

@@ -162,7 +162,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "BÊTA"
+            "value": "BETA"
           }
         },
         "he": {
@@ -228,7 +228,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "БЕТА"
+            "value": "BETA"
           }
         }
       }
@@ -358,79 +358,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resumen"
+            "value": "Breu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Krótkie"
+            "value": "Stručný"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "Kort"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "Σύντομο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resumen"
+            "value": "Breve"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "Lyhyt"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Résumé"
+            "value": "Bref"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "תמציתי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "संक्षिप्त"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "Sažeto"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "Tömör"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Singkat"
+            "value": "Ringkas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "Kort"
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Breve"
+            "value": "Scurt"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Krótkie"
+            "value": "Stručný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "Kort"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Краткое описание"
+            "value": "Стислий"
           }
         }
       }
@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agrupa los mensajes por turno, con una sección de proceso plegada"
+            "value": "Agrupa els missatges per torn, amb una secció de procés plegada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grupuje wiadomości po kolei, ze zwiniętą sekcją procesu"
+            "value": "Seskupuje zprávy po kolech se sbalenou sekcí postupu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Groups messages by turn, with a collapsed process section"
+            "value": "Grupperer beskeder pr. tur med en sammenklappet processektion"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Groups messages by turn, with a collapsed process section"
+            "value": "Ομαδοποιεί τα μηνύματα ανά γύρο, με συμπτυγμένη ενότητα διαδικασίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agrupa los mensajes por turno, con una sección de proceso plegada"
+            "value": "Agrupa los mensajes por turno, con una sección de proceso contraída"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Groups messages by turn, with a collapsed process section"
+            "value": "Ryhmittelee viestit vuoroittain ja näyttää prosessiosion tiivistettynä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regroupe les messages par tour, avec une section de traitement repliée"
+            "value": "Regroupe les messages par tour, avec une section de processus repliée"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Groups messages by turn, with a collapsed process section"
+            "value": "מקבץ הודעות לפי סבב, עם קטע תהליך מכווץ"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Groups messages by turn, with a collapsed process section"
+            "value": "संदेशों को बारी के अनुसार समूहित करता है, प्रक्रिया अनुभाग संकुचित रहता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Groups messages by turn, with a collapsed process section"
+            "value": "Grupira poruke po izmjeni, sa sažetim odjeljkom postupka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Groups messages by turn, with a collapsed process section"
+            "value": "Körönként csoportosítja az üzeneteket, összecsukott folyamatszakasszal"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengelompokkan pesan secara bergiliran, dengan bagian proses yang diciutkan"
+            "value": "Kumpulkan mesej mengikut giliran, dengan bahagian proses yang dikuncupkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Groups messages by turn, with a collapsed process section"
+            "value": "Grupperer meldinger per tur, med en sammenslått prosessdel"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agrupa mensagens por turno, com uma seção de processo recolhida"
+            "value": "Agrupa as mensagens por turno, com uma secção de processo recolhida"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raggruppa i messaggi a turno, con una sezione del processo compressa"
+            "value": "Grupează mesajele pe rânduri, cu o secțiune de proces restrânsă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grupuje wiadomości po kolei, ze zwiniętą sekcją procesu"
+            "value": "Zoskupuje správy po kolách so zbalenou sekciou postupu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Groups messages by turn, with a collapsed process section"
+            "value": "Grupperar meddelanden per tur, med en ihopfälld processdel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Группирует сообщения по очереди со свернутым разделом процесса."
+            "value": "Групує повідомлення за ходами, зі згорнутим розділом процесу"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detallado"
+            "value": "Detallat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szczegółowe"
+            "value": "Podrobný"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "Detaljeret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "Λεπτομερές"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "Yksityiskohtainen"
           }
         },
         "fr-CA": {
@@ -864,25 +864,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "מפורט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "विस्तृत"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "Detaljno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "Részletes"
           }
         },
         "ms": {
@@ -894,7 +894,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "Detaljert"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dettagliato"
+            "value": "Detaliat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szczegółowe"
+            "value": "Podrobný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "Detaljerad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Подробный"
+            "value": "Детальний"
           }
         }
       }
@@ -1054,109 +1054,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enumera cada fila de mensaje y muestra el razonamiento"
+            "value": "Llista cada fila de missatge i mostra el contingut del raonament"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetla listę wszystkich wierszy wiadomości i przedstawia treść uzasadnienia"
+            "value": "Vypisuje každou řádku zprávy a zobrazuje obsah uvažování"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row and shows the reasoning content"
+            "value": "Viser hver beskedrække og ræsonnementsindholdet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row and shows the reasoning content"
+            "value": "Εμφανίζει κάθε γραμμή μηνύματος και το περιεχόμενο συλλογισμού"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enumera cada fila de mensaje y muestra el razonamiento"
+            "value": "Muestra cada fila de mensaje y el contenido del razonamiento"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row and shows the reasoning content"
+            "value": "Näyttää jokaisen viestirivin ja päättelysisällön"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Répertorie chaque ligne de message et affiche le raisonnement"
+            "value": "Liste chaque ligne de message et affiche le contenu du raisonnement"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row and shows the reasoning content"
+            "value": "מציג כל שורת הודעה ואת תוכן ההסקה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row and shows the reasoning content"
+            "value": "प्रत्येक संदेश पंक्ति सूचीबद्ध करता है और तर्क सामग्री दिखाता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row and shows the reasoning content"
+            "value": "Prikazuje svaki redak poruke i sadržaj zaključivanja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row and shows the reasoning content"
+            "value": "Minden üzenetsort felsorol, és megjeleníti az érvelés tartalmát"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mencantumkan setiap baris pesan dan memperlihatkan konten alasannya"
+            "value": "Menyenaraikan setiap baris mesej dan menunjukkan kandungan penaakulan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row and shows the reasoning content"
+            "value": "Viser hver meldingsrad og resonnementsinnholdet"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista todas as linhas da mensagem e mostra o conteúdo do raciocínio"
+            "value": "Lista cada linha de mensagem e mostra o conteúdo do raciocínio"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elenca ogni riga del messaggio e mostra il contenuto del ragionamento"
+            "value": "Listează fiecare rând de mesaj și afișează conținutul raționamentului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetla listę wszystkich wierszy wiadomości i przedstawia treść uzasadnienia"
+            "value": "Vypisuje každý riadok správy a zobrazuje obsah uvažovania"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row and shows the reasoning content"
+            "value": "Visar varje meddelanderad och resonemangets innehåll"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перечисляет каждую строку сообщения и показывает содержание рассуждений."
+            "value": "Показує кожен рядок повідомлення та вміст міркувань"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo de la lista de mensajes"
+            "value": "Estil de la llista de missatges"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Styl listy wiadomości"
+            "value": "Styl seznamu zpráv"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "Stil for beskedliste"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "Στυλ λίστας μηνυμάτων"
           }
         },
         "es-419": {
@@ -1316,79 +1316,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "Viestiluettelon tyyli"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style de la liste de messages"
+            "value": "Style de la liste des messages"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "סגנון רשימת ההודעות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "संदेश सूची शैली"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "Stil popisa poruka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "Üzenetlista stílusa"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gaya Daftar Pesan"
+            "value": "Gaya Senarai Mesej"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "Stil for meldingsliste"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo de lista de mensagens"
+            "value": "Estilo da lista de mensagens"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stile elenco messaggi"
+            "value": "Stil listă de mesaje"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Styl listy wiadomości"
+            "value": "Štýl zoznamu správ"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "Stil för meddelandelista"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Стиль списка сообщений"
+            "value": "Стиль списку повідомлень"
           }
         }
       }
@@ -1518,13 +1518,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estándar"
+            "value": "Estàndard"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standardowe"
+            "value": "Standardní"
           }
         },
         "da": {
@@ -1536,7 +1536,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard"
+            "value": "Τυπικό"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard"
+            "value": "Vakio"
           }
         },
         "fr-CA": {
@@ -1560,31 +1560,31 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard"
+            "value": "רגיל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard"
+            "value": "मानक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard"
+            "value": "Standardno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard"
+            "value": "Szabványos"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standar"
+            "value": "Standard"
           }
         },
         "nb": {
@@ -1602,13 +1602,13 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Norma"
+            "value": "Standard"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standardowe"
+            "value": "Štandardné"
           }
         },
         "sv": {
@@ -1620,7 +1620,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Стандартный"
+            "value": "Стандартний"
           }
         }
       }
@@ -1750,109 +1750,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enumera cada fila de mensaje en un diseño sencillo"
+            "value": "Mostra cada missatge en un disseny senzill"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetla listę wszystkich wierszy wiadomości w prostym układzie"
+            "value": "Zobrazí každou zprávu v jednoduchém rozvržení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row in a plain layout"
+            "value": "Viser hver beskedrække i et enkelt layout"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row in a plain layout"
+            "value": "Εμφανίζει κάθε γραμμή μηνύματος σε απλή διάταξη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enumera cada fila de mensaje en un diseño sencillo"
+            "value": "Muestra cada mensaje en un diseño sencillo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row in a plain layout"
+            "value": "Näyttää jokaisen viestirivin yksinkertaisessa asettelussa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Répertorie chaque ligne de message dans une mise en page simple"
+            "value": "Affiche chaque message dans une disposition simple"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row in a plain layout"
+            "value": "מציג כל שורת הודעה בפריסה פשוטה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row in a plain layout"
+            "value": "प्रत्येक संदेश पंक्ति को सादे लेआउट में दिखाता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row in a plain layout"
+            "value": "Prikazuje svaki redak poruke u jednostavnom izgledu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row in a plain layout"
+            "value": "Minden üzenetsort egyszerű elrendezésben jelenít meg"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mencantumkan setiap baris pesan dalam tata letak biasa"
+            "value": "Memaparkan setiap baris mesej dalam susun atur ringkas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row in a plain layout"
+            "value": "Viser hver meldingsrad i et enkelt oppsett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista todas as linhas de mensagens em um layout simples"
+            "value": "Mostra cada linha de mensagem num esquema simples"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elenca ogni riga del messaggio in un layout semplice"
+            "value": "Afișează fiecare rând de mesaj într-un aspect simplu"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetla listę wszystkich wierszy wiadomości w prostym układzie"
+            "value": "Zobrazí každý riadok správy v jednoduchom rozvrhnutí"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lists every message row in a plain layout"
+            "value": "Visar varje meddelanderad i en enkel layout"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перечисляет каждую строку сообщения в простом макете."
+            "value": "Показує кожен рядок повідомлення у простому компонуванні"
           }
         }
       }
@@ -1988,7 +1988,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "CzatGPT"
+            "value": "ChatGPT"
           }
         },
         "da": {
@@ -2048,7 +2048,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "ObrolanGPT"
+            "value": "ChatGPT"
           }
         },
         "nb": {
@@ -2060,7 +2060,7 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bate-papoGPT"
+            "value": "ChatGPT"
           }
         },
         "ro": {
@@ -2072,7 +2072,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "CzatGPT"
+            "value": "ChatGPT"
           }
         },
         "sv": {
@@ -2084,7 +2084,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ЧатGPT"
+            "value": "ChatGPT"
           }
         }
       }
@@ -2214,109 +2214,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de mensajes estilo ChatGPT"
+            "value": "Llista de missatges a l'estil de ChatGPT"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista wiadomości w stylu ChatGPT"
+            "value": "Seznam zpráv ve stylu ChatGPT"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "ChatGPT-style message list"
+            "value": "Beskedliste i ChatGPT-stil"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "ChatGPT-style message list"
+            "value": "Λίστα μηνυμάτων σε στυλ ChatGPT"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de mensajes estilo ChatGPT"
+            "value": "Lista de mensajes al estilo de ChatGPT"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "ChatGPT-style message list"
+            "value": "ChatGPT-tyylinen viestiluettelo"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liste de messages style ChatGPT"
+            "value": "Liste de messages de style ChatGPT"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "ChatGPT-style message list"
+            "value": "רשימת הודעות בסגנון ChatGPT"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "ChatGPT-style message list"
+            "value": "ChatGPT-शैली संदेश सूची"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "ChatGPT-style message list"
+            "value": "Popis poruka u stilu ChatGPT-a"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "ChatGPT-style message list"
+            "value": "ChatGPT-stílusú üzenetlista"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daftar pesan bergaya ChatGPT"
+            "value": "Senarai mesej gaya ChatGPT"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "ChatGPT-style message list"
+            "value": "Meldingsliste i ChatGPT-stil"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de mensagens estilo ChatGPT"
+            "value": "Lista de mensagens ao estilo ChatGPT"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elenco dei messaggi in stile ChatGPT"
+            "value": "Listă de mesaje în stil ChatGPT"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista wiadomości w stylu ChatGPT"
+            "value": "Zoznam správ v štýle ChatGPT"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "ChatGPT-style message list"
+            "value": "Meddelandelista i ChatGPT-stil"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Список сообщений в стиле ChatGPT"
+            "value": "Список повідомлень у стилі ChatGPT"
           }
         }
       }
@@ -2452,7 +2452,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kod Z"
+            "value": "ZCode"
           }
         },
         "da": {
@@ -2524,19 +2524,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Código Z"
+            "value": "ZCode"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "ZCodice"
+            "value": "ZCode"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kod Z"
+            "value": "ZCode"
           }
         },
         "sv": {
@@ -2548,7 +2548,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Z-код"
+            "value": "ZCode"
           }
         }
       }
@@ -2678,109 +2678,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Presentación de mensajes estilo ZCode"
+            "value": "Presentació de missatges d'estil ZCode"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prezentacja wiadomości w stylu ZCode"
+            "value": "Prezentace zpráv ve stylu ZCode"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "ZCode-style message presentation"
+            "value": "ZCode-inspireret beskedvisning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "ZCode-style message presentation"
+            "value": "Παρουσίαση μηνυμάτων σε στυλ ZCode"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Presentación de mensajes estilo ZCode"
+            "value": "Presentación de mensajes al estilo ZCode"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "ZCode-style message presentation"
+            "value": "ZCode-tyylinen viestien esitys"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Présentation des messages style ZCode"
+            "value": "Présentation des messages de style ZCode"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "ZCode-style message presentation"
+            "value": "תצוגת הודעות בסגנון ZCode"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "ZCode-style message presentation"
+            "value": "ZCode-शैली संदेश प्रस्तुति"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "ZCode-style message presentation"
+            "value": "Prikaz poruka u stilu ZCode"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "ZCode-style message presentation"
+            "value": "ZCode-stílusú üzenetmegjelenítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Presentasi pesan bergaya ZCode"
+            "value": "Persembahan mesej gaya ZCode"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "ZCode-style message presentation"
+            "value": "ZCode-stil meldingsvisning"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apresentação de mensagem estilo ZCode"
+            "value": "Apresentação de mensagens ao estilo ZCode"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Presentazione del messaggio in stile ZCode"
+            "value": "Prezentare a mesajelor în stil ZCode"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prezentacja wiadomości w stylu ZCode"
+            "value": "Prezentácia správ v štýle ZCode"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "ZCode-style message presentation"
+            "value": "ZCode-lik meddelandepresentation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Представление сообщений в стиле ZCode"
+            "value": "Подання повідомлень у стилі ZCode"
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin encabezado"
+            "value": "Sense capçalera"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak nagłówka"
+            "value": "Bez záhlaví"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "Uden overskrift"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "Χωρίς κεφαλίδα"
           }
         },
         "es-419": {
@@ -2940,49 +2940,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "Ilman otsikkoa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pas d’en-tête"
+            "value": "Sans en-tête"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "ללא כותרת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "शीर्षक रहित"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "Bez zaglavlja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "Fejléc nélkül"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tanpa Tajuk"
+            "value": "Tanpa Pengepala"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "Uten topptekst"
           }
         },
         "pt-PT": {
@@ -2994,25 +2994,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna intestazione"
+            "value": "Fără antet"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak nagłówka"
+            "value": "Bez hlavičky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "Utan rubrik"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет заголовка"
+            "value": "Без заголовка"
           }
         }
       }
@@ -3142,109 +3142,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diseño estándar sin encabezados de mensajes"
+            "value": "Disseny estàndard sense capçaleres de missatge"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Układ standardowy bez nagłówków wiadomości"
+            "value": "Standardní rozvržení bez záhlaví zpráv"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard layout without message headers"
+            "value": "Standardlayout uden beskedoverskrifter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard layout without message headers"
+            "value": "Τυπική διάταξη χωρίς κεφαλίδες μηνυμάτων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diseño estándar sin encabezados de mensajes"
+            "value": "Diseño estándar sin encabezados de mensaje"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard layout without message headers"
+            "value": "Vakioasettelu ilman viestiotsikoita"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mise en page standard sans en-têtes de messages"
+            "value": "Disposition standard sans en-têtes de messages"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard layout without message headers"
+            "value": "פריסה רגילה ללא כותרות הודעות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard layout without message headers"
+            "value": "संदेश शीर्षक के बिना मानक लेआउट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard layout without message headers"
+            "value": "Standardni izgled bez zaglavlja poruka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard layout without message headers"
+            "value": "Szabványos elrendezés üzenetfejlécek nélkül"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tata letak standar tanpa header pesan"
+            "value": "Susun atur standard tanpa pengepala mesej"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard layout without message headers"
+            "value": "Standardoppsett uten meldingstopper"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Layout padrão sem cabeçalhos de mensagens"
+            "value": "Esquema padrão sem cabeçalhos de mensagem"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Layout standard senza intestazioni dei messaggi"
+            "value": "Aspect standard fără antete de mesaj"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Układ standardowy bez nagłówków wiadomości"
+            "value": "Štandardné rozvrhnutie bez hlavičiek správ"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard layout without message headers"
+            "value": "Standardlayout utan meddelanderubriker"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Стандартный макет без заголовков сообщений"
+            "value": "Стандартне компонування без заголовків повідомлень"
           }
         }
       }

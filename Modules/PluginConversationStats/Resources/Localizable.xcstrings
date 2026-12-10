@@ -126,109 +126,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ejecutando"
+            "value": "En execució"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieganie"
+            "value": "Běží"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Kører"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Σε εκτέλεση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ejecutando"
+            "value": "En ejecución"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Käynnissä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "En cours d’exécution"
+            "value": "En cours"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "פועל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "चल रहा है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "U tijeku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Fut"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berlari"
+            "value": "Sedang berjalan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Kjører"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Correndo"
+            "value": "Em execução"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Correre"
+            "value": "Rulează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieganie"
+            "value": "Beží"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Körs"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Бег"
+            "value": "Виконується"
           }
         }
       }

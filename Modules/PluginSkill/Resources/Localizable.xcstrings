@@ -369,13 +369,13 @@
         },
         "da": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld %2$@"
           }
         },
         "el": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld %2$@"
           }
         },
@@ -387,7 +387,7 @@
         },
         "fi": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld %2$@"
           }
         },
@@ -399,25 +399,25 @@
         },
         "he": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld %2$@"
           }
         },
         "hi": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld %2$@"
           }
         },
         "hr": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld %2$@"
           }
         },
         "hu": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld %2$@"
           }
         },
@@ -429,7 +429,7 @@
         },
         "nb": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld %2$@"
           }
         },
@@ -453,7 +453,7 @@
         },
         "sv": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld %2$@"
           }
         },
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld habilidades"
+            "value": "%lld habilitats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld umiejętności"
+            "value": "%lld dovedností"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld skills"
+            "value": "%lld færdigheder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld skills"
+            "value": "%lld δεξιότητες"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld skills"
+            "value": "%lld taitoa"
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld skills"
+            "value": "%lld כישורים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld skills"
+            "value": "%lld कौशल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld skills"
+            "value": "%lld vještina"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld skills"
+            "value": "%lld készség"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld keterampilan"
+            "value": "%lld kemahiran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld skills"
+            "value": "%lld ferdigheter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld habilidades"
+            "value": "%lld competências"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Competenze %lld"
+            "value": "%lld abilități"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld umiejętności"
+            "value": "%lld zručností"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld skills"
+            "value": "%lld färdigheter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld skills"
+            "value": "%lld навичок"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld habilidades disponibles"
+            "value": "%lld habilitats disponibles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld dostępnych umiejętności"
+            "value": "%lld dostupných dovedností"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用技能"
+            "value": "%lld tilgængelige færdigheder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用技能"
+            "value": "%lld διαθέσιμες δεξιότητες"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用技能"
+            "value": "%lld käytettävissä olevaa taitoa"
           }
         },
         "fr-CA": {
@@ -864,67 +864,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用技能"
+            "value": "%lld כישורים זמינים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用技能"
+            "value": "%lld उपलब्ध कौशल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用技能"
+            "value": "%lld dostupnih vještina"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用技能"
+            "value": "%lld elérhető készség"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld keterampilan yang tersedia"
+            "value": "%lld kemahiran tersedia"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用技能"
+            "value": "%lld tilgjengelige ferdigheter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld habilidades disponíveis"
+            "value": "%lld competências disponíveis"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld competenze disponibili"
+            "value": "%lld abilități disponibile"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld dostępnych umiejętności"
+            "value": "%lld dostupných zručností"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用技能"
+            "value": "%lld tillgängliga färdigheter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld доступных навыков"
+            "value": "%lld доступних навичок"
           }
         }
       }
@@ -1055,109 +1055,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilidades integradas y de plugins"
+            "value": "Habilitats integrades i de connectors"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wbudowane umiejętności i wtyczki"
+            "value": "Vestavěné a doplňkové dovednosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in & Plugin Skills"
+            "value": "Indbyggede færdigheder og plugin-færdigheder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in & Plugin Skills"
+            "value": "Ενσωματωμένες δεξιότητες και δεξιότητες πρόσθετων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilidades integradas y de plugins"
+            "value": "Habilidades integradas y de complementos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in & Plugin Skills"
+            "value": "Sisäänrakennetut taidot ja lisäosien taidot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compétences intégrées et plugins"
+            "value": "Compétences intégrées et de plugiciels"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in & Plugin Skills"
+            "value": "כישורים מובנים וכישורי תוספים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in & Plugin Skills"
+            "value": "अंतर्निहित और प्लगइन कौशल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in & Plugin Skills"
+            "value": "Ugrađene i vještine dodataka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in & Plugin Skills"
+            "value": "Beépített és bővítmény-készségek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keterampilan Bawaan & Plugin"
+            "value": "Kemahiran Terbina & Pemalam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in & Plugin Skills"
+            "value": "Innebygde og programtilleggsferdigheter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilidades integradas e de plug-in"
+            "value": "Competências integradas e de plug-ins"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Competenze integrate e plug-in"
+            "value": "Abilități încorporate și de suplimente"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wbudowane umiejętności i wtyczki"
+            "value": "Vstavané a doplnkové zručnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in & Plugin Skills"
+            "value": "Inbyggda och insticksfärdigheter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Встроенные и плагинные навыки"
+            "value": "Вбудовані навички та навички плагінів"
           }
         }
       }
@@ -1288,109 +1288,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aportado por la app y los plugins"
+            "value": "Aportat per l'app i els connectors"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przyczyniły się do tego aplikacja i wtyczki"
+            "value": "Přispěno aplikací a doplňky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contributed by the app and plugins"
+            "value": "Bidraget af appen og plugins"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contributed by the app and plugins"
+            "value": "Συνεισφορά από την εφαρμογή και τα πρόσθετα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aportado por la app y los plugins"
+            "value": "Aportado por la app y los complementos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contributed by the app and plugins"
+            "value": "Sovelluksen ja liitännäisten tarjoama"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fourni par l’application et les plugins"
+            "value": "Fourni par l'app et les plugiciels"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contributed by the app and plugins"
+            "value": "בתרומת האפליקציה והתוספים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contributed by the app and plugins"
+            "value": "ऐप और प्लगइन द्वारा योगदान"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contributed by the app and plugins"
+            "value": "Doprinijela aplikacija i dodaci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contributed by the app and plugins"
+            "value": "Az alkalmazás és a bővítmények hozzájárulása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dikontribusikan oleh aplikasi dan plugin"
+            "value": "Disumbangkan oleh app dan pemalam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contributed by the app and plugins"
+            "value": "Bidratt av appen og programtilleggene"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contribuição do aplicativo e plug-ins"
+            "value": "Contribuído pela aplicação e pelos plug-ins"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contributo dell'app e dei plugin"
+            "value": "Contribuit de aplicație și suplimente"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przyczyniły się do tego aplikacja i wtyczki"
+            "value": "Prispela aplikácia a doplnky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contributed by the app and plugins"
+            "value": "Bidraget av appen och insticksprogrammen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Предоставлено приложением и плагинами"
+            "value": "Надано застосунком і плагінами"
           }
         }
       }
@@ -1521,25 +1521,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desde el directorio .lumi/skills"
+            "value": "Des del directori .lumi/skills"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Z katalogu .lumi/skills"
+            "value": "Z adresáře .lumi/skills"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "From .lumi/skills directory"
+            "value": "Fra .lumi/skills-mappen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "From .lumi/skills directory"
+            "value": "Από τον κατάλογο .lumi/skills"
           }
         },
         "es-419": {
@@ -1551,37 +1551,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "From .lumi/skills directory"
+            "value": "Hakemistosta .lumi/skills"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Du répertoire .lumi/skills"
+            "value": "Depuis le répertoire .lumi/skills"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "From .lumi/skills directory"
+            "value": "מתיקיית .lumi/skills"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "From .lumi/skills directory"
+            "value": ".lumi/skills डायरेक्टरी से"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "From .lumi/skills directory"
+            "value": "Iz mape .lumi/skills"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "From .lumi/skills directory"
+            "value": "A .lumi/skills könyvtárból"
           }
         },
         "ms": {
@@ -1593,7 +1593,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "From .lumi/skills directory"
+            "value": "Fra .lumi/skills-katalogen"
           }
         },
         "pt-PT": {
@@ -1605,25 +1605,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dalla directory .lumi/skills"
+            "value": "Din directorul .lumi/skills"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Z katalogu .lumi/skills"
+            "value": "Z adresára .lumi/skills"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "From .lumi/skills directory"
+            "value": "Från katalogen .lumi/skills"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Из каталога .lumi/skills"
+            "value": "З каталогу .lumi/skills"
           }
         }
       }
@@ -1754,25 +1754,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay habilidades del proyecto"
+            "value": "Encara no hi ha habilitats del projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie masz jeszcze umiejętności projektowych"
+            "value": "Zatím žádné dovednosti projektu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project skills yet"
+            "value": "Ingen projektfærdigheder endnu"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project skills yet"
+            "value": "Δεν υπάρχουν ακόμη δεξιότητες έργου"
           }
         },
         "es-419": {
@@ -1784,79 +1784,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project skills yet"
+            "value": "Ei vielä projektin taitoja"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pas encore de compétences de projet"
+            "value": "Pas encore de compétences du projet"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project skills yet"
+            "value": "אין עדיין כישורי פרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project skills yet"
+            "value": "अभी तक कोई प्रोजेक्ट कौशल नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project skills yet"
+            "value": "Još nema vještina projekta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project skills yet"
+            "value": "Még nincsenek projektkészségek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ada keterampilan proyek"
+            "value": "Belum ada kemahiran projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project skills yet"
+            "value": "Ingen prosjektferdigheter ennå"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ainda não há habilidades de projeto"
+            "value": "Ainda não há competências do projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna competenza sul progetto ancora"
+            "value": "Încă nu există abilități de proiect"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie masz jeszcze umiejętności projektowych"
+            "value": "Zatiaľ žiadne zručnosti projektu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project skills yet"
+            "value": "Inga projektfärdigheter än"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Навыков проекта пока нет"
+            "value": "Ще немає навичок проєкту"
           }
         }
       }
@@ -1987,25 +1987,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay proyectos"
+            "value": "Encara no hi ha projectes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych projektów"
+            "value": "Zatím žádné projekty"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "Ingen projekter endnu"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "Δεν υπάρχουν ακόμη έργα"
           }
         },
         "es-419": {
@@ -2017,7 +2017,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "Ei vielä projekteja"
           }
         },
         "fr-CA": {
@@ -2029,37 +2029,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "אין עדיין פרויקטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "अभी तक कोई प्रोजेक्ट नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "Još nema projekata"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "Még nincsenek projektek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ada proyek"
+            "value": "Belum ada projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "Ingen prosjekter ennå"
           }
         },
         "pt-PT": {
@@ -2071,25 +2071,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun progetto ancora"
+            "value": "Încă nu există proiecte"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych projektów"
+            "value": "Zatiaľ žiadne projekty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "Inga projekt än"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Пока нет проектов"
+            "value": "Ще немає проєктів"
           }
         }
       }
@@ -2220,37 +2220,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay habilidades compartidas"
+            "value": "Sense habilitats compartides"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żadnych wspólnych umiejętności"
+            "value": "Žádné sdílené dovednosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No shared skills"
+            "value": "Ingen delte færdigheder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No shared skills"
+            "value": "Χωρίς κοινόχρηστες δεξιότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay habilidades compartidas"
+            "value": "Sin habilidades compartidas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No shared skills"
+            "value": "Ei jaettuja taitoja"
           }
         },
         "fr-CA": {
@@ -2262,67 +2262,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No shared skills"
+            "value": "ללא כישורים משותפים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No shared skills"
+            "value": "कोई साझा कौशल नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No shared skills"
+            "value": "Nema dijeljenih vještina"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No shared skills"
+            "value": "Nincsenek megosztott készségek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada keterampilan bersama"
+            "value": "Tiada kemahiran dikongsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No shared skills"
+            "value": "Ingen delte ferdigheter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma habilidade compartilhada"
+            "value": "Sem competências partilhadas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna competenza condivisa"
+            "value": "Fără abilități partajate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żadnych wspólnych umiejętności"
+            "value": "Žiadne zdieľané zručnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No shared skills"
+            "value": "Inga delade färdigheter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет общих навыков"
+            "value": "Немає спільних навичок"
           }
         }
       }
@@ -2453,37 +2453,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay habilidades"
+            "value": "Sense habilitats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak umiejętności"
+            "value": "Žádné dovednosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Skills"
+            "value": "Ingen færdigheder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Skills"
+            "value": "Χωρίς δεξιότητες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay habilidades"
+            "value": "Sin habilidades"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Skills"
+            "value": "Ei taitoja"
           }
         },
         "fr-CA": {
@@ -2495,67 +2495,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Skills"
+            "value": "ללא כישורים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Skills"
+            "value": "कोई कौशल नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Skills"
+            "value": "Nema vještina"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Skills"
+            "value": "Nincsenek készségek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak Ada Keterampilan"
+            "value": "Tiada Kemahiran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Skills"
+            "value": "Ingen ferdigheter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sem habilidades"
+            "value": "Sem competências"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna abilità"
+            "value": "Fără abilități"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak umiejętności"
+            "value": "Žiadne zručnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Skills"
+            "value": "Inga färdigheter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет навыков"
+            "value": "Немає навичок"
           }
         }
       }
@@ -2686,25 +2686,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay habilidades disponibles para el proyecto actual."
+            "value": "No hi ha habilitats disponibles per al projecte actual."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak umiejętności dostępnych dla bieżącego projektu."
+            "value": "Pro aktuální projekt nejsou dostupné žádné dovednosti."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available for the current project."
+            "value": "Ingen færdigheder tilgængelige for det aktuelle projekt."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available for the current project."
+            "value": "Δεν υπάρχουν διαθέσιμες δεξιότητες για το τρέχον έργο."
           }
         },
         "es-419": {
@@ -2716,7 +2716,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available for the current project."
+            "value": "Nykyiselle projektille ei ole saatavilla taitoja."
           }
         },
         "fr-CA": {
@@ -2728,67 +2728,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available for the current project."
+            "value": "אין כישורים זמינים עבור הפרויקט הנוכחי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available for the current project."
+            "value": "वर्तमान प्रोजेक्ट के लिए कोई कौशल उपलब्ध नहीं है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available for the current project."
+            "value": "Za trenutačni projekt nema dostupnih vještina."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available for the current project."
+            "value": "Az aktuális projekthez nem érhetők el készségek."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada keterampilan yang tersedia untuk proyek saat ini."
+            "value": "Tiada kemahiran tersedia untuk projek semasa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available for the current project."
+            "value": "Ingen ferdigheter tilgjengelig for gjeldende prosjekt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma habilidade disponível para o projeto atual."
+            "value": "Não há competências disponíveis para o projeto atual."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna competenza disponibile per il progetto corrente."
+            "value": "Nu există abilități disponibile pentru proiectul curent."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak umiejętności dostępnych dla bieżącego projektu."
+            "value": "Pre aktuálny projekt nie sú dostupné žiadne zručnosti."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available for the current project."
+            "value": "Inga färdigheter tillgängliga för det aktuella projektet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Для текущего проекта нет навыков."
+            "value": "Для поточного проєкту немає доступних навичок."
           }
         }
       }
@@ -2919,109 +2919,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir directorio de habilidades"
+            "value": "Obre la carpeta d'habilitats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwarty katalog umiejętności"
+            "value": "Otevřít složku dovedností"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Skills Directory"
+            "value": "Åbn færdighedsmappe"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Skills Directory"
+            "value": "Άνοιγμα φακέλου δεξιοτήτων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir directorio de habilidades"
+            "value": "Abrir carpeta de habilidades"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Skills Directory"
+            "value": "Avaa taitokansio"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouvrir le répertoire des compétences"
+            "value": "Ouvrir le dossier des compétences"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Skills Directory"
+            "value": "פתח תיקיית כישורים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Skills Directory"
+            "value": "कौशल फ़ोल्डर खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Skills Directory"
+            "value": "Otvori mapu vještina"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Skills Directory"
+            "value": "Készségek mappa megnyitása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka Direktori Keterampilan"
+            "value": "Buka Direktori Kemahiran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Skills Directory"
+            "value": "Åpne ferdighetsmappe"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diretório de habilidades abertas"
+            "value": "Abrir pasta de competências"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri la directory delle competenze"
+            "value": "Deschide folderul de abilități"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwarty katalog umiejętności"
+            "value": "Otvoriť priečinok zručností"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Skills Directory"
+            "value": "Öppna färdighetsmapp"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открытый каталог навыков"
+            "value": "Відкрити теку навичок"
           }
         }
       }
@@ -3152,25 +3152,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilidades del proyecto"
+            "value": "Habilitats del projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Umiejętności projektowe"
+            "value": "Dovednosti projektu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Skills"
+            "value": "Projektfærdigheder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Skills"
+            "value": "Δεξιότητες έργου"
           }
         },
         "es-419": {
@@ -3182,7 +3182,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Skills"
+            "value": "Projektin taidot"
           }
         },
         "fr-CA": {
@@ -3194,67 +3194,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Skills"
+            "value": "כישורי הפרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Skills"
+            "value": "प्रोजेक्ट कौशल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Skills"
+            "value": "Vještine projekta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Skills"
+            "value": "Projektkészségek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keterampilan Proyek"
+            "value": "Kemahiran Projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Skills"
+            "value": "Prosjektferdigheter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilidades de projeto"
+            "value": "Competências do projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Competenze di progetto"
+            "value": "Abilități de proiect"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Umiejętności projektowe"
+            "value": "Zručnosti projektu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Skills"
+            "value": "Projektfärdigheter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проектные навыки"
+            "value": "Навички проєкту"
           }
         }
       }
@@ -3385,25 +3385,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualizar"
+            "value": "Actualitza"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odśwież"
+            "value": "Obnovit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Opdater"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Ανανέωση"
           }
         },
         "es-419": {
@@ -3415,7 +3415,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Päivitä"
           }
         },
         "fr-CA": {
@@ -3427,37 +3427,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "רענן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "रीफ़्रेश करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Osvježi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Frissítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Segarkan"
+            "value": "Muat semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Oppdater"
           }
         },
         "pt-PT": {
@@ -3469,25 +3469,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiorna"
+            "value": "Reîmprospătează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odśwież"
+            "value": "Obnoviť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Uppdatera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обновить"
+            "value": "Оновити"
           }
         }
       }
@@ -3618,25 +3618,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buscar"
+            "value": "Cerca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szukaj"
+            "value": "Hledat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "Søg"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "Αναζήτηση"
           }
         },
         "es-419": {
@@ -3648,7 +3648,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "Haku"
           }
         },
         "fr-CA": {
@@ -3660,25 +3660,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "חיפוש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "खोजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "Pretraži"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "Keresés"
           }
         },
         "ms": {
@@ -3690,7 +3690,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "Søk"
           }
         },
         "pt-PT": {
@@ -3702,25 +3702,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerca"
+            "value": "Caută"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szukaj"
+            "value": "Hľadať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "Sök"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поиск"
+            "value": "Пошук"
           }
         }
       }
@@ -3851,25 +3851,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccionar un proyecto"
+            "value": "Selecciona un projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz projekt"
+            "value": "Vybrat projekt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "Vælg et projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "Επιλογή έργου"
           }
         },
         "es-419": {
@@ -3881,79 +3881,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "Valitse projekti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choisir un projet"
+            "value": "Sélectionner un projet"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "בחר פרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "प्रोजेक्ट चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "Odaberi projekt"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "Projekt kiválasztása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih proyek"
+            "value": "Pilih projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "Velg et prosjekt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione um projeto"
+            "value": "Selecionar um projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona un progetto"
+            "value": "Selectează un proiect"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz projekt"
+            "value": "Vybrať projekt"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "Välj ett projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите проект"
+            "value": "Вибрати проєкт"
           }
         }
       }
@@ -4083,25 +4083,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilidades"
+            "value": "Habilitats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Umiejętności"
+            "value": "Dovednosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skills"
+            "value": "Færdigheder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skills"
+            "value": "Δεξιότητες"
           }
         },
         "es-419": {
@@ -4113,7 +4113,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skills"
+            "value": "Taidot"
           }
         },
         "fr-CA": {
@@ -4125,67 +4125,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skills"
+            "value": "כישורים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skills"
+            "value": "कौशल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skills"
+            "value": "Vještine"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skills"
+            "value": "Készségek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keterampilan"
+            "value": "Kemahiran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skills"
+            "value": "Ferdigheter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilidades"
+            "value": "Competências"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abilità"
+            "value": "Abilități"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Umiejętności"
+            "value": "Zručnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skills"
+            "value": "Färdigheter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Навыки"
+            "value": "Навички"
           }
         }
       }
@@ -4316,109 +4316,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver habilidades del proyecto y aportadas"
+            "value": "Mostra les habilitats del projecte i les habilitats aportades"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl umiejętności projektowe i wniesione umiejętności"
+            "value": "Zobrazit dovednosti projektu a přispěné dovednosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "View project skills and contributed skills"
+            "value": "Vis projektfærdigheder og bidragede færdigheder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "View project skills and contributed skills"
+            "value": "Εμφάνιση δεξιοτήτων έργου και δεξιοτήτων που συνεισφέρθηκαν"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver habilidades del proyecto y aportadas"
+            "value": "Ver las habilidades del proyecto y las habilidades aportadas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View project skills and contributed skills"
+            "value": "Näytä projektin taidot ja tuodut taidot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Voir les compétences du projet et celles fournies"
+            "value": "Afficher les compétences du projet et les compétences contribuées"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "View project skills and contributed skills"
+            "value": "הצג כישורי פרויקט וכישורים שנתרמו"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View project skills and contributed skills"
+            "value": "प्रोजेक्ट कौशल और योगदान कौशल देखें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "View project skills and contributed skills"
+            "value": "Prikaži vještine projekta i doprinijete vještine"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "View project skills and contributed skills"
+            "value": "Projektkészségek és hozzájárult készségek megtekintése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lihat keterampilan proyek dan keterampilan yang dikontribusikan"
+            "value": "Lihat kemahiran projek dan kemahiran yang disumbangkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "View project skills and contributed skills"
+            "value": "Vis prosjektferdigheter og bidratte ferdigheter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizar habilidades do projeto e habilidades contribuídas"
+            "value": "Ver competências do projeto e competências contribuídas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizza le competenze del progetto e le competenze fornite"
+            "value": "Vezi abilitățile proiectului și abilitățile contribuite"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl umiejętności projektowe i wniesione umiejętności"
+            "value": "Zobraziť zručnosti projektu a prispievané zručnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "View project skills and contributed skills"
+            "value": "Visa projektfärdigheter och bidragna färdigheter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просмотр навыков проекта и внесенных навыков"
+            "value": "Переглянути навички проєкту та надані навички"
           }
         }
       }
@@ -4549,25 +4549,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay habilidades disponibles"
+            "value": "No hi ha habilitats disponibles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak dostępnych umiejętności"
+            "value": "Nejsou dostupné žádné dovednosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available"
+            "value": "Ingen færdigheder tilgængelige"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available"
+            "value": "Δεν υπάρχουν διαθέσιμες δεξιότητες"
           }
         },
         "es-419": {
@@ -4579,7 +4579,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available"
+            "value": "Ei taitoja saatavilla"
           }
         },
         "fr-CA": {
@@ -4591,67 +4591,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available"
+            "value": "אין כישורים זמינים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available"
+            "value": "कोई कौशल उपलब्ध नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available"
+            "value": "Nema dostupnih vještina"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available"
+            "value": "Nincsenek elérhető készségek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada keterampilan yang tersedia"
+            "value": "Tiada kemahiran tersedia"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available"
+            "value": "Ingen ferdigheter tilgjengelig"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma habilidade disponível"
+            "value": "Nenhuma competência disponível"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna competenza disponibile"
+            "value": "Nicio abilitate disponibilă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak dostępnych umiejętności"
+            "value": "Nie sú dostupné žiadne zručnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No skills available"
+            "value": "Inga färdigheter tillgängliga"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет доступных навыков"
+            "value": "Немає доступних навичок"
           }
         }
       }

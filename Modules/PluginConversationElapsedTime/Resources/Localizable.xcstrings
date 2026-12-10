@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld solicitudes"
+            "value": "%lld sol·licituds"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld żądań"
+            "value": "%lld požadavků"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld anmodninger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld αιτήματα"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld pyyntöä"
           }
         },
         "fr-CA": {
@@ -168,25 +168,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld בקשות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld अनुरोध"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld zahtjeva"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld kérés"
           }
         },
         "ms": {
@@ -198,37 +198,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld forespørsler"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld solicitações"
+            "value": "%lld pedidos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld richieste"
+            "value": "%lld cereri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld żądań"
+            "value": "%lld požiadaviek"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld requests"
+            "value": "%lld förfrågningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld запросов"
+            "value": "%lld запитів"
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tiempo transcurrido no disponible"
+            "value": "Temps transcorregut no disponible"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czas, który upłynął, jest niedostępny"
+            "value": "Uplynulý čas není k dispozici"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable"
+            "value": "Forløbet tid ikke tilgængelig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable"
+            "value": "Ο χρόνος που πέρασε δεν είναι διαθέσιμος"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable"
+            "value": "Kulunutta aikaa ei saatavilla"
           }
         },
         "fr-CA": {
@@ -400,37 +400,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable"
+            "value": "הזמן שחלף אינו זמין"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable"
+            "value": "बीता समय उपलब्ध नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable"
+            "value": "Proteklo vrijeme nije dostupno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable"
+            "value": "Az eltelt idő nem érhető el"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waktu yang telah berlalu tidak tersedia"
+            "value": "Masa berlalu tidak tersedia"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable"
+            "value": "Forløpt tid er utilgjengelig"
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tempo trascorso non disponibile"
+            "value": "Timpul scurs indisponibil"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czas, który upłynął, jest niedostępny"
+            "value": "Uplynulý čas nie je k dispozícii"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable"
+            "value": "Förfluten tid är inte tillgänglig"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Прошедшее время недоступно"
+            "value": "Минулий час недоступний"
           }
         }
       }
@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tiempo transcurrido no disponible: haz clic para ver detalles"
+            "value": "Temps transcorregut no disponible: fes clic per veure els detalls"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czas, który upłynął, jest niedostępny: kliknij, aby wyświetlić szczegóły"
+            "value": "Uplynulý čas není k dispozici: klikněte pro podrobnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable: click for details"
+            "value": "Forløbet tid ikke tilgængelig: klik for detaljer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable: click for details"
+            "value": "Ο χρόνος που πέρασε δεν είναι διαθέσιμος: κάντε κλικ για λεπτομέρειες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tiempo transcurrido no disponible: haz clic para ver detalles"
+            "value": "Tiempo transcurrido no disponible: haz clic para ver los detalles"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable: click for details"
+            "value": "Kulunutta aikaa ei saatavilla: näytä tiedot napsauttamalla"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temps écoulé indisponible : cliquez pour les détails"
+            "value": "Temps écoulé indisponible : cliquez pour plus de détails"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable: click for details"
+            "value": "הזמן שחלף אינו זמין: לחץ לפרטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable: click for details"
+            "value": "बीता समय उपलब्ध नहीं: विवरण के लिए क्लिक करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable: click for details"
+            "value": "Proteklo vrijeme nije dostupno: klikni za pojedinosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable: click for details"
+            "value": "Az eltelt idő nem érhető el: kattints a részletekért"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waktu yang telah berlalu tidak tersedia: klik untuk detailnya"
+            "value": "Masa berlalu tidak tersedia: klik untuk butiran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable: click for details"
+            "value": "Forløpt tid er utilgjengelig: klikk for detaljer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tempo decorrido indisponível: clique para detalhes"
+            "value": "Tempo decorrido indisponível: clique para ver detalhes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tempo trascorso non disponibile: fare clic per i dettagli"
+            "value": "Timpul scurs indisponibil: dă clic pentru detalii"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czas, który upłynął, jest niedostępny: kliknij, aby wyświetlić szczegóły"
+            "value": "Uplynulý čas nie je k dispozícii: kliknite pre podrobnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elapsed time unavailable: click for details"
+            "value": "Förfluten tid är inte tillgänglig: klicka för detaljer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Прошедшее время недоступно: нажмите, чтобы узнать подробности"
+            "value": "Минулий час недоступний: натисніть, щоб переглянути подробиці"
           }
         }
       }
@@ -828,19 +828,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pierwsze oczekiwanie na token"
+            "value": "Čekání na první token"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "First token wait"
+            "value": "Vent på første token"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "First token wait"
+            "value": "Αναμονή για το πρώτο διακριτικό"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "First token wait"
+            "value": "Ensimmäisen tokenin odotus"
           }
         },
         "fr-CA": {
@@ -864,37 +864,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "First token wait"
+            "value": "המתנה לאסימון הראשון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "First token wait"
+            "value": "पहले टोकन की प्रतीक्षा"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "First token wait"
+            "value": "Čekanje na prvi token"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "First token wait"
+            "value": "Várakozás az első tokenre"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tunggu tanda pertama"
+            "value": "Menunggu token pertama"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "First token wait"
+            "value": "Venting på første token"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prima attesa del gettone"
+            "value": "Așteptarea primului token"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pierwsze oczekiwanie na token"
+            "value": "Čakanie na prvý token"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "First token wait"
+            "value": "Väntan på första token"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ожидание первого токена"
+            "value": "Очікування першого токена"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generación"
+            "value": "Generació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokolenie"
+            "value": "Generování"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generation"
+            "value": "Generering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generation"
+            "value": "Δημιουργία"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generation"
+            "value": "Luonti"
           }
         },
         "fr-CA": {
@@ -1096,37 +1096,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generation"
+            "value": "יצירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generation"
+            "value": "जनरेशन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generation"
+            "value": "Generiranje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generation"
+            "value": "Generálás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generasi"
+            "value": "Penjanaan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generation"
+            "value": "Generering"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generazione"
+            "value": "Generare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokolenie"
+            "value": "Generovanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generation"
+            "value": "Generering"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поколение"
+            "value": "Генерація"
           }
         }
       }
@@ -1286,109 +1286,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tiempo de LLM"
+            "value": "Temps del LLM"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czas LLM"
+            "value": "Čas LLM"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLM Time"
+            "value": "LLM-tid"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLM Time"
+            "value": "Χρόνος LLM"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tiempo de LLM"
+            "value": "Tiempo del LLM"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLM Time"
+            "value": "LLM-aika"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temps LLM"
+            "value": "Temps du LLM"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLM Time"
+            "value": "זמן LLM"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLM Time"
+            "value": "LLM समय"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLM Time"
+            "value": "Vrijeme LLM-a"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLM Time"
+            "value": "LLM-idő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waktu LLM"
+            "value": "Masa LLM"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLM Time"
+            "value": "LLM-tid"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Horário do LLM"
+            "value": "Tempo do LLM"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Orario LLM"
+            "value": "Timp LLM"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czas LLM"
+            "value": "Čas LLM"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLM Time"
+            "value": "LLM-tid"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Время магистратуры"
+            "value": "Час LLM"
           }
         }
       }
@@ -1518,109 +1518,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se seleccionó ninguna conversación o el modelo aún no ha informado de tiempos."
+            "value": "No s'ha seleccionat cap conversa o el model encara no ha informat de cap temps."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie wybrano żadnej rozmowy lub model nie zgłosił jeszcze żadnego terminu."
+            "value": "Není vybrána žádná konverzace nebo model zatím nehlásí žádné časy."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the model has not reported any timing yet."
+            "value": "Ingen samtale valgt, eller modellen har ikke rapporteret nogen timing endnu."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the model has not reported any timing yet."
+            "value": "Δεν έχει επιλεγεί συνομιλία ή το μοντέλο δεν έχει αναφέρει ακόμη χρονισμούς."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se seleccionó ninguna conversación o el modelo aún no ha informado de tiempos."
+            "value": "No se ha seleccionado ninguna conversación o el modelo aún no ha informado de tiempos."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the model has not reported any timing yet."
+            "value": "Keskustelua ei valittu tai malli ei ole vielä ilmoittanut ajoituksia."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucune conversation sélectionnée ou le modèle n’a pas encore signalé de durées."
+            "value": "Aucune conversation sélectionnée, ou le modèle n'a pas encore signalé de chronométrage."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the model has not reported any timing yet."
+            "value": "לא נבחרה שיחה, או שהמודל עדיין לא דיווח על זמנים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the model has not reported any timing yet."
+            "value": "कोई बातचीत चयनित नहीं है, या मॉडल ने अभी तक कोई समय रिपोर्ट नहीं किया है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the model has not reported any timing yet."
+            "value": "Nije odabran razgovor ili model još nije prijavio vremena."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the model has not reported any timing yet."
+            "value": "Nincs kiválasztott beszélgetés, vagy a modell még nem jelzett időzítést."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada percakapan yang dipilih, atau model belum melaporkan waktunya."
+            "value": "Tiada perbualan dipilih, atau model belum melaporkan sebarang masa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the model has not reported any timing yet."
+            "value": "Ingen samtale valgt, eller modellen har ikke rapportert noen tider ennå."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma conversa selecionada ou a modelo ainda não relatou nenhum momento."
+            "value": "Nenhuma conversa selecionada ou o modelo ainda não comunicou tempos."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna conversazione selezionata oppure la modella non ha ancora segnalato alcun orario."
+            "value": "Nicio conversație selectată sau modelul nu a raportat încă timpi."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie wybrano żadnej rozmowy lub model nie zgłosił jeszcze żadnego terminu."
+            "value": "Nie je vybraná žiadna konverzácia alebo model zatiaľ nehlási žiadne časy."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected, or the model has not reported any timing yet."
+            "value": "Ingen konversation vald, eller så har modellen inte rapporterat några tider än."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Разговор не выбран, или модель еще не сообщила о времени."
+            "value": "Розмову не вибрано, або модель ще не повідомила про час."
           }
         }
       }
@@ -1750,109 +1750,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tiempo total de LLM: %@ (%lld solicitudes)"
+            "value": "Temps total del LLM: %1$@ (%2$lld sol·licituds)"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Całkowity czas LLM: %@ (%lld żądań)"
+            "value": "Celkový čas LLM: %1$@ (%2$lld požadavků)"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total LLM time: %@ (%lld requests)"
+            "value": "Samlet LLM-tid: %1$@ (%2$lld anmodninger)"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total LLM time: %@ (%lld requests)"
+            "value": "Συνολικός χρόνος LLM: %1$@ (%2$lld αιτήματα)"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tiempo total de LLM: %@ (%lld solicitudes)"
+            "value": "Tiempo total del LLM: %1$@ (%2$lld solicitudes)"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total LLM time: %@ (%lld requests)"
+            "value": "LLM-aika yhteensä: %1$@ (%2$lld pyyntöä)"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temps LLM total : %@ (%lld requêtes)"
+            "value": "Temps total du LLM : %1$@ (%2$lld requêtes)"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total LLM time: %@ (%lld requests)"
+            "value": "זמן LLM כולל: %1$@ (%2$lld בקשות)"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total LLM time: %@ (%lld requests)"
+            "value": "कुल LLM समय: %1$@ (%2$lld अनुरोध)"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total LLM time: %@ (%lld requests)"
+            "value": "Ukupno vrijeme LLM-a: %1$@ (%2$lld zahtjeva)"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total LLM time: %@ (%lld requests)"
+            "value": "Teljes LLM-idő: %1$@ (%2$lld kérés)"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total LLM time: %@ (%lld requests)"
+            "value": "Jumlah masa LLM: %1$@ (%2$lld permintaan)"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total LLM time: %@ (%lld requests)"
+            "value": "Total LLM-tid: %1$@ (%2$lld forespørsler)"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tempo total de LLM: %@ (%lld solicitações)"
+            "value": "Tempo total do LLM: %1$@ (%2$lld pedidos)"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total LLM time: %@ (%lld requests)"
+            "value": "Timp total LLM: %1$@ (%2$lld cereri)"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Całkowity czas LLM: %@ (%lld żądań)"
+            "value": "Celkový čas LLM: %1$@ (%2$lld požiadaviek)"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total LLM time: %@ (%lld requests)"
+            "value": "Total LLM-tid: %1$@ (%2$lld förfrågningar)"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Общее время LLM: %@ (%lld запросов)"
+            "value": "Загальний час LLM: %1$@ (%2$lld запитів)"
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tiempo total"
+            "value": "Temps total"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Całkowity czas"
+            "value": "Celkový čas"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total time"
+            "value": "Samlet tid"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total time"
+            "value": "Συνολικός χρόνος"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total time"
+            "value": "Kokonaisaika"
           }
         },
         "fr-CA": {
@@ -2024,37 +2024,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total time"
+            "value": "זמן כולל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total time"
+            "value": "कुल समय"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total time"
+            "value": "Ukupno vrijeme"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total time"
+            "value": "Teljes idő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total waktu"
+            "value": "Jumlah masa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total time"
+            "value": "Total tid"
           }
         },
         "pt-PT": {
@@ -2066,25 +2066,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tempo totale"
+            "value": "Timp total"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Całkowity czas"
+            "value": "Celkový čas"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total time"
+            "value": "Total tid"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Общее время"
+            "value": "Загальний час"
           }
         }
       }

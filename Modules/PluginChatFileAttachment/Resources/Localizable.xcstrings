@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adjuntar archivo"
+            "value": "Adjunta un fitxer"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Załącz plik"
+            "value": "Připojit soubor"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach file"
+            "value": "Vedhæft fil"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach file"
+            "value": "Επισύναψη αρχείου"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach file"
+            "value": "Liitä tiedosto"
           }
         },
         "fr-CA": {
@@ -168,67 +168,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach file"
+            "value": "צרף קובץ"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach file"
+            "value": "फ़ाइल अटैच करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach file"
+            "value": "Priloži datoteku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach file"
+            "value": "Fájl csatolása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lampirkan berkas"
+            "value": "Lampirkan fail"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach file"
+            "value": "Legg ved fil"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anexar arquivo"
+            "value": "Anexar ficheiro"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allega file"
+            "value": "Atașează fișier"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Załącz plik"
+            "value": "Priložiť súbor"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attach file"
+            "value": "Bifoga fil"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Прикрепить файл"
+            "value": "Прикріпити файл"
           }
         }
       }
@@ -358,109 +358,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adjunto de chat"
+            "value": "Fitxer adjunt al xat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Załącznik pliku czatu"
+            "value": "Příloha chatu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat File Attachment"
+            "value": "Chatfilvedhæftning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat File Attachment"
+            "value": "Επισυναπτόμενο αρχείο συνομιλίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adjunto de chat"
+            "value": "Archivo adjunto del chat"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat File Attachment"
+            "value": "Chatin tiedostoliite"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pièce jointe de discussion"
+            "value": "Pièce jointe du clavardage"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat File Attachment"
+            "value": "קובץ מצורף לצ'אט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat File Attachment"
+            "value": "चैट फ़ाइल अटैचमेंट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat File Attachment"
+            "value": "Privitak datoteke u razgovoru"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat File Attachment"
+            "value": "Csevegésfájl-melléklet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lampiran File Obrolan"
+            "value": "Lampiran Fail Sembang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat File Attachment"
+            "value": "Chatfilvedlegg"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anexo de arquivo de bate-papo"
+            "value": "Anexo de ficheiro do chat"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "File di chat allegato"
+            "value": "Atașament de fișier din chat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Załącznik pliku czatu"
+            "value": "Príloha chatu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat File Attachment"
+            "value": "Chattfilbilaga"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вложенный файл чата"
+            "value": "Вкладення файлу в чаті"
           }
         }
       }

@@ -126,79 +126,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error de exportación"
+            "value": "L'exportació ha fallat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksport nie powiódł się"
+            "value": "Export se nezdařil"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Failed"
+            "value": "Eksport mislykkedes"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Failed"
+            "value": "Η εξαγωγή απέτυχε"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error de exportación"
+            "value": "Error al exportar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Failed"
+            "value": "Vienti epäonnistui"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de l’export"
+            "value": "Échec de l'exportation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Failed"
+            "value": "הייצוא נכשל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Failed"
+            "value": "एक्सपोर्ट विफल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Failed"
+            "value": "Izvoz nije uspio"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Failed"
+            "value": "Az exportálás sikertelen"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekspor Gagal"
+            "value": "Eksport Gagal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Failed"
+            "value": "Eksport mislyktes"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esportazione non riuscita"
+            "value": "Exportul a eșuat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksport nie powiódł się"
+            "value": "Export zlyhal"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Failed"
+            "value": "Exporten misslyckades"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Экспорт не выполнен"
+            "value": "Не вдалося експортувати"
           }
         }
       }
@@ -358,7 +358,7 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "OK"
+            "value": "D'acord"
           }
         },
         "cs": {
@@ -382,7 +382,7 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "OK"
+            "value": "Aceptar"
           }
         },
         "fi": {
@@ -400,31 +400,31 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "OK"
+            "value": "אישור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "OK"
+            "value": "ठीक है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "OK"
+            "value": "U redu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "OK"
+            "value": "Rendben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oke"
+            "value": "OK"
           }
         },
         "nb": {
@@ -442,7 +442,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Va bene"
+            "value": "OK"
           }
         },
         "sk": {
@@ -460,7 +460,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ОК"
+            "value": "Гаразд"
           }
         }
       }
@@ -656,7 +656,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%.0f mdtk"
+            "value": "%.0f ms"
           }
         },
         "nb": {
@@ -692,7 +692,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%.0f мс"
+            "value": "%.0f ms"
           }
         }
       }
@@ -888,7 +888,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%.2f dtk"
+            "value": "%.2f s"
           }
         },
         "nb": {
@@ -900,13 +900,13 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%.2fs"
+            "value": "%.2f s"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%.2fs"
+            "value": "%.2f s"
           }
         },
         "sk": {
@@ -924,7 +924,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%.2f с"
+            "value": "%.2f s"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocidad media"
+            "value": "Velocitat mitjana"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Średnia prędkość"
+            "value": "Průměrná rychlost"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Average speed"
+            "value": "Gennemsnitlig hastighed"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Average speed"
+            "value": "Μέση ταχύτητα"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Average speed"
+            "value": "Keskimääräinen nopeus"
           }
         },
         "fr-CA": {
@@ -1328,37 +1328,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Average speed"
+            "value": "מהירות ממוצעת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Average speed"
+            "value": "औसत गति"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Average speed"
+            "value": "Prosječna brzina"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Average speed"
+            "value": "Átlagos sebesség"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kecepatan rata-rata"
+            "value": "Kelajuan purata"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Average speed"
+            "value": "Gjennomsnittlig hastighet"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocità media"
+            "value": "Viteză medie"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Średnia prędkość"
+            "value": "Priemerná rýchlosť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Average speed"
+            "value": "Genomsnittlig hastighet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Средняя скорость"
+            "value": "Середня швидкість"
           }
         }
       }
@@ -1518,109 +1518,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tendencia de velocidad de conversación"
+            "value": "Tendència de velocitat de la conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trend szybkości rozmowy"
+            "value": "Trend rychlosti konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation speed trend"
+            "value": "Trend for samtalens hastighed"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation speed trend"
+            "value": "Τάση ταχύτητας συνομιλίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tendencia de velocidad de conversación"
+            "value": "Tendencia de velocidad de la conversación"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation speed trend"
+            "value": "Keskustelun nopeustrendi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tendance de vitesse de conversation"
+            "value": "Tendance de vitesse de la conversation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation speed trend"
+            "value": "מגמת מהירות השיחה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation speed trend"
+            "value": "बातचीत गति प्रवृत्ति"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation speed trend"
+            "value": "Trend brzine razgovora"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation speed trend"
+            "value": "Beszélgetéssebesség-trend"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tren kecepatan percakapan"
+            "value": "Trend Kelajuan Perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation speed trend"
+            "value": "Trend for samtalefart"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tendência de velocidade de conversa"
+            "value": "Tendência de velocidade da conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Andamento della velocità di conversazione"
+            "value": "Tendința vitezei conversației"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trend szybkości rozmowy"
+            "value": "Trend rýchlosti konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation speed trend"
+            "value": "Trend för konversationshastighet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Тенденция скорости разговора"
+            "value": "Динаміка швидкості розмови"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocidad actual"
+            "value": "Velocitat actual"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualna prędkość"
+            "value": "Aktuální rychlost"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current speed"
+            "value": "Aktuel hastighed"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current speed"
+            "value": "Τρέχουσα ταχύτητα"
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current speed"
+            "value": "Nykyinen nopeus"
           }
         },
         "fr-CA": {
@@ -1792,37 +1792,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current speed"
+            "value": "מהירות נוכחית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current speed"
+            "value": "वर्तमान गति"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current speed"
+            "value": "Trenutačna brzina"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current speed"
+            "value": "Jelenlegi sebesség"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kecepatan saat ini"
+            "value": "Kelajuan semasa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current speed"
+            "value": "Gjeldende hastighet"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocità attuale"
+            "value": "Viteza actuală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualna prędkość"
+            "value": "Aktuálna rýchlosť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current speed"
+            "value": "Aktuell hastighet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Текущая скорость"
+            "value": "Поточна швидкість"
           }
         }
       }
@@ -1982,37 +1982,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocidad más alta"
+            "value": "Velocitat màxima"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Najwyższa prędkość"
+            "value": "Nejvyšší rychlost"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Highest speed"
+            "value": "Højeste hastighed"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Highest speed"
+            "value": "Υψηλότερη ταχύτητα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocidad más alta"
+            "value": "Velocidad máxima"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Highest speed"
+            "value": "Suurin nopeus"
           }
         },
         "fr-CA": {
@@ -2024,37 +2024,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Highest speed"
+            "value": "המהירות הגבוהה ביותר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Highest speed"
+            "value": "सर्वाधिक गति"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Highest speed"
+            "value": "Najviša brzina"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Highest speed"
+            "value": "Legmagasabb sebesség"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kecepatan tertinggi"
+            "value": "Kelajuan tertinggi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Highest speed"
+            "value": "Høyeste hastighet"
           }
         },
         "pt-PT": {
@@ -2066,25 +2066,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Massima velocità"
+            "value": "Cea mai mare viteză"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Najwyższa prędkość"
+            "value": "Najvyššia rýchlosť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Highest speed"
+            "value": "Högsta hastighet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Самая высокая скорость"
+            "value": "Найвища швидкість"
           }
         }
       }
@@ -2214,37 +2214,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocidad más baja"
+            "value": "Velocitat mínima"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Najniższa prędkość"
+            "value": "Nejnižší rychlost"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lowest speed"
+            "value": "Laveste hastighed"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lowest speed"
+            "value": "Χαμηλότερη ταχύτητα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocidad más baja"
+            "value": "Velocidad mínima"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lowest speed"
+            "value": "Hitain nopeus"
           }
         },
         "fr-CA": {
@@ -2256,37 +2256,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lowest speed"
+            "value": "המהירות הנמוכה ביותר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lowest speed"
+            "value": "सबसे कम गति"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lowest speed"
+            "value": "Najniža brzina"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lowest speed"
+            "value": "Legalacsonyabb sebesség"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kecepatan terendah"
+            "value": "Kelajuan terendah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lowest speed"
+            "value": "Laveste hastighet"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocità più bassa"
+            "value": "Cea mai mică viteză"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Najniższa prędkość"
+            "value": "Najnižšia rýchlosť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lowest speed"
+            "value": "Lägsta hastighet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Самая низкая скорость"
+            "value": "Найнижча швидкість"
           }
         }
       }
@@ -2447,25 +2447,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "mensajes"
+            "value": "missatges"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "wiadomości"
+            "value": "zprávy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "messages"
+            "value": "beskeder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "messages"
+            "value": "μηνύματα"
           }
         },
         "es-419": {
@@ -2477,7 +2477,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "messages"
+            "value": "viestit"
           }
         },
         "fr-CA": {
@@ -2489,37 +2489,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "messages"
+            "value": "הודעות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "messages"
+            "value": "संदेश"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "messages"
+            "value": "poruke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "messages"
+            "value": "üzenetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "pesan"
+            "value": "mesej"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "messages"
+            "value": "meldinger"
           }
         },
         "pt-PT": {
@@ -2531,25 +2531,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "messaggi"
+            "value": "mesaje"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "wiadomości"
+            "value": "správy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "messages"
+            "value": "meddelanden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "сообщения"
+            "value": "повідомлення"
           }
         }
       }
@@ -2680,109 +2680,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mensajes de la conversación"
+            "value": "Missatges a la conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wiadomości w rozmowie"
+            "value": "Zprávy v konverzaci"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages in conversation"
+            "value": "Beskeder i samtalen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages in conversation"
+            "value": "Μηνύματα στη συνομιλία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mensajes de la conversación"
+            "value": "Mensajes en la conversación"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages in conversation"
+            "value": "Viestit keskustelussa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages de la conversation"
+            "value": "Messages dans la conversation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages in conversation"
+            "value": "הודעות בשיחה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages in conversation"
+            "value": "बातचीत में संदेश"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages in conversation"
+            "value": "Poruke u razgovoru"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages in conversation"
+            "value": "Üzenetek a beszélgetésben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pesan dalam percakapan"
+            "value": "Mesej dalam perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages in conversation"
+            "value": "Meldinger i samtalen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mensagens em conversa"
+            "value": "Mensagens na conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messaggi in conversazione"
+            "value": "Mesaje în conversație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wiadomości w rozmowie"
+            "value": "Správy v konverzácii"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages in conversation"
+            "value": "Meddelanden i konversationen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сообщения в разговоре"
+            "value": "Повідомлення в розмові"
           }
         }
       }
@@ -2913,13 +2913,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelo"
+            "value": "Model"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelka"
+            "value": "Model"
           }
         },
         "da": {
@@ -2931,7 +2931,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model"
+            "value": "Μοντέλο"
           }
         },
         "es-419": {
@@ -2943,7 +2943,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model"
+            "value": "Malli"
           }
         },
         "fr-CA": {
@@ -2955,13 +2955,13 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model"
+            "value": "מודל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model"
+            "value": "मॉडल"
           }
         },
         "hr": {
@@ -2973,7 +2973,7 @@
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model"
+            "value": "Modell"
           }
         },
         "ms": {
@@ -2985,7 +2985,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model"
+            "value": "Modell"
           }
         },
         "pt-PT": {
@@ -2997,19 +2997,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modello"
+            "value": "Model"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelka"
+            "value": "Model"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model"
+            "value": "Modell"
           }
         },
         "uk": {
@@ -3145,37 +3145,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se seleccionó ninguna conversación. Selecciona una para ver la velocidad de transmisión."
+            "value": "No s'ha seleccionat cap conversa. Selecciona'n una per veure la velocitat d'streaming."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie wybrano żadnej rozmowy. Wybierz rozmowę, aby zobaczyć prędkość przesyłania strumieniowego."
+            "value": "Není vybrána žádná konverzace. Vyberte konverzaci a zobrazte rychlost streamování."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected. Select a conversation to see streaming speed."
+            "value": "Ingen samtale valgt. Vælg en samtale for at se streaminghastighed."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected. Select a conversation to see streaming speed."
+            "value": "Δεν έχει επιλεγεί συνομιλία. Επιλέξτε συνομιλία για να δείτε την ταχύτητα ροής."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se seleccionó ninguna conversación. Selecciona una para ver la velocidad de transmisión."
+            "value": "No se ha seleccionado ninguna conversación. Selecciona una para ver la velocidad de transmisión."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected. Select a conversation to see streaming speed."
+            "value": "Keskustelua ei valittu. Valitse keskustelu nähdäksesi suoratoistonopeuden."
           }
         },
         "fr-CA": {
@@ -3187,67 +3187,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected. Select a conversation to see streaming speed."
+            "value": "לא נבחרה שיחה. בחר שיחה כדי לראות את מהירות הזרימה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected. Select a conversation to see streaming speed."
+            "value": "कोई बातचीत चयनित नहीं है। स्ट्रीमिंग गति देखने के लिए बातचीत चुनें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected. Select a conversation to see streaming speed."
+            "value": "Nije odabran razgovor. Odaberi razgovor za prikaz brzine strujanja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected. Select a conversation to see streaming speed."
+            "value": "Nincs kiválasztott beszélgetés. Válassz beszélgetést a streamelési sebesség megtekintéséhez."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada percakapan yang dipilih. Pilih percakapan untuk melihat kecepatan streaming."
+            "value": "Tiada perbualan dipilih. Pilih perbualan untuk melihat kelajuan penstriman."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected. Select a conversation to see streaming speed."
+            "value": "Ingen samtale valgt. Velg en samtale for å se strømmehastigheten."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma conversa selecionada. Selecione uma conversa para ver a velocidade da transmissão."
+            "value": "Nenhuma conversa selecionada. Selecione uma conversa para ver a velocidade de transmissão."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna conversazione selezionata. Seleziona una conversazione per vedere la velocità dello streaming."
+            "value": "Nicio conversație selectată. Selectează o conversație pentru a vedea viteza de streaming."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie wybrano żadnej rozmowy. Wybierz rozmowę, aby zobaczyć prędkość przesyłania strumieniowego."
+            "value": "Nie je vybraná žiadna konverzácia. Vyberte konverzáciu na zobrazenie rýchlosti streamovania."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversation selected. Select a conversation to see streaming speed."
+            "value": "Ingen konversation vald. Välj en konversation för att se streaminghastigheten."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ни один разговор не выбран. Выберите разговор, чтобы увидеть скорость потоковой передачи."
+            "value": "Розмову не вибрано. Виберіть розмову, щоб переглянути швидкість потоку."
           }
         }
       }
@@ -3378,25 +3378,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tokens de salida"
+            "value": "Tokens de sortida"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tokeny wyjściowe"
+            "value": "Výstupní tokeny"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output tokens"
+            "value": "Output-tokens"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output tokens"
+            "value": "Διακριτικά εξόδου"
           }
         },
         "es-419": {
@@ -3408,7 +3408,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output tokens"
+            "value": "Tulostetokenit"
           }
         },
         "fr-CA": {
@@ -3420,37 +3420,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output tokens"
+            "value": "אסימוני פלט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output tokens"
+            "value": "आउटपुट टोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output tokens"
+            "value": "Izlazni tokeni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output tokens"
+            "value": "Kimeneti tokenek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Token keluaran"
+            "value": "Token output"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output tokens"
+            "value": "Utdatatokens"
           }
         },
         "pt-PT": {
@@ -3462,25 +3462,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gettoni di uscita"
+            "value": "Tokenuri de ieșire"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tokeny wyjściowe"
+            "value": "Výstupné tokeny"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output tokens"
+            "value": "Utmatningstokens"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выходные токены"
+            "value": "Токени виводу"
           }
         }
       }
@@ -3611,25 +3611,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proveedor"
+            "value": "Proveïdor"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca"
+            "value": "Poskytovatel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Udbyder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Πάροχος"
           }
         },
         "es-419": {
@@ -3641,7 +3641,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Palveluntarjoaja"
           }
         },
         "fr-CA": {
@@ -3653,67 +3653,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "ספק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "प्रदाता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Pružatelj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Szolgáltató"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penyedia"
+            "value": "Pembekal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Leverandør"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provedor"
+            "value": "Fornecedor"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fornitore"
+            "value": "Furnizor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca"
+            "value": "Poskytovateľ"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Leverantör"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поставщик"
+            "value": "Провайдер"
           }
         }
       }
@@ -3843,25 +3843,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocidad no disponible"
+            "value": "Velocitat no disponible"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prędkość niedostępna"
+            "value": "Rychlost není k dispozici"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed unavailable"
+            "value": "Hastighed ikke tilgængelig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed unavailable"
+            "value": "Η ταχύτητα δεν είναι διαθέσιμη"
           }
         },
         "es-419": {
@@ -3873,7 +3873,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed unavailable"
+            "value": "Nopeus ei saatavilla"
           }
         },
         "fr-CA": {
@@ -3885,37 +3885,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed unavailable"
+            "value": "מהירות לא זמינה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed unavailable"
+            "value": "गति उपलब्ध नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed unavailable"
+            "value": "Brzina nije dostupna"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed unavailable"
+            "value": "Sebesség nem érhető el"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kecepatan tidak tersedia"
+            "value": "Kelajuan tidak tersedia"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed unavailable"
+            "value": "Hastighet utilgjengelig"
           }
         },
         "pt-PT": {
@@ -3927,25 +3927,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocità non disponibile"
+            "value": "Viteză indisponibilă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prędkość niedostępna"
+            "value": "Rýchlosť nie je k dispozícii"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed unavailable"
+            "value": "Hastighet ej tillgänglig"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Скорость недоступна"
+            "value": "Швидкість недоступна"
           }
         }
       }
@@ -4076,25 +4076,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duración de la transmisión"
+            "value": "Durada de l'streaming"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czas trwania transmisji"
+            "value": "Doba streamování"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming duration"
+            "value": "Streamingvarighed"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming duration"
+            "value": "Διάρκεια ροής"
           }
         },
         "es-419": {
@@ -4106,7 +4106,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming duration"
+            "value": "Suoratoiston kesto"
           }
         },
         "fr-CA": {
@@ -4118,37 +4118,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming duration"
+            "value": "משך הזרימה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming duration"
+            "value": "स्ट्रीमिंग अवधि"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming duration"
+            "value": "Trajanje strujanja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming duration"
+            "value": "Streamelési időtartam"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Durasi streaming"
+            "value": "Tempoh penstriman"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming duration"
+            "value": "Strømmevarighet"
           }
         },
         "pt-PT": {
@@ -4160,25 +4160,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Durata dello streaming"
+            "value": "Durata streamingului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czas trwania transmisji"
+            "value": "Trvanie streamovania"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming duration"
+            "value": "Streamingtid"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Продолжительность трансляции"
+            "value": "Тривалість потоку"
           }
         }
       }
@@ -4308,109 +4308,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocidad de salida en transmisión"
+            "value": "Velocitat de sortida d'streaming"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybkość wyjściowa przesyłania strumieniowego"
+            "value": "Rychlost výstupu streamování"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming output speed"
+            "value": "Hastighed for streamingoutput"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming output speed"
+            "value": "Ταχύτητα ροής εξόδου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocidad de salida en transmisión"
+            "value": "Velocidad de salida de transmisión"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming output speed"
+            "value": "Suoratoistotulosteen nopeus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vitesse de sortie en diffusion"
+            "value": "Vitesse de sortie de diffusion"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming output speed"
+            "value": "מהירות פלט הזרימה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming output speed"
+            "value": "स्ट्रीमिंग आउटपुट गति"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming output speed"
+            "value": "Brzina izlaza strujanja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming output speed"
+            "value": "Streamelési kimeneti sebesség"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kecepatan keluaran streaming"
+            "value": "Kelajuan output penstriman"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming output speed"
+            "value": "Hastighet for strømmeutdata"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocidade de saída de streaming"
+            "value": "Velocidade de saída da transmissão"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocità di uscita dello streaming"
+            "value": "Viteză de ieșire a streamingului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybkość wyjściowa przesyłania strumieniowego"
+            "value": "Rýchlosť výstupu streamovania"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming output speed"
+            "value": "Utdatahastighet vid streaming"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Скорость потокового вывода"
+            "value": "Швидкість виводу потоку"
           }
         }
       }
@@ -4540,25 +4540,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocidad de transmisión"
+            "value": "Velocitat d'streaming"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybkość przesyłania strumieniowego"
+            "value": "Rychlost streamování"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming Speed"
+            "value": "Streaminghastighed"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming Speed"
+            "value": "Ταχύτητα ροής"
           }
         },
         "es-419": {
@@ -4570,7 +4570,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming Speed"
+            "value": "Suoratoistonopeus"
           }
         },
         "fr-CA": {
@@ -4582,37 +4582,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming Speed"
+            "value": "מהירות זרימה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming Speed"
+            "value": "स्ट्रीमिंग गति"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming Speed"
+            "value": "Brzina strujanja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming Speed"
+            "value": "Streamelési sebesség"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kecepatan Streaming"
+            "value": "Kelajuan Penstriman"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming Speed"
+            "value": "Strømmehastighet"
           }
         },
         "pt-PT": {
@@ -4624,25 +4624,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velocità di streaming"
+            "value": "Viteză de streaming"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybkość przesyłania strumieniowego"
+            "value": "Rýchlosť streamovania"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Streaming Speed"
+            "value": "Streaminghastighet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Скорость потоковой передачи"
+            "value": "Швидкість потоку"
           }
         }
       }
@@ -4772,109 +4772,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El proveedor no informó del número de tokens de salida."
+            "value": "El proveïdor no ha informat del recompte de tokens de sortida."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca nie zgłosił liczby tokenów wyjściowych."
+            "value": "Poskytovatel nenahlásil počet výstupních tokenů."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output token count."
+            "value": "Udbyderen rapporterede ikke antallet af output-tokens."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output token count."
+            "value": "Ο πάροχος δεν ανέφερε τον αριθμό διακριτικών εξόδου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El proveedor no informó del número de tokens de salida."
+            "value": "El proveedor no ha informado del recuento de tokens de salida."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output token count."
+            "value": "Palveluntarjoaja ei ilmoittanut tulostetokenien määrää."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le fournisseur n’a pas signalé le nombre de jetons de sortie."
+            "value": "Le fournisseur n'a pas signalé le nombre de jetons de sortie."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output token count."
+            "value": "הספק לא דיווח על מספר אסימוני הפלט."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output token count."
+            "value": "प्रदाता ने आउटपुट टोकन गणना रिपोर्ट नहीं की।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output token count."
+            "value": "Pružatelj nije prijavio broj izlaznih tokena."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output token count."
+            "value": "A szolgáltató nem jelzett kimeneti tokenszámot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penyedia tidak melaporkan jumlah token keluaran."
+            "value": "Pembekal tidak melaporkan kiraan token output."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output token count."
+            "value": "Leverandøren rapporterte ikke antall utdatatokens."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O provedor não informou a contagem de tokens de saída."
+            "value": "O fornecedor não comunicou a contagem de tokens de saída."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il provider non ha segnalato il conteggio dei token di output."
+            "value": "Furnizorul nu a raportat numărul de tokenuri de ieșire."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca nie zgłosił liczby tokenów wyjściowych."
+            "value": "Poskytovateľ nenahlásil počet výstupných tokenov."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output token count."
+            "value": "Leverantören rapporterade inte antalet utmatningstokens."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поставщик не сообщил о количестве выходных токенов."
+            "value": "Провайдер не повідомив кількість токенів виводу."
           }
         }
       }
@@ -5004,109 +5004,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El proveedor no informó de tokens de salida ni de la duración de la transmisión."
+            "value": "El proveïdor no ha informat dels tokens de sortida ni de la durada de l'streaming."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca nie zgłosił tokenów wyjściowych ani czasu trwania przesyłania strumieniowego."
+            "value": "Poskytovatel nenahlásil výstupní tokeny ani dobu streamování."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output tokens or streaming duration."
+            "value": "Udbyderen rapporterede ikke output-tokens eller streamingvarighed."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output tokens or streaming duration."
+            "value": "Ο πάροχος δεν ανέφερε διακριτικά εξόδου ούτε διάρκεια ροής."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El proveedor no informó de tokens de salida ni de la duración de la transmisión."
+            "value": "El proveedor no ha informado de los tokens de salida ni de la duración de la transmisión."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output tokens or streaming duration."
+            "value": "Palveluntarjoaja ei ilmoittanut tulostetokeneita tai suoratoiston kestoa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le fournisseur n’a signalé ni jetons de sortie ni durée de diffusion."
+            "value": "Le fournisseur n'a pas signalé de jetons de sortie ni de durée de diffusion."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output tokens or streaming duration."
+            "value": "הספק לא דיווח על אסימוני פלט או משך זרימה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output tokens or streaming duration."
+            "value": "प्रदाता ने आउटपुट टोकन या स्ट्रीमिंग अवधि रिपोर्ट नहीं की।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output tokens or streaming duration."
+            "value": "Pružatelj nije prijavio izlazne tokene ni trajanje strujanja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output tokens or streaming duration."
+            "value": "A szolgáltató nem jelzett kimeneti tokeneket vagy streamelési időtartamot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penyedia tidak melaporkan token keluaran atau durasi streaming."
+            "value": "Pembekal tidak melaporkan token output atau tempoh penstriman."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output tokens or streaming duration."
+            "value": "Leverandøren rapporterte ikke utdatatokens eller strømmevarighet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O provedor não informou tokens de saída ou duração do streaming."
+            "value": "O fornecedor não comunicou tokens de saída nem duração da transmissão."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il provider non ha segnalato i token di output o la durata dello streaming."
+            "value": "Furnizorul nu a raportat tokenuri de ieșire sau durata streamingului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca nie zgłosił tokenów wyjściowych ani czasu trwania przesyłania strumieniowego."
+            "value": "Poskytovateľ nenahlásil výstupné tokeny ani trvanie streamovania."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report output tokens or streaming duration."
+            "value": "Leverantören rapporterade inte utmatningstokens eller streamingtid."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поставщик не сообщил о токенах вывода или продолжительности потоковой передачи."
+            "value": "Провайдер не повідомив токени виводу або тривалість потоку."
           }
         }
       }
@@ -5236,109 +5236,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El proveedor no informó de la duración de la transmisión."
+            "value": "El proveïdor no ha informat de la durada de l'streaming."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca nie zgłosił czasu trwania transmisji."
+            "value": "Poskytovatel nenahlásil dobu streamování."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report streaming duration."
+            "value": "Udbyderen rapporterede ikke streamingvarighed."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report streaming duration."
+            "value": "Ο πάροχος δεν ανέφερε διάρκεια ροής."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El proveedor no informó de la duración de la transmisión."
+            "value": "El proveedor no ha informado de la duración de la transmisión."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report streaming duration."
+            "value": "Palveluntarjoaja ei ilmoittanut suoratoiston kestoa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le fournisseur n’a pas signalé la durée de diffusion."
+            "value": "Le fournisseur n'a pas signalé de durée de diffusion."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report streaming duration."
+            "value": "הספק לא דיווח על משך הזרימה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report streaming duration."
+            "value": "प्रदाता ने स्ट्रीमिंग अवधि रिपोर्ट नहीं की।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report streaming duration."
+            "value": "Pružatelj nije prijavio trajanje strujanja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report streaming duration."
+            "value": "A szolgáltató nem jelzett streamelési időtartamot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penyedia tidak melaporkan durasi streaming."
+            "value": "Pembekal tidak melaporkan tempoh penstriman."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report streaming duration."
+            "value": "Leverandøren rapporterte ikke strømmevarighet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O provedor não informou a duração do streaming."
+            "value": "O fornecedor não comunicou a duração da transmissão."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il provider non ha segnalato la durata dello streaming."
+            "value": "Furnizorul nu a raportat durata streamingului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca nie zgłosił czasu trwania transmisji."
+            "value": "Poskytovateľ nenahlásil trvanie streamovania."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider did not report streaming duration."
+            "value": "Leverantören rapporterade inte streamingtid."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Провайдер не сообщил продолжительность потоковой передачи."
+            "value": "Провайдер не повідомив тривалість потоку."
           }
         }
       }
@@ -5469,25 +5469,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tiempo hasta el primer token"
+            "value": "Temps fins al primer token"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czas na pierwszy token"
+            "value": "Čas do prvního tokenu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Time to first token"
+            "value": "Tid til første token"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Time to first token"
+            "value": "Χρόνος έως το πρώτο διακριτικό"
           }
         },
         "es-419": {
@@ -5499,79 +5499,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Time to first token"
+            "value": "Aika ensimmäiseen tokeniin"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temps jusqu’au premier jeton"
+            "value": "Temps jusqu'au premier jeton"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Time to first token"
+            "value": "זמן עד לאסימון הראשון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Time to first token"
+            "value": "पहले टोकन तक समय"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Time to first token"
+            "value": "Vrijeme do prvog tokena"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Time to first token"
+            "value": "Idő az első tokenig"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saatnya untuk token pertama"
+            "value": "Masa sehingga token pertama"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Time to first token"
+            "value": "Tid til første token"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hora do primeiro token"
+            "value": "Tempo até ao primeiro token"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "È ora del primo gettone"
+            "value": "Timp până la primul token"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czas na pierwszy token"
+            "value": "Čas do prvého tokenu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Time to first token"
+            "value": "Tid till första token"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Время первого токена"
+            "value": "Час до першого токена"
           }
         }
       }
@@ -5701,25 +5701,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "tokens/segundo"
+            "value": "tokens/segon"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "tokeny / sekundę"
+            "value": "tokenů/s"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "tokens / second"
+            "value": "tokens/sek."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "tokens / second"
+            "value": "διακριτικά/δευτ."
           }
         },
         "es-419": {
@@ -5731,79 +5731,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "tokens / second"
+            "value": "tokenia/s"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "jetons/seconde"
+            "value": "jetons/s"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "tokens / second"
+            "value": "אסימונים/שנייה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "tokens / second"
+            "value": "टोकन/सेकंड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "tokens / second"
+            "value": "tokena/s"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "tokens / second"
+            "value": "token/másodperc"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "token / detik"
+            "value": "token/saat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "tokens / second"
+            "value": "tokens/sekund"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "tokens / segundo"
+            "value": "tokens/segundo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "gettoni/secondo"
+            "value": "tokenuri/secundă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "tokeny / sekundę"
+            "value": "tokenov/s"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "tokens / second"
+            "value": "tokens/sekund"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "жетонов/секунду"
+            "value": "токенів/с"
           }
         }
       }
@@ -5933,25 +5933,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esperando la primera respuesta del asistente con datos de velocidad."
+            "value": "S'espera la primera resposta de l'assistent amb dades de velocitat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czekam na pierwszą odpowiedź asystenta z danymi dotyczącymi prędkości."
+            "value": "Čeká se na první odpověď asistenta s údaji o rychlosti."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for the first assistant response with speed data."
+            "value": "Venter på assistentens første svar med hastighedsdata."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for the first assistant response with speed data."
+            "value": "Αναμονή για την πρώτη απόκριση του βοηθού με δεδομένα ταχύτητας."
           }
         },
         "es-419": {
@@ -5963,79 +5963,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for the first assistant response with speed data."
+            "value": "Odotetaan avustajan ensimmäistä vastausta, jossa on nopeustiedot."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "En attente de la première réponse de l’assistant avec des données de vitesse."
+            "value": "En attente de la première réponse de l'assistant avec des données de vitesse."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for the first assistant response with speed data."
+            "value": "ממתין לתגובת העוזר הראשונה עם נתוני מהירות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for the first assistant response with speed data."
+            "value": "गति डेटा के साथ सहायक की पहली प्रतिक्रिया की प्रतीक्षा हो रही है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for the first assistant response with speed data."
+            "value": "Čeka se prvi odgovor asistenta s podacima o brzini."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for the first assistant response with speed data."
+            "value": "Várakozás az asszisztens első válaszára sebességadatokkal."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menunggu respon asisten pertama dengan data kecepatan."
+            "value": "Menunggu respons pembantu pertama dengan data kelajuan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for the first assistant response with speed data."
+            "value": "Venter på assistentens første svar med hastighetsdata."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aguardando a resposta do primeiro assistente com dados de velocidade."
+            "value": "A aguardar a primeira resposta do assistente com dados de velocidade."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "In attesa della risposta del primo assistente con i dati sulla velocità."
+            "value": "Se așteaptă primul răspuns al asistentului cu date de viteză."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czekam na pierwszą odpowiedź asystenta z danymi dotyczącymi prędkości."
+            "value": "Čaká sa na prvú odpoveď asistenta s údajmi o rýchlosti."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for the first assistant response with speed data."
+            "value": "Väntar på assistentens första svar med hastighetsdata."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ждем ответа первого помощника с данными о скорости."
+            "value": "Очікування першої відповіді помічника з даними про швидкість."
           }
         }
       }
@@ -6165,25 +6165,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Solicitudes"
+            "value": "Sol·licituds"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żądania"
+            "value": "Požadavky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "Anmodninger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "Αιτήματα"
           }
         },
         "es-419": {
@@ -6195,7 +6195,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "Pyynnöt"
           }
         },
         "fr-CA": {
@@ -6207,25 +6207,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "בקשות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "अनुरोध"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "Zahtjevi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "Kérések"
           }
         },
         "ms": {
@@ -6237,37 +6237,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "Forespørsler"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Solicitações"
+            "value": "Pedidos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Richieste"
+            "value": "Cereri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żądania"
+            "value": "Požiadavky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "Förfrågningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Запросы"
+            "value": "Запити"
           }
         }
       }
@@ -6397,25 +6397,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "solicitudes"
+            "value": "sol·licituds"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "prośby"
+            "value": "požadavky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "requests"
+            "value": "anmodninger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "requests"
+            "value": "αιτήματα"
           }
         },
         "es-419": {
@@ -6427,7 +6427,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "requests"
+            "value": "pyynnöt"
           }
         },
         "fr-CA": {
@@ -6439,25 +6439,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "requests"
+            "value": "בקשות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "requests"
+            "value": "अनुरोध"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "requests"
+            "value": "zahtjevi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "requests"
+            "value": "kérések"
           }
         },
         "ms": {
@@ -6469,37 +6469,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "requests"
+            "value": "forespørsler"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "solicitações"
+            "value": "pedidos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "richieste"
+            "value": "cereri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "prośby"
+            "value": "požiadavky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "requests"
+            "value": "förfrågningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "запросы"
+            "value": "запити"
           }
         }
       }

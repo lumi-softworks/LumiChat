@@ -127,25 +127,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exportar conversación"
+            "value": "Exporta la conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj rozmowę"
+            "value": "Exportovat konverzaci"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Conversation"
+            "value": "Eksportér samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Conversation"
+            "value": "Εξαγωγή συνομιλίας"
           }
         },
         "es-419": {
@@ -157,7 +157,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Conversation"
+            "value": "Vie keskustelu"
           }
         },
         "fr-CA": {
@@ -169,37 +169,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Conversation"
+            "value": "ייצא שיחה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Conversation"
+            "value": "बातचीत एक्सपोर्ट करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Conversation"
+            "value": "Izvezi razgovor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Conversation"
+            "value": "Beszélgetés exportálása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekspor Percakapan"
+            "value": "Eksport Perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Conversation"
+            "value": "Eksporter samtale"
           }
         },
         "pt-PT": {
@@ -211,25 +211,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esporta conversazione"
+            "value": "Exportă conversația"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj rozmowę"
+            "value": "Exportovať konverzáciu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Conversation"
+            "value": "Exportera konversation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Экспортный разговор"
+            "value": "Експортувати розмову"
           }
         }
       }
@@ -360,79 +360,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elige cómo exportar esta conversación."
+            "value": "Tria com s'ha d'exportar aquesta conversa."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz sposób eksportowania tej rozmowy."
+            "value": "Zvolte, jak má být tato konverzace exportována."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose how this conversation should be exported."
+            "value": "Vælg, hvordan denne samtale skal eksporteres."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose how this conversation should be exported."
+            "value": "Επιλέξτε πώς θα εξαχθεί αυτή η συνομιλία."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elige cómo exportar esta conversación."
+            "value": "Elige cómo se debe exportar esta conversación."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose how this conversation should be exported."
+            "value": "Valitse, miten tämä keskustelu viedään."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choisissez comment exporter cette conversation."
+            "value": "Choisissez comment cette conversation doit être exportée."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose how this conversation should be exported."
+            "value": "בחר כיצד לייצא את השיחה הזו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose how this conversation should be exported."
+            "value": "चुनें कि यह बातचीत कैसे एक्सपोर्ट की जाए।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose how this conversation should be exported."
+            "value": "Odaberi kako izvesti ovaj razgovor."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose how this conversation should be exported."
+            "value": "Válaszd ki, hogyan exportáljuk ezt a beszélgetést."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih bagaimana percakapan ini harus diekspor."
+            "value": "Pilih cara perbualan ini hendak dieksport."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose how this conversation should be exported."
+            "value": "Velg hvordan denne samtalen skal eksporteres."
           }
         },
         "pt-PT": {
@@ -444,25 +444,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli come esportare questa conversazione."
+            "value": "Alege cum să fie exportată această conversație."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz sposób eksportowania tej rozmowy."
+            "value": "Zvoľte, ako sa má táto konverzácia exportovať."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose how this conversation should be exported."
+            "value": "Välj hur den här konversationen ska exporteras."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите, как следует экспортировать этот разговор."
+            "value": "Виберіть, як експортувати цю розмову."
           }
         }
       }
@@ -593,25 +593,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desarrollo y depuración"
+            "value": "Desenvolupament i depuració"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozwój i debugowanie"
+            "value": "Vývoj a ladění"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Development & Debugging"
+            "value": "Udvikling og fejlfinding"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Development & Debugging"
+            "value": "Ανάπτυξη και αποσφαλμάτωση"
           }
         },
         "es-419": {
@@ -623,7 +623,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Development & Debugging"
+            "value": "Kehitys ja virheenkorjaus"
           }
         },
         "fr-CA": {
@@ -635,37 +635,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Development & Debugging"
+            "value": "פיתוח וניפוי באגים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Development & Debugging"
+            "value": "विकास और डिबगिंग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Development & Debugging"
+            "value": "Razvoj i otklanjanje pogrešaka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Development & Debugging"
+            "value": "Fejlesztés és hibakeresés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengembangan & Debugging"
+            "value": "Pembangunan & Nyahpepijat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Development & Debugging"
+            "value": "Utvikling og feilsøking"
           }
         },
         "pt-PT": {
@@ -677,25 +677,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sviluppo e debug"
+            "value": "Dezvoltare și depanare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozwój i debugowanie"
+            "value": "Vývoj a ladenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Development & Debugging"
+            "value": "Utveckling och felsökning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Разработка и отладка"
+            "value": "Розробка й налагодження"
           }
         }
       }
@@ -826,25 +826,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conserva las llamadas a herramientas, el razonamiento, los ID y las rutas para solucionar problemas."
+            "value": "Conserva les crides d'eines, el raonament, els ID i les rutes per a la resolució de problemes."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przechowuje wywołania narzędzi, rozumowanie, identyfikatory i ścieżki rozwiązywania problemów."
+            "value": "Zachovává volání nástrojů, uvažování, ID a cesty pro řešení problémů."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
+            "value": "Bevarer værktøjskald, ræsonnement, id'er og stier til fejlfinding."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
+            "value": "Διατηρεί κλήσεις εργαλείων, συλλογισμό, ID και διαδρομές για την αντιμετώπιση προβλημάτων."
           }
         },
         "es-419": {
@@ -856,79 +856,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
+            "value": "Säilyttää työkalukutsut, päättelyn, tunnisteet ja polut vianmääritystä varten."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conserve les appels d’outils, le raisonnement, les identifiants et les chemins pour le dépannage."
+            "value": "Conserve les appels d'outils, le raisonnement, les ID et les chemins pour le dépannage."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
+            "value": "שומר קריאות כלים, הסקה, מזהים ונתיבים לצורכי פתרון בעיות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
+            "value": "समस्या निवारण के लिए टूल कॉल, तर्क, ID और पथ सुरक्षित रखता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
+            "value": "Zadržava pozive alata, zaključivanje, ID-jeve i putanje za rješavanje problema."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
+            "value": "Megtartja az eszközhívásokat, az érvelést, az azonosítókat és az útvonalakat a hibaelhárításhoz."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menyimpan panggilan alat, alasan, ID, dan jalur untuk pemecahan masalah."
+            "value": "Mengekalkan panggilan alat, penaakulan, ID dan laluan untuk penyelesaian masalah."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
+            "value": "Beholder verktøykall, resonnement, ID-er og stier for feilsøking."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mantém chamadas de ferramentas, raciocínios, IDs e caminhos para solução de problemas."
+            "value": "Mantém as chamadas de ferramentas, o raciocínio, os IDs e os caminhos para resolução de problemas."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conserva le chiamate agli strumenti, i ragionamenti, gli ID e i percorsi per la risoluzione dei problemi."
+            "value": "Păstrează apelurile de unelte, raționamentul, ID-urile și căile pentru depanare."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przechowuje wywołania narzędzi, rozumowanie, identyfikatory i ścieżki rozwiązywania problemów."
+            "value": "Zachováva volania nástrojov, uvažovanie, ID a cesty na riešenie problémov."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keeps tool calls, reasoning, IDs, and paths for troubleshooting."
+            "value": "Behåller verktygsanrop, resonemang, ID:n och sökvägar för felsökning."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сохраняет вызовы инструментов, рассуждения, идентификаторы и пути для устранения неполадок."
+            "value": "Зберігає виклики інструментів, міркування, ID і шляхи для діагностики."
           }
         }
       }
@@ -1059,25 +1059,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compartir conversación"
+            "value": "Comparteix la conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Udostępnij rozmowę"
+            "value": "Sdílet konverzaci"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Share Conversation"
+            "value": "Del samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Share Conversation"
+            "value": "Κοινοποίηση συνομιλίας"
           }
         },
         "es-419": {
@@ -1089,7 +1089,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Share Conversation"
+            "value": "Jaa keskustelu"
           }
         },
         "fr-CA": {
@@ -1101,67 +1101,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Share Conversation"
+            "value": "שתף שיחה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Share Conversation"
+            "value": "बातचीत साझा करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Share Conversation"
+            "value": "Podijeli razgovor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Share Conversation"
+            "value": "Beszélgetés megosztása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bagikan Percakapan"
+            "value": "Kongsi Perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Share Conversation"
+            "value": "Del samtale"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compartilhar conversa"
+            "value": "Partilhar conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Condividi conversazione"
+            "value": "Partajează conversația"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Udostępnij rozmowę"
+            "value": "Zdieľať konverzáciu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Share Conversation"
+            "value": "Dela konversation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поделиться беседой"
+            "value": "Поділитися розмовою"
           }
         }
       }
@@ -1292,25 +1292,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Una transcripción limpia sin llamadas a herramientas, razonamiento ni metadatos técnicos."
+            "value": "Una transcripció neta sense crides d'eines, raonament ni metadades tècniques."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czysty zapis bez wywołań narzędzi, rozumowania i metadanych technicznych."
+            "value": "Čistý přepis bez volání nástrojů, uvažování a technických metadat."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+            "value": "En ren udskrift uden værktøjskald, ræsonnement eller tekniske metadata."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+            "value": "Μια καθαρή απομαγνητοφώνηση χωρίς κλήσεις εργαλείων, συλλογισμό ή τεχνικά μεταδεδομένα."
           }
         },
         "es-419": {
@@ -1322,79 +1322,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+            "value": "Puhdas litterointi ilman työkalukutsuja, päättelyä tai teknisiä metatietoja."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Une transcription propre, sans appels d’outils, raisonnement ni métadonnées techniques."
+            "value": "Une transcription épurée sans appels d'outils, raisonnement ni métadonnées techniques."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+            "value": "תמלול נקי ללא קריאות כלים, הסקה או מטא-נתונים טכניים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+            "value": "टूल कॉल, तर्क या तकनीकी मेटाडेटा के बिना साफ़ ट्रांसक्रिप्ट।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+            "value": "Čist transkript bez poziva alata, zaključivanja ili tehničkih metapodataka."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+            "value": "Tiszta átirat eszközhívások, érvelés és technikai metaadatok nélkül."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Transkrip yang bersih tanpa panggilan alat, alasan, atau metadata teknis."
+            "value": "Transkrip bersih tanpa panggilan alat, penaakulan atau metadata teknikal."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+            "value": "En ren utskrift uten verktøykall, resonnement eller tekniske metadata."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uma transcrição limpa, sem chamadas de ferramentas, raciocínio ou metadados técnicos."
+            "value": "Uma transcrição limpa sem chamadas de ferramentas, raciocínio ou metadados técnicos."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Una trascrizione pulita senza chiamate di strumenti, ragionamenti o metadati tecnici."
+            "value": "O transcriere curată fără apeluri de unelte, raționament sau metadate tehnice."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czysty zapis bez wywołań narzędzi, rozumowania i metadanych technicznych."
+            "value": "Čistý prepis bez volaní nástrojov, uvažovania a technických metadát."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A clean transcript without tool calls, reasoning, or technical metadata."
+            "value": "En ren utskrift utan verktygsanrop, resonemang eller tekniska metadata."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Чистая расшифровка без вызовов инструментов, рассуждений или технических метаданных."
+            "value": "Чистий транскрипт без викликів інструментів, міркувань і технічних метаданих."
           }
         }
       }
@@ -1525,25 +1525,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exportar la conversación actual como HTML"
+            "value": "Exporta la conversa actual com a HTML"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj bieżącą rozmowę jako HTML"
+            "value": "Exportovat aktuální konverzaci jako HTML"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export current conversation as HTML"
+            "value": "Eksportér aktuel samtale som HTML"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export current conversation as HTML"
+            "value": "Εξαγωγή τρέχουσας συνομιλίας ως HTML"
           }
         },
         "es-419": {
@@ -1555,7 +1555,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export current conversation as HTML"
+            "value": "Vie nykyinen keskustelu HTML-tiedostona"
           }
         },
         "fr-CA": {
@@ -1567,67 +1567,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export current conversation as HTML"
+            "value": "ייצא את השיחה הנוכחית כ-HTML"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export current conversation as HTML"
+            "value": "वर्तमान बातचीत को HTML के रूप में एक्सपोर्ट करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export current conversation as HTML"
+            "value": "Izvezi trenutačni razgovor kao HTML"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export current conversation as HTML"
+            "value": "Jelenlegi beszélgetés exportálása HTML-ként"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekspor percakapan saat ini sebagai HTML"
+            "value": "Eksport perbualan semasa sebagai HTML"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export current conversation as HTML"
+            "value": "Eksporter gjeldende samtale som HTML"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exporte a conversa atual como HTML"
+            "value": "Exportar a conversa atual como HTML"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esporta la conversazione corrente come HTML"
+            "value": "Exportă conversația actuală ca HTML"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj bieżącą rozmowę jako HTML"
+            "value": "Exportovať aktuálnu konverzáciu ako HTML"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export current conversation as HTML"
+            "value": "Exportera aktuell konversation som HTML"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Экспортировать текущий разговор в формате HTML"
+            "value": "Експортувати поточну розмову як HTML"
           }
         }
       }
@@ -1758,25 +1758,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exportando…"
+            "value": "S'està exportant…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuję…"
+            "value": "Exportování…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exporting…"
+            "value": "Eksporterer…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exporting…"
+            "value": "Εξαγωγή…"
           }
         },
         "es-419": {
@@ -1788,79 +1788,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exporting…"
+            "value": "Viedään…"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export en cours…"
+            "value": "Exportation…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exporting…"
+            "value": "מייצא…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exporting…"
+            "value": "एक्सपोर्ट हो रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exporting…"
+            "value": "Izvozi se…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exporting…"
+            "value": "Exportálás…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengekspor…"
+            "value": "Mengeksport…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exporting…"
+            "value": "Eksporterer…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exportando…"
+            "value": "A exportar…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esportazione…"
+            "value": "Se exportă…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuję…"
+            "value": "Exportuje sa…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exporting…"
+            "value": "Exporterar…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Экспорт…"
+            "value": "Експортування…"
           }
         }
       }
@@ -1991,25 +1991,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversación exportada"
+            "value": "Conversa exportada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmowa została wyeksportowana"
+            "value": "Konverzace exportována"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation exported"
+            "value": "Samtale eksporteret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation exported"
+            "value": "Η συνομιλία εξήχθη"
           }
         },
         "es-419": {
@@ -2021,7 +2021,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation exported"
+            "value": "Keskustelu viety"
           }
         },
         "fr-CA": {
@@ -2033,37 +2033,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation exported"
+            "value": "השיחה יוצאה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation exported"
+            "value": "बातचीत एक्सपोर्ट की गई"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation exported"
+            "value": "Razgovor izvezen"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation exported"
+            "value": "Beszélgetés exportálva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percakapan diekspor"
+            "value": "Perbualan dieksport"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation exported"
+            "value": "Samtale eksportert"
           }
         },
         "pt-PT": {
@@ -2075,25 +2075,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversazione esportata"
+            "value": "Conversație exportată"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmowa została wyeksportowana"
+            "value": "Konverzácia exportovaná"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation exported"
+            "value": "Konversationen exporterades"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Разговор экспортирован."
+            "value": "Розмову експортовано"
           }
         }
       }
@@ -2224,25 +2224,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al exportar la conversación"
+            "value": "L'exportació de la conversa ha fallat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksport rozmowy nie powiódł się"
+            "value": "Export konverzace se nezdařil"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation export failed"
+            "value": "Eksport af samtale mislykkedes"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation export failed"
+            "value": "Η εξαγωγή της συνομιλίας απέτυχε"
           }
         },
         "es-419": {
@@ -2254,79 +2254,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation export failed"
+            "value": "Keskustelun vienti epäonnistui"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de l’export de la conversation"
+            "value": "L'exportation de la conversation a échoué"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation export failed"
+            "value": "ייצוא השיחה נכשל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation export failed"
+            "value": "बातचीत एक्सपोर्ट विफल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation export failed"
+            "value": "Izvoz razgovora nije uspio"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation export failed"
+            "value": "A beszélgetés exportálása sikertelen"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekspor percakapan gagal"
+            "value": "Eksport perbualan gagal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation export failed"
+            "value": "Eksport av samtale mislyktes"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na exportação da conversa"
+            "value": "Falha ao exportar a conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esportazione della conversazione non riuscita"
+            "value": "Exportul conversației a eșuat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksport rozmowy nie powiódł się"
+            "value": "Export konverzácie zlyhal"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation export failed"
+            "value": "Det gick inte att exportera konversationen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось экспортировать разговор."
+            "value": "Не вдалося експортувати розмову"
           }
         }
       }

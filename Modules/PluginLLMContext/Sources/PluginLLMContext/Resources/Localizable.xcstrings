@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld llamadas"
+            "value": "%lld crides"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld połączeń"
+            "value": "%lld volání"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld calls"
+            "value": "%lld kald"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld calls"
+            "value": "%lld κλήσεις"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld calls"
+            "value": "%lld kutsua"
           }
         },
         "fr-CA": {
@@ -632,25 +632,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld calls"
+            "value": "%lld קריאות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld calls"
+            "value": "%lld कॉल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld calls"
+            "value": "%lld poziva"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld calls"
+            "value": "%lld hívás"
           }
         },
         "ms": {
@@ -662,7 +662,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld calls"
+            "value": "%lld kall"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld chiama"
+            "value": "%lld apeluri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld połączeń"
+            "value": "%lld volaní"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld calls"
+            "value": "%lld anrop"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld звонков"
+            "value": "%lld викликів"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld compactaciones"
+            "value": "%lld compactacions"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld zagęszczenia"
+            "value": "%lld kompakcí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld compactions"
+            "value": "%lld komprimeringer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld compactions"
+            "value": "%lld συμπτύξεις"
           }
         },
         "es-419": {
@@ -852,37 +852,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld compactions"
+            "value": "%lld tiivistystä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld compactions"
+            "value": "%lld compactages"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld compactions"
+            "value": "%lld כיווצים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld compactions"
+            "value": "%lld संकुचन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld compactions"
+            "value": "%lld sažimanja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld compactions"
+            "value": "%lld tömörítés"
           }
         },
         "ms": {
@@ -894,7 +894,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld compactions"
+            "value": "%lld komprimeringer"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compattazioni %lld"
+            "value": "%lld compactări"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld zagęszczenia"
+            "value": "%lld komprimovaní"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld compactions"
+            "value": "%lld komprimeringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld уплотнений"
+            "value": "%lld стиснень"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "~%@ (estimado)"
+            "value": "~%@ (estimat)"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "~%@ (szacunkowo)"
+            "value": "~%@ (odhad)"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "~%@ (estimated)"
+            "value": "~%@ (estimeret)"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "~%@ (estimated)"
+            "value": "~%@ (εκτίμηση)"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "~%@ (estimated)"
+            "value": "~%@ (arvio)"
           }
         },
         "fr-CA": {
@@ -1096,37 +1096,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "~%@ (estimated)"
+            "value": "~%@ (מוערך)"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "~%@ (estimated)"
+            "value": "~%@ (अनुमानित)"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "~%@ (estimated)"
+            "value": "~%@ (procijenjeno)"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "~%@ (estimated)"
+            "value": "~%@ (becsült)"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "~%@ (perkiraan)"
+            "value": "~%@ (dianggarkan)"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "~%@ (estimated)"
+            "value": "~%@ (estimert)"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "~%@ (stimato)"
+            "value": "~%@ (estimat)"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "~%@ (szacunkowo)"
+            "value": "~%@ (odhad)"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "~%@ (estimated)"
+            "value": "~%@ (uppskattat)"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "~%@ (оценка)"
+            "value": "~%@ (оцінка)"
           }
         }
       }
@@ -1286,109 +1286,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se solicitó una compactación de emergencia para proteger la siguiente solicitud."
+            "value": "S'ha sol·licitat una compactació d'emergència per mantenir segura la propera sol·licitud."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby zapewnić bezpieczeństwo następnej prośbie, poproszono o awaryjne zagęszczenie."
+            "value": "Byla vyžádána nouzová kompakce, aby byl další požadavek v bezpečí."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "An emergency compaction was requested to keep the next request safe."
+            "value": "En nødkomprimering blev anmodet om for at holde den næste anmodning sikker."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "An emergency compaction was requested to keep the next request safe."
+            "value": "Ζητήθηκε έκτακτη συμπύκνωση για να παραμείνει ασφαλές το επόμενο αίτημα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se solicitó una compactación de emergencia para proteger la siguiente solicitud."
+            "value": "Se solicitó una compactación de emergencia para mantener segura la próxima solicitud."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "An emergency compaction was requested to keep the next request safe."
+            "value": "Hätätiivistys pyydettiin seuraavan pyynnön turvaamiseksi."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Une compaction d’urgence a été demandée pour sécuriser la prochaine requête."
+            "value": "Un compactage d'urgence a été demandé pour sécuriser la requête suivante."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "An emergency compaction was requested to keep the next request safe."
+            "value": "בוצע כיווץ חירום כדי לשמור על בטיחות הבקשה הבאה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "An emergency compaction was requested to keep the next request safe."
+            "value": "अगले अनुरोध को सुरक्षित रखने के लिए आपातकालीन संकुचन का अनुरोध किया गया।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "An emergency compaction was requested to keep the next request safe."
+            "value": "Zatraženo je hitno sažimanje kako bi sljedeći zahtjev bio siguran."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "An emergency compaction was requested to keep the next request safe."
+            "value": "Vészhelyzeti tömörítést kértek a következő kérés biztonsága érdekében."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pemadatan darurat diminta untuk menjaga keamanan permintaan berikutnya."
+            "value": "Pemadatan kecemasan diminta untuk memastikan permintaan seterusnya selamat."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "An emergency compaction was requested to keep the next request safe."
+            "value": "En nødkomprimering ble forespurt for å holde den neste forespørselen trygg."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uma compactação emergencial foi solicitada para manter a próxima solicitação segura."
+            "value": "Foi pedida uma compactação de emergência para manter seguro o próximo pedido."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "È stata richiesta una compattazione di emergenza per garantire la sicurezza della richiesta successiva."
+            "value": "S-a solicitat o compactare de urgență pentru a menține în siguranță următoarea cerere."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby zapewnić bezpieczeństwo następnej prośbie, poproszono o awaryjne zagęszczenie."
+            "value": "Vyžiadaná núdzová kompakcia, aby bol ďalší dopyt v bezpečí."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "An emergency compaction was requested to keep the next request safe."
+            "value": "En nödkomprimering begärdes för att hålla nästa förfrågan säker."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Было запрошено экстренное уплотнение, чтобы обеспечить безопасность следующего запроса."
+            "value": "Запитано аварійне стиснення, щоб захистити наступний запит."
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uso en segundo plano"
+            "value": "Ús en segon pla"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Użycie tła"
+            "value": "Využití na pozadí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background usage"
+            "value": "Baggrundsforbrug"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background usage"
+            "value": "Χρήση στο παρασκήνιο"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background usage"
+            "value": "Taustakäyttö"
           }
         },
         "fr-CA": {
@@ -1560,25 +1560,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background usage"
+            "value": "שימוש ברקע"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background usage"
+            "value": "पृष्ठभूमि उपयोग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background usage"
+            "value": "Korištenje u pozadini"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background usage"
+            "value": "Háttérhasználat"
           }
         },
         "ms": {
@@ -1590,37 +1590,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background usage"
+            "value": "Bakgrunnsbruk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uso em segundo plano"
+            "value": "Utilização em segundo plano"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utilizzo dello sfondo"
+            "value": "Utilizare în fundal"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Użycie tła"
+            "value": "Využitie na pozadí"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Background usage"
+            "value": "Bakgrundsanvändning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Фоновое использование"
+            "value": "Використання у фоновому режимі"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resúmenes de compactación"
+            "value": "Resums de compactació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podsumowanie zagęszczania"
+            "value": "Shrnutí kompakcí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compaction summaries"
+            "value": "Komprimeringsresuméer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compaction summaries"
+            "value": "Συνόψεις συμπύκνωσης"
           }
         },
         "es-419": {
@@ -1780,49 +1780,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compaction summaries"
+            "value": "Tiivistysyhteenvedot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Résumés de compaction"
+            "value": "Résumés de compactage"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compaction summaries"
+            "value": "סיכומי כיווץ"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compaction summaries"
+            "value": "संकुचन सारांश"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compaction summaries"
+            "value": "Sažeci sažimanja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compaction summaries"
+            "value": "Tömörítési összefoglalók"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ringkasan pemadatan"
+            "value": "Ringkasan Pemadatan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compaction summaries"
+            "value": "Komprimeringssammendrag"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Riepiloghi di compattazione"
+            "value": "Rezumate de compactare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podsumowanie zagęszczania"
+            "value": "Zhrnutia kompakcií"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compaction summaries"
+            "value": "Komprimeringssammanfattningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сводные данные по уплотнению"
+            "value": "Підсумки стиснень"
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contexto"
+            "value": "Context"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontekst"
+            "value": "Kontext"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context"
+            "value": "Kontekst"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context"
+            "value": "Πλαίσιο"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context"
+            "value": "Konteksti"
           }
         },
         "fr-CA": {
@@ -2024,25 +2024,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context"
+            "value": "הקשר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context"
+            "value": "संदर्भ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context"
+            "value": "Kontekst"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context"
+            "value": "Kontextus"
           }
         },
         "ms": {
@@ -2054,7 +2054,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context"
+            "value": "Kontekst"
           }
         },
         "pt-PT": {
@@ -2066,19 +2066,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contesto"
+            "value": "Context"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontekst"
+            "value": "Kontext"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context"
+            "value": "Kontext"
           }
         },
         "uk": {
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compactación del contexto"
+            "value": "Compactació del context"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zagęszczenie kontekstu"
+            "value": "Kompakce kontextu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context compaction"
+            "value": "Kontekstkomprimering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context compaction"
+            "value": "Συμπύκνωση πλαισίου"
           }
         },
         "es-419": {
@@ -2244,79 +2244,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context compaction"
+            "value": "Kontekstin tiivistys"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compaction du contexte"
+            "value": "Compactage du contexte"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context compaction"
+            "value": "כיווץ הקשר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context compaction"
+            "value": "संदर्भ संकुचन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context compaction"
+            "value": "Sažimanje konteksta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context compaction"
+            "value": "Kontextus tömörítése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pemadatan konteks"
+            "value": "Pemadatan Konteks"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context compaction"
+            "value": "Kontekstkomprimering"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compactação de contexto"
+            "value": "Compactação do contexto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compattazione del contesto"
+            "value": "Compactare context"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zagęszczenie kontekstu"
+            "value": "Kompakcia kontextu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context compaction"
+            "value": "Kontextkomprimering"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сжатие контекста"
+            "value": "Стиснення контексту"
           }
         }
       }
@@ -2446,25 +2446,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tendencia de uso del contexto"
+            "value": "Tendència d'ús del context"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trend użycia kontekstu"
+            "value": "Trend využití kontextu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context usage trend"
+            "value": "Trend for kontekstforbrug"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context usage trend"
+            "value": "Τάση χρήσης πλαισίου"
           }
         },
         "es-419": {
@@ -2476,79 +2476,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context usage trend"
+            "value": "Kontekstin käytön trendi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tendance d’utilisation du contexte"
+            "value": "Tendance d'utilisation du contexte"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context usage trend"
+            "value": "מגמת שימוש בהקשר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context usage trend"
+            "value": "संदर्भ उपयोग प्रवृत्ति"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context usage trend"
+            "value": "Trend korištenja konteksta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context usage trend"
+            "value": "Kontextushasználat trendje"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tren penggunaan konteks"
+            "value": "Trend Penggunaan Konteks"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context usage trend"
+            "value": "Trend for kontekstbruk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tendência de uso de contexto"
+            "value": "Tendência de utilização do contexto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Andamento dell'utilizzo del contesto"
+            "value": "Tendința de utilizare a contextului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trend użycia kontekstu"
+            "value": "Trend využitia kontextu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context usage trend"
+            "value": "Trend för kontextanvändning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Тенденция использования контекста"
+            "value": "Динаміка використання контексту"
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ventana de contexto"
+            "value": "Finestra de context"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Okno kontekstowe"
+            "value": "Okno kontextu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window"
+            "value": "Kontekstvindue"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window"
+            "value": "Παράθυρο πλαισίου"
           }
         },
         "es-419": {
@@ -2708,7 +2708,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window"
+            "value": "Konteksti-ikkuna"
           }
         },
         "fr-CA": {
@@ -2720,37 +2720,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window"
+            "value": "חלון הקשר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window"
+            "value": "संदर्भ विंडो"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window"
+            "value": "Prozor konteksta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window"
+            "value": "Kontextusablak"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jendela konteks"
+            "value": "Tetingkap konteks"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window"
+            "value": "Kontekstvindu"
           }
         },
         "pt-PT": {
@@ -2762,25 +2762,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finestra di contesto"
+            "value": "Fereastră de context"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Okno kontekstowe"
+            "value": "Okno kontextu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window"
+            "value": "Kontextfönster"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Контекстное окно"
+            "value": "Вікно контексту"
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ventana de contexto"
+            "value": "Finestra de context"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Okno kontekstowe"
+            "value": "Okno kontextu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context Window"
+            "value": "Kontekstvindue"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context Window"
+            "value": "Παράθυρο πλαισίου"
           }
         },
         "es-419": {
@@ -2940,7 +2940,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context Window"
+            "value": "Konteksti-ikkuna"
           }
         },
         "fr-CA": {
@@ -2952,37 +2952,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context Window"
+            "value": "חלון הקשר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context Window"
+            "value": "संदर्भ विंडो"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context Window"
+            "value": "Prozor konteksta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context Window"
+            "value": "Kontextusablak"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jendela Konteks"
+            "value": "Tetingkap Konteks"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context Window"
+            "value": "Kontekstvindu"
           }
         },
         "pt-PT": {
@@ -2994,25 +2994,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finestra di contesto"
+            "value": "Fereastră de context"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Okno kontekstowe"
+            "value": "Okno kontextu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context Window"
+            "value": "Kontextfönster"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Контекстное окно"
+            "value": "Вікно контексту"
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El tamaño de la ventana de contexto es desconocido"
+            "value": "La mida de la finestra de context és desconeguda"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmiar okna kontekstowego jest nieznany"
+            "value": "Velikost okna kontextu není známa"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window size is unknown"
+            "value": "Størrelsen på kontekstvinduet er ukendt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window size is unknown"
+            "value": "Το μέγεθος του παραθύρου πλαισίου είναι άγνωστο"
           }
         },
         "es-419": {
@@ -3172,49 +3172,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window size is unknown"
+            "value": "Konteksti-ikkunan kokoa ei tiedetä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Taille de la fenêtre de contexte inconnue"
+            "value": "La taille de la fenêtre de contexte est inconnue"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window size is unknown"
+            "value": "גודל חלון ההקשר אינו ידוע"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window size is unknown"
+            "value": "संदर्भ विंडो का आकार अज्ञात है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window size is unknown"
+            "value": "Veličina prozora konteksta nije poznata"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window size is unknown"
+            "value": "A kontextusablak mérete ismeretlen"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ukuran jendela konteks tidak diketahui"
+            "value": "Saiz tetingkap konteks tidak diketahui"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window size is unknown"
+            "value": "Størrelsen på kontekstvinduet er ukjent"
           }
         },
         "pt-PT": {
@@ -3226,25 +3226,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La dimensione della finestra di contesto è sconosciuta"
+            "value": "Dimensiunea ferestrei de context este necunoscută"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmiar okna kontekstowego jest nieznany"
+            "value": "Veľkosť okna kontextu nie je známa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window size is unknown"
+            "value": "Storleken på kontextfönstret är okänd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Размер контекстного окна неизвестен."
+            "value": "Розмір вікна контексту невідомий"
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ventana de contexto: %@ tokens"
+            "value": "Finestra de context: %@ tokens"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Okno kontekstowe: %@ tokeny"
+            "value": "Okno kontextu: %@ tokenů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window: %@ tokens"
+            "value": "Kontekstvindue: %@ tokens"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window: %@ tokens"
+            "value": "Παράθυρο πλαισίου: %@ διακριτικά"
           }
         },
         "es-419": {
@@ -3404,7 +3404,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window: %@ tokens"
+            "value": "Konteksti-ikkuna: %@ tokenia"
           }
         },
         "fr-CA": {
@@ -3416,37 +3416,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window: %@ tokens"
+            "value": "חלון הקשר: %@ אסימונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window: %@ tokens"
+            "value": "संदर्भ विंडो: %@ टोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window: %@ tokens"
+            "value": "Prozor konteksta: %@ tokena"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window: %@ tokens"
+            "value": "Kontextusablak: %@ token"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jendela konteks: %@ token"
+            "value": "Tetingkap konteks: %@ token"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window: %@ tokens"
+            "value": "Kontekstvindu: %@ tokens"
           }
         },
         "pt-PT": {
@@ -3458,25 +3458,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finestra di contesto: %@ token"
+            "value": "Fereastră de context: %@ tokenuri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Okno kontekstowe: %@ tokeny"
+            "value": "Okno kontextu: %@ tokenov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context window: %@ tokens"
+            "value": "Kontextfönster: %@ tokens"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Контекстное окно: токены %@"
+            "value": "Вікно контексту: %@ токенів"
           }
         }
       }
@@ -3606,67 +3606,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contexto: desconocido"
+            "value": "Context: desconegut"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontekst: nieznany"
+            "value": "Kontext: Neznámý"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context: Unknown"
+            "value": "Kontekst: Ukendt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context: Unknown"
+            "value": "Πλαίσιο: Άγνωστο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contexto: desconocido"
+            "value": "Contexto: Desconocido"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context: Unknown"
+            "value": "Konteksti: Tuntematon"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contexte : inconnu"
+            "value": "Contexte : Inconnu"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context: Unknown"
+            "value": "הקשר: לא ידוע"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context: Unknown"
+            "value": "संदर्भ: अज्ञात"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context: Unknown"
+            "value": "Kontekst: Nepoznato"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context: Unknown"
+            "value": "Kontextus: Ismeretlen"
           }
         },
         "ms": {
@@ -3678,7 +3678,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context: Unknown"
+            "value": "Kontekst: Ukjent"
           }
         },
         "pt-PT": {
@@ -3690,25 +3690,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contesto: sconosciuto"
+            "value": "Context: Necunoscut"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontekst: nieznany"
+            "value": "Kontext: Neznámy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Context: Unknown"
+            "value": "Kontext: Okänd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Контекст: Неизвестен"
+            "value": "Контекст: Невідомо"
           }
         }
       }
@@ -3838,25 +3838,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversación compactada"
+            "value": "Conversa compactada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmowa zagęszczona"
+            "value": "Konverzace zkompaktována"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation compacted"
+            "value": "Samtale komprimeret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation compacted"
+            "value": "Η συνομιλία συμπυκνώθηκε"
           }
         },
         "es-419": {
@@ -3868,7 +3868,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation compacted"
+            "value": "Keskustelu tiivistetty"
           }
         },
         "fr-CA": {
@@ -3880,37 +3880,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation compacted"
+            "value": "השיחה כווצה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation compacted"
+            "value": "बातचीत संकुचित की गई"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation compacted"
+            "value": "Razgovor sažet"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation compacted"
+            "value": "Beszélgetés tömörítve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percakapan menjadi padat"
+            "value": "Perbualan dipadatkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation compacted"
+            "value": "Samtale komprimert"
           }
         },
         "pt-PT": {
@@ -3922,25 +3922,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversazione compattata"
+            "value": "Conversație compactată"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmowa zagęszczona"
+            "value": "Konverzácia skompaktnená"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation compacted"
+            "value": "Konversation komprimerad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Разговор сжат"
+            "value": "Розмову стиснуто"
           }
         }
       }
@@ -4070,109 +4070,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Títulos de conversación"
+            "value": "Títols de les converses"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tytuły rozmów"
+            "value": "Názvy konverzací"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation titles"
+            "value": "Samtaleoverskrifter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation titles"
+            "value": "Τίτλοι συνομιλιών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Títulos de conversación"
+            "value": "Títulos de las conversaciones"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation titles"
+            "value": "Keskustelujen otsikot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Titres de conversation"
+            "value": "Titres des conversations"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation titles"
+            "value": "כותרות שיחות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation titles"
+            "value": "बातचीत शीर्षक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation titles"
+            "value": "Naslovi razgovora"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation titles"
+            "value": "Beszélgetéscímek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Judul percakapan"
+            "value": "Tajuk Perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation titles"
+            "value": "Samtaleoverskrifter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Títulos de conversas"
+            "value": "Títulos das conversas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Titoli delle conversazioni"
+            "value": "Titluri de conversații"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tytuły rozmów"
+            "value": "Názvy konverzácií"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation titles"
+            "value": "Konversationstitlar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Заголовки разговоров"
+            "value": "Заголовки розмов"
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emergencia"
+            "value": "Emergència"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Awaryjne"
+            "value": "Nouzové"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emergency"
+            "value": "Nødsituation"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emergency"
+            "value": "Έκτακτη ανάγκη"
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emergency"
+            "value": "Hätätilanne"
           }
         },
         "fr-CA": {
@@ -4344,37 +4344,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emergency"
+            "value": "חירום"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emergency"
+            "value": "आपातकाल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emergency"
+            "value": "Hitno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emergency"
+            "value": "Vészhelyzet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Darurat"
+            "value": "Kecemasan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emergency"
+            "value": "Nød"
           }
         },
         "pt-PT": {
@@ -4386,25 +4386,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emergenza"
+            "value": "Urgență"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Awaryjne"
+            "value": "Núdzové"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emergency"
+            "value": "Nödläge"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Чрезвычайная ситуация"
+            "value": "Аварійне"
           }
         }
       }
@@ -4534,79 +4534,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimado"
+            "value": "estimat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "szacunkowy"
+            "value": "odhadnuto"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "estimated"
+            "value": "estimeret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "estimated"
+            "value": "εκτιμώμενο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimado"
+            "value": "estimado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "estimated"
+            "value": "arvioitu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimé"
+            "value": "estimé"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "estimated"
+            "value": "מוערך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "estimated"
+            "value": "अनुमानित"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "estimated"
+            "value": "procijenjeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "estimated"
+            "value": "becsült"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "diperkirakan"
+            "value": "dianggarkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "estimated"
+            "value": "estimert"
           }
         },
         "pt-PT": {
@@ -4618,25 +4618,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "stimato"
+            "value": "estimat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "szacunkowy"
+            "value": "odhadnuté"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "estimated"
+            "value": "uppskattat"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "оцененный"
+            "value": "оціночно"
           }
         }
       }
@@ -4772,19 +4772,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szacowany wkład"
+            "value": "Odhadovaný vstup"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input"
+            "value": "Anslået input"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input"
+            "value": "Εκτιμώμενη είσοδος"
           }
         },
         "es-419": {
@@ -4796,7 +4796,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input"
+            "value": "Arvioitu syöte"
           }
         },
         "fr-CA": {
@@ -4808,37 +4808,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input"
+            "value": "קלט משוער"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input"
+            "value": "अनुमानित इनपुट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input"
+            "value": "Procijenjeni unos"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input"
+            "value": "Becsült bemenet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perkiraan masukan"
+            "value": "Input dianggarkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input"
+            "value": "Anslått inndata"
           }
         },
         "pt-PT": {
@@ -4850,25 +4850,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ingresso stimato"
+            "value": "Intrare estimată"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szacowany wkład"
+            "value": "Odhadovaný vstup"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input"
+            "value": "Uppskattad inmatning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Предполагаемый вклад"
+            "value": "Оцінені вхідні дані"
           }
         }
       }
@@ -4998,109 +4998,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Entrada estimada: %@ / %@ ventana de contexto"
+            "value": "Entrada estimada: %@ / %@ de finestra de context"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szacowane dane wejściowe: okno kontekstowe %@ / %@"
+            "value": "Odhadovaný vstup: %@ / %@ okna kontextu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ / %@ context window"
+            "value": "Anslået input: %@ / %@ kontekstvindue"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ / %@ context window"
+            "value": "Εκτιμώμενη είσοδος: %@ / %@ παράθυρο πλαισίου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Entrada estimada: %@ / %@ ventana de contexto"
+            "value": "Entrada estimada: %@ / %@ de ventana de contexto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ / %@ context window"
+            "value": "Arvioitu syöte: %@ / %@ konteksti-ikkunasta"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Entrée estimée : %@ / %@ fenêtre de contexte"
+            "value": "Entrée estimée : %@ / %@ de fenêtre de contexte"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ / %@ context window"
+            "value": "קלט משוער: %@ / %@ מחלון ההקשר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ / %@ context window"
+            "value": "अनुमानित इनपुट: %@ / %@ संदर्भ विंडो"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ / %@ context window"
+            "value": "Procijenjeni unos: %@ / %@ prozora konteksta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ / %@ context window"
+            "value": "Becsült bemenet: %@ / %@ kontextusablak"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perkiraan masukan: %@ / %@ jendela konteks"
+            "value": "Input dianggarkan: %@ / %@ tetingkap konteks"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ / %@ context window"
+            "value": "Anslått inndata: %@ / %@ kontekstvindu"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Entrada estimada: janela de contexto %@ / %@"
+            "value": "Entrada estimada: %@ / %@ da janela de contexto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input stimato: %@ / %@ finestra di contesto"
+            "value": "Intrare estimată: %@ / %@ fereastră de context"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szacowane dane wejściowe: okno kontekstowe %@ / %@"
+            "value": "Odhadovaný vstup: %@ / %@ okna kontextu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ / %@ context window"
+            "value": "Uppskattad inmatning: %@ / %@ kontextfönster"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Предполагаемый ввод: контекстное окно %@ / %@"
+            "value": "Оцінені вхідні дані: %@ / %@ вікна контексту"
           }
         }
       }
@@ -5236,19 +5236,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szacowany wkład: %@ tokenów"
+            "value": "Odhadovaný vstup: %@ tokenů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ tokens"
+            "value": "Anslået input: %@ tokens"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ tokens"
+            "value": "Εκτιμώμενη είσοδος: %@ διακριτικά"
           }
         },
         "es-419": {
@@ -5260,7 +5260,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ tokens"
+            "value": "Arvioitu syöte: %@ tokenia"
           }
         },
         "fr-CA": {
@@ -5272,37 +5272,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ tokens"
+            "value": "קלט משוער: %@ אסימונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ tokens"
+            "value": "अनुमानित इनपुट: %@ टोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ tokens"
+            "value": "Procijenjeni unos: %@ tokena"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ tokens"
+            "value": "Becsült bemenet: %@ token"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perkiraan masukan: %@ token"
+            "value": "Input dianggarkan: %@ token"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ tokens"
+            "value": "Anslått inndata: %@ tokens"
           }
         },
         "pt-PT": {
@@ -5314,25 +5314,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ingresso stimato: %@ token"
+            "value": "Intrare estimată: %@ tokenuri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szacowany wkład: %@ tokenów"
+            "value": "Odhadovaný vstup: %@ tokenov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated input: %@ tokens"
+            "value": "Uppskattad inmatning: %@ tokens"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Предполагаемый ввод: %@ токенов"
+            "value": "Оцінені вхідні дані: %@ токенів"
           }
         }
       }
@@ -5462,79 +5462,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Presupuesto de entrada"
+            "value": "pressupost d'entrada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "budżet wejściowy"
+            "value": "vstupní rozpočet"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "input budget"
+            "value": "inputbudget"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "input budget"
+            "value": "προϋπολογισμός εισόδου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Presupuesto de entrada"
+            "value": "presupuesto de entrada"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "input budget"
+            "value": "syötebudjetti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Budget d’entrée"
+            "value": "budget d'entrée"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "input budget"
+            "value": "תקציב קלט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "input budget"
+            "value": "इनपुट बजट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "input budget"
+            "value": "proračun unosa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "input budget"
+            "value": "bemeneti keret"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "anggaran masukan"
+            "value": "bajet input"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "input budget"
+            "value": "inndatabudsjett"
           }
         },
         "pt-PT": {
@@ -5546,25 +5546,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "bilancio in ingresso"
+            "value": "buget de intrare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "budżet wejściowy"
+            "value": "vstupný rozpočet"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "input budget"
+            "value": "inmatningsbudget"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "входной бюджет"
+            "value": "бюджет входу"
           }
         }
       }
@@ -5694,109 +5694,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Herencia"
+            "value": "Heredat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dziedzictwo"
+            "value": "Starší"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Legacy"
+            "value": "Ældre"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Legacy"
+            "value": "Παλαιό"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Herencia"
+            "value": "Heredado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Legacy"
+            "value": "Vanha"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ancien"
+            "value": "Hérité"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Legacy"
+            "value": "ישן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Legacy"
+            "value": "लीगेसी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Legacy"
+            "value": "Naslijeđeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Legacy"
+            "value": "Örökölt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Warisan"
+            "value": "Legasi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Legacy"
+            "value": "Eldre"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Legado"
+            "value": "Herdado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eredità"
+            "value": "Moștenit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dziedzictwo"
+            "value": "Starší"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Legacy"
+            "value": "Äldre"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Наследие"
+            "value": "Застаріле"
           }
         }
       }
@@ -5926,25 +5926,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Presupuesto de entrada de LLMContext"
+            "value": "Pressupost d'entrada de LLMContext"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Budżet wejściowy LLMContext"
+            "value": "Vstupní rozpočet LLMContext"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLMContext input budget"
+            "value": "LLMContext-inputbudget"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLMContext input budget"
+            "value": "Προϋπολογισμός εισόδου LLMContext"
           }
         },
         "es-419": {
@@ -5956,79 +5956,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLMContext input budget"
+            "value": "LLMContext-syötebudjetti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Budget d’entrée LLMContext"
+            "value": "Budget d'entrée LLMContext"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLMContext input budget"
+            "value": "תקציב קלט LLMContext"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLMContext input budget"
+            "value": "LLMContext इनपुट बजट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLMContext input budget"
+            "value": "Proračun unosa LLMContext"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLMContext input budget"
+            "value": "LLMContext bemeneti keret"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anggaran masukan LLMContext"
+            "value": "Bajet input LLMContext"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLMContext input budget"
+            "value": "LLMContext-inndatabudsjett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Orçamento de entrada LLMContext"
+            "value": "Orçamento de entrada do LLMContext"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Budget di input di LLMContext"
+            "value": "Buget de intrare LLMContext"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Budżet wejściowy LLMContext"
+            "value": "Vstupný rozpočet LLMContext"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "LLMContext input budget"
+            "value": "LLMContext-inmatningsbudget"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Входной бюджет LLMContext"
+            "value": "Бюджет входу LLMContext"
           }
         }
       }
@@ -6158,25 +6158,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Máx"
+            "value": "Màx"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maks"
+            "value": "Max"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max"
+            "value": "Maks"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max"
+            "value": "Μέγ"
           }
         },
         "es-419": {
@@ -6188,7 +6188,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max"
+            "value": "Maks"
           }
         },
         "fr-CA": {
@@ -6200,19 +6200,19 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max"
+            "value": "מקס"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max"
+            "value": "अधिकतम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max"
+            "value": "Maks"
           }
         },
         "hu": {
@@ -6230,25 +6230,25 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Max"
+            "value": "Maks"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Máx."
+            "value": "Máx"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Massimo"
+            "value": "Max"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maks"
+            "value": "Max"
           }
         },
         "sv": {
@@ -6408,7 +6408,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Min"
+            "value": "Ελάχ"
           }
         },
         "es-419": {
@@ -6432,13 +6432,13 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Min"
+            "value": "מין"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Min"
+            "value": "न्यूनतम"
           }
         },
         "hr": {
@@ -6456,7 +6456,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimal"
+            "value": "Min"
           }
         },
         "nb": {
@@ -6468,13 +6468,13 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mínimo"
+            "value": "Mín"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "minimo"
+            "value": "Min"
           }
         },
         "sk": {
@@ -6492,7 +6492,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Мин"
+            "value": "Мін"
           }
         }
       }
@@ -6622,109 +6622,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ventana del modelo desconocida; se usa %@ como respaldo."
+            "value": "Finestra del model desconeguda; s'utilitza un valor alternatiu de %@."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Okno modelu nieznane; używając rezerwy %@."
+            "value": "Okno modelu neznámé; používá se náhradní hodnota %@."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model window unknown; using a %@ fallback."
+            "value": "Ukendt modelvindue; bruger en %@-erstatning."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model window unknown; using a %@ fallback."
+            "value": "Άγνωστο παράθυρο μοντέλου· χρήση εφεδρικής τιμής %@."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ventana del modelo desconocida; se usa %@ como respaldo."
+            "value": "Ventana del modelo desconocida; se usa un valor alternativo de %@."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model window unknown; using a %@ fallback."
+            "value": "Mallin ikkuna tuntematon; käytetään %@-varavaihtoehtoa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fenêtre du modèle inconnue ; utilisation de %@ comme repli."
+            "value": "Fenêtre du modèle inconnue ; utilisation d'une valeur de repli de %@."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model window unknown; using a %@ fallback."
+            "value": "חלון המודל לא ידוע; משתמש בגיבוי של %@."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model window unknown; using a %@ fallback."
+            "value": "मॉडल विंडो अज्ञात; %@ का फ़ॉलबैक उपयोग हो रहा है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model window unknown; using a %@ fallback."
+            "value": "Prozor modela nepoznat; koristi se rezervna vrijednost %@."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model window unknown; using a %@ fallback."
+            "value": "Ismeretlen modellablak; %@ tartalékérték használata."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jendela model tidak diketahui; menggunakan %@ cadangan."
+            "value": "Tetingkap model tidak diketahui; menggunakan sandaran %@."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model window unknown; using a %@ fallback."
+            "value": "Ukjent modellvindu; bruker en %@-reserve."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Janela do modelo desconhecida; usando um substituto %@."
+            "value": "Janela do modelo desconhecida; a usar um valor alternativo de %@."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finestra del modello sconosciuta; utilizzando un %@ fallback."
+            "value": "Fereastră de model necunoscută; se folosește o valoare de rezervă de %@."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Okno modelu nieznane; używając rezerwy %@."
+            "value": "Okno modelu neznáme; používa sa náhradná hodnota %@."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model window unknown; using a %@ fallback."
+            "value": "Okänt modellfönster; använder en reserv på %@."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Окно модели неизвестно; используя запасной вариант %@."
+            "value": "Вікно моделі невідоме; використовується резервне значення %@."
           }
         }
       }
@@ -6854,7 +6854,7 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "red"
+            "value": "net"
           }
         },
         "cs": {
@@ -6866,25 +6866,25 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "net"
+            "value": "netto"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "net"
+            "value": "καθαρό"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "red"
+            "value": "neto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "net"
+            "value": "netto"
           }
         },
         "fr-CA": {
@@ -6896,25 +6896,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "net"
+            "value": "נטו"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "net"
+            "value": "नेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "net"
+            "value": "neto"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "net"
+            "value": "nettó"
           }
         },
         "ms": {
@@ -6926,7 +6926,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "net"
+            "value": "netto"
           }
         },
         "pt-PT": {
@@ -6938,7 +6938,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "netto"
+            "value": "net"
           }
         },
         "sk": {
@@ -6950,13 +6950,13 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "net"
+            "value": "netto"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "сеть"
+            "value": "чистий"
           }
         }
       }
@@ -7086,25 +7086,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay datos de uso de tokens"
+            "value": "Encara no hi ha dades d'ús de tokens"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak jeszcze danych o użyciu tokena"
+            "value": "Zatím žádná data o využití tokenů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No token usage data yet"
+            "value": "Ingen tokenforbrugsdata endnu"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No token usage data yet"
+            "value": "Δεν υπάρχουν ακόμη δεδομένα χρήσης διακριτικών"
           }
         },
         "es-419": {
@@ -7116,37 +7116,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No token usage data yet"
+            "value": "Ei vielä tokenien käyttötietoja"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pas encore de données d’utilisation de jetons"
+            "value": "Pas encore de données d'utilisation des jetons"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No token usage data yet"
+            "value": "אין עדיין נתוני שימוש באסימונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No token usage data yet"
+            "value": "अभी तक कोई टोकन उपयोग डेटा नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No token usage data yet"
+            "value": "Još nema podataka o korištenju tokena"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No token usage data yet"
+            "value": "Még nincsenek tokenhasználati adatok"
           }
         },
         "ms": {
@@ -7158,37 +7158,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No token usage data yet"
+            "value": "Ingen tokenbruksdata ennå"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ainda não há dados de uso de token"
+            "value": "Ainda não há dados de utilização de tokens"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ancora nessun dato sull'utilizzo del token"
+            "value": "Încă nu există date de utilizare a tokenurilor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak jeszcze danych o użyciu tokena"
+            "value": "Zatiaľ žiadne údaje o využití tokenov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No token usage data yet"
+            "value": "Ingen tokenanvändningsdata än"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Данных об использовании токена пока нет."
+            "value": "Ще немає даних про використання токенів"
           }
         }
       }
@@ -7318,25 +7318,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay historial de uso"
+            "value": "Encara no hi ha historial d'ús"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze historii użytkowania"
+            "value": "Zatím žádná historie využití"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No usage history yet"
+            "value": "Ingen brugshistorik endnu"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No usage history yet"
+            "value": "Δεν υπάρχει ακόμη ιστορικό χρήσης"
           }
         },
         "es-419": {
@@ -7348,79 +7348,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No usage history yet"
+            "value": "Ei vielä käyttöhistoriaa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pas encore d’historique d’utilisation"
+            "value": "Pas encore d'historique d'utilisation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No usage history yet"
+            "value": "אין עדיין היסטוריית שימוש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No usage history yet"
+            "value": "अभी तक कोई उपयोग इतिहास नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No usage history yet"
+            "value": "Još nema povijesti korištenja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No usage history yet"
+            "value": "Még nincs használati előzmény"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ada riwayat penggunaan"
+            "value": "Belum ada sejarah penggunaan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No usage history yet"
+            "value": "Ingen brukshistorikk ennå"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ainda não há histórico de uso"
+            "value": "Ainda não há histórico de utilização"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna cronologia di utilizzo ancora"
+            "value": "Încă nu există istoric de utilizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze historii użytkowania"
+            "value": "Zatiaľ žiadna história využitia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No usage history yet"
+            "value": "Ingen användningshistorik än"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Истории использования пока нет"
+            "value": "Ще немає історії використання"
           }
         }
       }
@@ -7550,25 +7550,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Solicitudes"
+            "value": "Sol·licituds"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żądania"
+            "value": "Požadavky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "Anmodninger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "Αιτήματα"
           }
         },
         "es-419": {
@@ -7580,7 +7580,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "Pyynnöt"
           }
         },
         "fr-CA": {
@@ -7592,25 +7592,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "בקשות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "अनुरोध"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "Zahtjevi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "Kérések"
           }
         },
         "ms": {
@@ -7622,37 +7622,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "Forespørsler"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Solicitações"
+            "value": "Pedidos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Richieste"
+            "value": "Cereri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żądania"
+            "value": "Požiadavky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requests"
+            "value": "Förfrågningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Запросы"
+            "value": "Запити"
           }
         }
       }
@@ -7782,25 +7782,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reintentar"
+            "value": "Torna-ho a provar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spróbuj ponownie"
+            "value": "Zkusit znovu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Prøv igen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Επανάληψη"
           }
         },
         "es-419": {
@@ -7812,7 +7812,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Yritä uudelleen"
           }
         },
         "fr-CA": {
@@ -7824,37 +7824,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "נסה שוב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "पुनः प्रयास करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Pokušaj ponovno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Újrapróbálás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Coba lagi"
+            "value": "Cuba lagi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Prøv igjen"
           }
         },
         "pt-PT": {
@@ -7866,25 +7866,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Riprova"
+            "value": "Reîncearcă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spróbuj ponownie"
+            "value": "Skúsiť znova"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Försök igen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Повторить попытку"
+            "value": "Повторити"
           }
         }
       }
@@ -8014,25 +8014,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guardar como imagen"
+            "value": "Desa com a imatge"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz jako obraz"
+            "value": "Uložit jako obrázek"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save as image"
+            "value": "Gem som billede"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save as image"
+            "value": "Αποθήκευση ως εικόνα"
           }
         },
         "es-419": {
@@ -8044,7 +8044,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save as image"
+            "value": "Tallenna kuvana"
           }
         },
         "fr-CA": {
@@ -8056,67 +8056,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save as image"
+            "value": "שמור כתמונה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save as image"
+            "value": "छवि के रूप में सहेजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save as image"
+            "value": "Spremi kao sliku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save as image"
+            "value": "Mentés képként"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Simpan sebagai gambar"
+            "value": "Simpan sebagai imej"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save as image"
+            "value": "Lagre som bilde"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salvar como imagem"
+            "value": "Guardar como imagem"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salva come immagine"
+            "value": "Salvează ca imagine"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz jako obraz"
+            "value": "Uložiť ako obrázok"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save as image"
+            "value": "Spara som bild"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сохранить как изображение"
+            "value": "Зберегти як зображення"
           }
         }
       }
@@ -8246,25 +8246,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guardado"
+            "value": "Desat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisano"
+            "value": "Uloženo"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved"
+            "value": "Gemt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved"
+            "value": "Αποθηκεύτηκε"
           }
         },
         "es-419": {
@@ -8276,7 +8276,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved"
+            "value": "Tallennettu"
           }
         },
         "fr-CA": {
@@ -8288,25 +8288,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved"
+            "value": "נשמר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved"
+            "value": "सहेजा गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved"
+            "value": "Spremljeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved"
+            "value": "Mentve"
           }
         },
         "ms": {
@@ -8318,37 +8318,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved"
+            "value": "Lagret"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salvo"
+            "value": "Guardado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salvato"
+            "value": "Salvat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisano"
+            "value": "Uložené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saved"
+            "value": "Sparat"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сохранено"
+            "value": "Збережено"
           }
         }
       }
@@ -8478,109 +8478,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Algunos valores se estiman localmente porque el proveedor no informó del uso."
+            "value": "Alguns punts s'estimen localment perquè el proveïdor no ha informat de l'ús."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niektóre punkty są szacowane lokalnie, ponieważ dostawca nie zgłosił użycia."
+            "value": "Některé body se odhadují lokálně, protože poskytovatel nenahlásil využití."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Some points are estimated locally because the provider did not report usage."
+            "value": "Nogle punkter estimeres lokalt, fordi udbyderen ikke rapporterede forbrug."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Some points are estimated locally because the provider did not report usage."
+            "value": "Ορισμένα σημεία εκτιμώνται τοπικά επειδή ο πάροχος δεν ανέφερε χρήση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Algunos valores se estiman localmente porque el proveedor no informó del uso."
+            "value": "Algunos puntos se estiman localmente porque el proveedor no ha informado del uso."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Some points are estimated locally because the provider did not report usage."
+            "value": "Jotkin pisteet arvioidaan paikallisesti, koska palveluntarjoaja ei ilmoittanut käyttöä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Certains points sont estimés localement, car le fournisseur n’a pas signalé d’utilisation."
+            "value": "Certains points sont estimés localement car le fournisseur n'a pas signalé d'utilisation."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Some points are estimated locally because the provider did not report usage."
+            "value": "חלק מהנקודות מוערכות מקומית מכיוון שהספק לא דיווח על שימוש."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Some points are estimated locally because the provider did not report usage."
+            "value": "कुछ बिंदु स्थानीय रूप से अनुमानित हैं क्योंकि प्रदाता ने उपयोग रिपोर्ट नहीं किया।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Some points are estimated locally because the provider did not report usage."
+            "value": "Neke su točke procijenjene lokalno jer pružatelj nije prijavio korištenje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Some points are estimated locally because the provider did not report usage."
+            "value": "Egyes pontok helyben becsültek, mert a szolgáltató nem jelzett használatot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beberapa poin diperkirakan secara lokal karena penyedia tidak melaporkan penggunaan."
+            "value": "Sesetengah titik dianggarkan secara setempat kerana pembekal tidak melaporkan penggunaan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Some points are estimated locally because the provider did not report usage."
+            "value": "Noen punkter estimeres lokalt fordi leverandøren ikke rapporterte bruk."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alguns pontos são estimados localmente porque o provedor não informou o uso."
+            "value": "Alguns pontos são estimados localmente porque o fornecedor não comunicou a utilização."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alcuni punti sono stimati localmente perché il fornitore non ha segnalato l'utilizzo."
+            "value": "Unele puncte sunt estimate local pentru că furnizorul nu a raportat utilizarea."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niektóre punkty są szacowane lokalnie, ponieważ dostawca nie zgłosił użycia."
+            "value": "Niektoré body sa odhadujú lokálne, pretože poskytovateľ nenahlásil využitie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Some points are estimated locally because the provider did not report usage."
+            "value": "Vissa punkter uppskattas lokalt eftersom leverantören inte rapporterade användning."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Некоторые баллы оцениваются локально, поскольку поставщик не сообщил об использовании."
+            "value": "Деякі точки оцінюються локально, оскільки провайдер не повідомив про використання."
           }
         }
       }
@@ -8710,109 +8710,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los resúmenes y títulos se generan fuera del turno de conversación, por lo que no forman parte de la curva de contexto anterior."
+            "value": "Els resums i els títols s'executen fora del torn de conversa, així que no formen part de la corba de context anterior."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podsumowania i tytuły wykraczają poza turę konwersacji, więc nie są częścią powyższej krzywej kontekstu."
+            "value": "Shrnutí a názvy běží mimo tah konverzace, takže nejsou součástí výše uvedené křivky kontextu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summaries and titles run outside the conversation turn, so they are not part of the context curve above."
+            "value": "Resuméer og titler kører uden for samtaleturen og er derfor ikke en del af kontekstkurven ovenfor."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summaries and titles run outside the conversation turn, so they are not part of the context curve above."
+            "value": "Οι περιλήψεις και οι τίτλοι εκτελούνται εκτός του γύρου συνομιλίας, επομένως δεν αποτελούν μέρος της παραπάνω καμπύλης περιβάλλοντος."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los resúmenes y títulos se generan fuera del turno de conversación, por lo que no forman parte de la curva de contexto anterior."
+            "value": "Los resúmenes y los títulos se ejecutan fuera del turno de conversación, por lo que no forman parte de la curva de contexto anterior."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summaries and titles run outside the conversation turn, so they are not part of the context curve above."
+            "value": "Yhteenvedot ja otsikot suoritetaan keskusteluvuoron ulkopuolella, joten ne eivät kuulu yllä olevaan kontekstikäyrään."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les résumés et les titres sont générés en dehors du tour de conversation ; ils ne font donc pas partie de la courbe de contexte ci-dessus."
+            "value": "Les résumés et les titres s'exécutent en dehors du tour de conversation, ils ne font donc pas partie de la courbe de contexte ci-dessus."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summaries and titles run outside the conversation turn, so they are not part of the context curve above."
+            "value": "התקצירים והכותרות פועלים מחוץ לתור השיחה, ולכן אינם חלק מעקומת ההקשר שלמעלה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summaries and titles run outside the conversation turn, so they are not part of the context curve above."
+            "value": "सारांश और शीर्षक बातचीत के टर्न के बाहर चलते हैं, इसलिए वे ऊपर वक्र का हिस्सा नहीं हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summaries and titles run outside the conversation turn, so they are not part of the context curve above."
+            "value": "Sažeci i naslovi izvršavaju se izvan kruga razgovora pa nisu dio gornje krivulje konteksta."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summaries and titles run outside the conversation turn, so they are not part of the context curve above."
+            "value": "Az összefoglalók és címek a beszélgetési körön kívül futnak, ezért nem részei a fenti kontextusgörbének."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ringkasan dan judul berada di luar giliran percakapan, sehingga bukan bagian dari kurva konteks di atas."
+            "value": "Ringkasan dan tajuk berjalan di luar pusingan perbualan, jadi ia bukan sebahagian daripada lengkung konteks di atas."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summaries and titles run outside the conversation turn, so they are not part of the context curve above."
+            "value": "Sammendrag og titler kjøres utenfor samtalerunden og er derfor ikke en del av kontekstkurven ovenfor."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resumos e títulos ficam fora do turno da conversa, portanto não fazem parte da curva de contexto acima."
+            "value": "Os resumos e títulos são executados fora do turno da conversa, pelo que não fazem parte da curva de contexto acima."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Riepiloghi e titoli si svolgono al di fuori del turno di conversazione, quindi non fanno parte della curva di contesto sopra."
+            "value": "Rezumatele și titlurile rulează în afara turei conversației, așa că nu fac parte din curba de context de mai sus."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podsumowania i tytuły wykraczają poza turę konwersacji, więc nie są częścią powyższej krzywej kontekstu."
+            "value": "Zhrnutia a názvy sa spúšťajú mimo kola konverzácie, takže nie sú súčasťou vyššie uvedenej krivky kontextu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summaries and titles run outside the conversation turn, so they are not part of the context curve above."
+            "value": "Sammanfattningar och titlar körs utanför konversationsomgången och ingår därför inte i kontextkurvan ovan."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Резюме и заголовки выходят за рамки разговора, поэтому они не являются частью контекстной кривой выше."
+            "value": "Підсумки та заголовки виконуються поза межами ходу розмови, тому вони не входять до наведеної вище кривої контексту."
           }
         }
       }
@@ -8942,25 +8942,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "coste del resumen"
+            "value": "cost del resum"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "koszt sumaryczny"
+            "value": "náklady na shrnutí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "summary cost"
+            "value": "omkostning for opsummering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "summary cost"
+            "value": "κόστος σύνοψης"
           }
         },
         "es-419": {
@@ -8972,7 +8972,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "summary cost"
+            "value": "tiivistelmän kustannus"
           }
         },
         "fr-CA": {
@@ -8984,67 +8984,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "summary cost"
+            "value": "עלות התקציר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "summary cost"
+            "value": "सारांश लागत"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "summary cost"
+            "value": "trošak sažetka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "summary cost"
+            "value": "összefoglaló költsége"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "ringkasan biaya"
+            "value": "kos ringkasan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "summary cost"
+            "value": "kostnad for sammendrag"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "custo resumido"
+            "value": "custo do resumo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "costo riepilogativo"
+            "value": "costul rezumatului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "koszt sumaryczny"
+            "value": "náklady na zhrnutie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "summary cost"
+            "value": "sammanfattningskostnad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "сводная стоимость"
+            "value": "вартість підсумку"
           }
         }
       }
@@ -9174,25 +9174,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelo de resumen"
+            "value": "Model de resum"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model podsumowujący"
+            "value": "Model shrnutí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summary model"
+            "value": "Opsummeringsmodel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summary model"
+            "value": "Μοντέλο σύνοψης"
           }
         },
         "es-419": {
@@ -9204,7 +9204,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summary model"
+            "value": "Tiivistelmämalli"
           }
         },
         "fr-CA": {
@@ -9216,25 +9216,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summary model"
+            "value": "מודל תקציר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summary model"
+            "value": "सारांश मॉडल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summary model"
+            "value": "Model sažetka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summary model"
+            "value": "Összefoglaló modell"
           }
         },
         "ms": {
@@ -9246,7 +9246,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summary model"
+            "value": "Oppsummeringsmodell"
           }
         },
         "pt-PT": {
@@ -9258,25 +9258,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modello riassuntivo"
+            "value": "Model de rezumat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model podsumowujący"
+            "value": "Model zhrnutia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Summary model"
+            "value": "Sammanfattningsmodell"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сводная модель"
+            "value": "Модель підсумків"
           }
         }
       }
@@ -9406,109 +9406,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El presupuesto de entrada alcanzó el umbral estricto."
+            "value": "El pressupost d'entrada ha arribat al llindar dur."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Budżet wejściowy osiągnął twardy próg."
+            "value": "Vstupní rozpočet dosáhl tvrdého prahu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input budget reached the hard threshold."
+            "value": "Inputbudgettet nåede den hårde grænse."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input budget reached the hard threshold."
+            "value": "Ο προϋπολογισμός εισόδου έφτασε το σκληρό όριο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El presupuesto de entrada alcanzó el umbral estricto."
+            "value": "El presupuesto de entrada ha alcanzado el umbral máximo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input budget reached the hard threshold."
+            "value": "Syötebudjetti saavutti kovan kynnyksen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le budget d’entrée a atteint le seuil strict."
+            "value": "Le budget d'entrée a atteint le seuil strict."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input budget reached the hard threshold."
+            "value": "תקציב הקלט הגיע לסף הקשיח."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input budget reached the hard threshold."
+            "value": "इनपुट बजट कठोर सीमा तक पहुँच गया।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input budget reached the hard threshold."
+            "value": "Proračun unosa dosegnuo je tvrdi prag."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input budget reached the hard threshold."
+            "value": "A bemeneti keret elérte a kemény küszöböt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anggaran masukan mencapai ambang batas yang sulit."
+            "value": "Bajet input mencapai ambang keras."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input budget reached the hard threshold."
+            "value": "Inndatabudsjettet nådde den harde terskelen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O orçamento de insumos atingiu o limite rígido."
+            "value": "O orçamento de entrada atingiu o limite rígido."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il budget in ingresso ha raggiunto la soglia fissa."
+            "value": "Bugetul de intrare a atins pragul dur."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Budżet wejściowy osiągnął twardy próg."
+            "value": "Vstupný rozpočet dosiahol tvrdý prah."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input budget reached the hard threshold."
+            "value": "Inmatningsbudgeten nådde den hårda tröskeln."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Входной бюджет достиг жесткого порога."
+            "value": "Бюджет входу досяг жорсткого порогу."
           }
         }
       }
@@ -9638,109 +9638,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El proveedor rechazó el tamaño del contexto, así que Lumi compactó y reintentó."
+            "value": "El proveïdor ha rebutjat la mida del context, així que Lumi ha compactat i ho ha tornat a provar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca odrzucił rozmiar kontekstu, więc Lumi skompaktował i ponowił próbę."
+            "value": "Poskytovatel odmítl velikost kontextu, proto Lumi zkompaktoval a zkusil to znovu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider rejected the context size, so Lumi compacted and retried."
+            "value": "Udbyderen afviste kontekststørrelsen, så Lumi komprimerede og prøvede igen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider rejected the context size, so Lumi compacted and retried."
+            "value": "Ο πάροχος απέρριψε το μέγεθος περιβάλλοντος, οπότε το Lumi συμπίεσε και επανέλαβε."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El proveedor rechazó el tamaño del contexto, así que Lumi compactó y reintentó."
+            "value": "El proveedor ha rechazado el tamaño del contexto, así que Lumi ha compactado y lo ha reintentado."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider rejected the context size, so Lumi compacted and retried."
+            "value": "Palveluntarjoaja hylkäsi kontekstin koon, joten Lumi tiivisti ja yritti uudelleen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le fournisseur a refusé la taille du contexte ; Lumi a donc compacté et réessayé."
+            "value": "Le fournisseur a refusé la taille du contexte, donc Lumi a compacté et réessayé."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider rejected the context size, so Lumi compacted and retried."
+            "value": "הספק דחה את גודל ההקשר, לכן Lumi כיווץ וניסה שוב."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider rejected the context size, so Lumi compacted and retried."
+            "value": "प्रदाता ने कॉन्टेक्स्ट आकार अस्वीकार कर दिया, इसलिए Lumi ने संकुचित करके पुनः प्रयास किया।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider rejected the context size, so Lumi compacted and retried."
+            "value": "Pružatelj je odbio veličinu konteksta pa je Lumi sažeo i pokušao ponovno."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider rejected the context size, so Lumi compacted and retried."
+            "value": "A szolgáltató elutasította a kontextusméretet, ezért a Lumi tömörített és újrapróbálta."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penyedia menolak ukuran konteks, jadi Lumi memadatkan dan mencoba lagi."
+            "value": "Pembekal menolak saiz konteks, jadi Lumi memadatkan dan mencuba semula."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider rejected the context size, so Lumi compacted and retried."
+            "value": "Leverandøren avviste kontekststørrelsen, så Lumi komprimerte og prøvde igjen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O provedor rejeitou o tamanho do contexto, então Lumi compactou e tentou novamente."
+            "value": "O fornecedor rejeitou o tamanho do contexto, pelo que o Lumi compactou e tentou novamente."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il provider ha rifiutato la dimensione del contesto, quindi Lumi ha compattato e riprovato."
+            "value": "Furnizorul a respins dimensiunea contextului, așa că Lumi a compactat și a reîncercat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca odrzucił rozmiar kontekstu, więc Lumi skompaktował i ponowił próbę."
+            "value": "Poskytovateľ odmietol veľkosť kontextu, preto Lumi skompaktnil a skúsil to znova."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider rejected the context size, so Lumi compacted and retried."
+            "value": "Leverantören avvisade kontextstorleken, så Lumi komprimerade och försökte igen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поставщик отклонил размер контекста, поэтому Люми сжал его и повторил попытку."
+            "value": "Провайдер відхилив розмір контексту, тому Lumi стиснув його та повторив спробу."
           }
         }
       }
@@ -9870,109 +9870,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este registro se creó antes de que se guardara información detallada de compactación."
+            "value": "Aquest registre es va crear abans que es desessin els detalls de la compactació."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ten rekord został utworzony przed zapisaniem szczegółowych informacji o zagęszczeniu."
+            "value": "Tento záznam byl vytvořen dříve, než byly uloženy podrobné informace o kompakci."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This record was created before detailed compaction information was saved."
+            "value": "Denne post blev oprettet, før detaljerede komprimeringsoplysninger blev gemt."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This record was created before detailed compaction information was saved."
+            "value": "Αυτή η εγγραφή δημιουργήθηκε πριν αποθηκευτούν λεπτομερείς πληροφορίες συμπίεσης."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este registro se creó antes de que se guardara información detallada de compactación."
+            "value": "Este registro se creó antes de que se guardara la información detallada de la compactación."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This record was created before detailed compaction information was saved."
+            "value": "Tämä tietue luotiin ennen kuin yksityiskohtaiset tiivistystiedot tallennettiin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cet enregistrement a été créé avant que des informations détaillées sur la compaction ne soient enregistrées."
+            "value": "Cet enregistrement a été créé avant l'enregistrement des informations détaillées de compactage."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This record was created before detailed compaction information was saved."
+            "value": "רשומה זו נוצרה לפני שנשמרו פרטי הכיווץ המפורטים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This record was created before detailed compaction information was saved."
+            "value": "यह रिकॉर्ड विस्तृत संकुचन जानकारी सहेजने से पहले बनाया गया था।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This record was created before detailed compaction information was saved."
+            "value": "Ovaj je zapis stvoren prije nego što su spremljene pojedinosti sažimanja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This record was created before detailed compaction information was saved."
+            "value": "Ez a bejegyzés azelőtt jött létre, hogy a részletes tömörítési adatok mentésre kerültek volna."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Catatan ini dibuat sebelum informasi pemadatan terperinci disimpan."
+            "value": "Rekod ini dicipta sebelum maklumat pemadatan terperinci disimpan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This record was created before detailed compaction information was saved."
+            "value": "Denne posten ble opprettet før detaljerte komprimeringsopplysninger ble lagret."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este registro foi criado antes de as informações detalhadas de compactação serem salvas."
+            "value": "Este registo foi criado antes de os detalhes da compactação serem guardados."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo record è stato creato prima che venissero salvate informazioni dettagliate sulla compattazione."
+            "value": "Această înregistrare a fost creată înainte de salvarea informațiilor detaliate de compactare."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ten rekord został utworzony przed zapisaniem szczegółowych informacji o zagęszczeniu."
+            "value": "Tento záznam bol vytvorený pred uložením podrobných informácií o kompakcii."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This record was created before detailed compaction information was saved."
+            "value": "Den här posten skapades innan detaljerad komprimeringsinformation sparades."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Эта запись была создана до сохранения подробной информации об уплотнении."
+            "value": "Цей запис створено до збереження детальних відомостей про стиснення."
           }
         }
       }
@@ -10102,25 +10102,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Umbral"
+            "value": "Llindar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Próg"
+            "value": "Prah"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Threshold"
+            "value": "Grænse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Threshold"
+            "value": "Όριο"
           }
         },
         "es-419": {
@@ -10132,7 +10132,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Threshold"
+            "value": "Kynnys"
           }
         },
         "fr-CA": {
@@ -10144,37 +10144,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Threshold"
+            "value": "סף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Threshold"
+            "value": "सीमा"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Threshold"
+            "value": "Prag"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Threshold"
+            "value": "Küszöb"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ambang batas"
+            "value": "Ambang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Threshold"
+            "value": "Terskel"
           }
         },
         "pt-PT": {
@@ -10186,25 +10186,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Soglia"
+            "value": "Prag"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Próg"
+            "value": "Prah"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Threshold"
+            "value": "Tröskel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Порог"
+            "value": "Поріг"
           }
         }
       }
@@ -10340,19 +10340,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "niedostępne"
+            "value": "není k dispozici"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "unavailable"
+            "value": "ikke tilgængelig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "unavailable"
+            "value": "μη διαθέσιμο"
           }
         },
         "es-419": {
@@ -10364,7 +10364,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "unavailable"
+            "value": "ei saatavilla"
           }
         },
         "fr-CA": {
@@ -10376,25 +10376,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "unavailable"
+            "value": "לא זמין"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "unavailable"
+            "value": "उपलब्ध नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "unavailable"
+            "value": "nije dostupno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "unavailable"
+            "value": "nem érhető el"
           }
         },
         "ms": {
@@ -10406,7 +10406,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "unavailable"
+            "value": "utilgjengelig"
           }
         },
         "pt-PT": {
@@ -10418,25 +10418,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "non disponibile"
+            "value": "indisponibil"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "niedostępne"
+            "value": "nie je k dispozícii"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "unavailable"
+            "value": "ej tillgänglig"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "недоступен"
+            "value": "недоступно"
           }
         }
       }
@@ -10566,25 +10566,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desconocido"
+            "value": "Desconegut"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieznany"
+            "value": "Neznámé"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "Ukendt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "Άγνωστο"
           }
         },
         "es-419": {
@@ -10596,7 +10596,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "Tuntematon"
           }
         },
         "fr-CA": {
@@ -10608,25 +10608,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "לא ידוע"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "अज्ञात"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "Nepoznato"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "Ismeretlen"
           }
         },
         "ms": {
@@ -10638,7 +10638,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "Ukjent"
           }
         },
         "pt-PT": {
@@ -10650,25 +10650,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sconosciuto"
+            "value": "Necunoscut"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieznany"
+            "value": "Neznáme"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "Okänd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Неизвестно"
+            "value": "Невідомо"
           }
         }
       }
@@ -10798,25 +10798,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ventana de contexto desconocida"
+            "value": "Finestra de context desconeguda"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieznane okno kontekstowe"
+            "value": "Neznámé okno kontextu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown context window"
+            "value": "Ukendt kontekstvindue"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown context window"
+            "value": "Άγνωστο παράθυρο περιβάλλοντος"
           }
         },
         "es-419": {
@@ -10828,7 +10828,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown context window"
+            "value": "Tuntematon konteksti-ikkuna"
           }
         },
         "fr-CA": {
@@ -10840,37 +10840,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown context window"
+            "value": "חלון הקשר לא ידוע"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown context window"
+            "value": "अज्ञात कॉन्टेक्स्ट विंडो"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown context window"
+            "value": "Nepoznat prozor konteksta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown context window"
+            "value": "Ismeretlen kontextusablak"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jendela konteks tidak dikenal"
+            "value": "Tetingkap konteks tidak diketahui"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown context window"
+            "value": "Ukjent kontekstvindu"
           }
         },
         "pt-PT": {
@@ -10882,25 +10882,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finestra di contesto sconosciuta"
+            "value": "Fereastră de context necunoscută"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieznane okno kontekstowe"
+            "value": "Neznáme okno kontextu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown context window"
+            "value": "Okänt kontextfönster"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Окно неизвестного контекста"
+            "value": "Невідоме вікно контексту"
           }
         }
       }
@@ -11030,25 +11030,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelo desconocido"
+            "value": "Model desconegut"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieznany model"
+            "value": "Neznámý model"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown model"
+            "value": "Ukendt model"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown model"
+            "value": "Άγνωστο μοντέλο"
           }
         },
         "es-419": {
@@ -11060,7 +11060,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown model"
+            "value": "Tuntematon malli"
           }
         },
         "fr-CA": {
@@ -11072,37 +11072,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown model"
+            "value": "מודל לא ידוע"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown model"
+            "value": "अज्ञात मॉडल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown model"
+            "value": "Nepoznat model"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown model"
+            "value": "Ismeretlen modell"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model tidak dikenal"
+            "value": "Model tidak diketahui"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown model"
+            "value": "Ukjent modell"
           }
         },
         "pt-PT": {
@@ -11114,25 +11114,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modello sconosciuto"
+            "value": "Model necunoscut"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieznany model"
+            "value": "Neznámy model"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown model"
+            "value": "Okänd modell"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Неизвестная модель"
+            "value": "Невідома модель"
           }
         }
       }
@@ -11262,25 +11262,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uso no disponible"
+            "value": "Ús no disponible"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Użycie niedostępne"
+            "value": "Využití není k dispozici"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usage unavailable"
+            "value": "Forbrug ikke tilgængeligt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usage unavailable"
+            "value": "Η χρήση δεν είναι διαθέσιμη"
           }
         },
         "es-419": {
@@ -11292,7 +11292,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usage unavailable"
+            "value": "Käyttö ei saatavilla"
           }
         },
         "fr-CA": {
@@ -11304,25 +11304,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usage unavailable"
+            "value": "שימוש לא זמין"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usage unavailable"
+            "value": "उपयोग उपलब्ध नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usage unavailable"
+            "value": "Korištenje nije dostupno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usage unavailable"
+            "value": "Használat nem érhető el"
           }
         },
         "ms": {
@@ -11334,37 +11334,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usage unavailable"
+            "value": "Bruk utilgjengelig"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uso indisponível"
+            "value": "Utilização indisponível"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utilizzo non disponibile"
+            "value": "Utilizare indisponibilă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Użycie niedostępne"
+            "value": "Využitie nie je k dispozícii"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usage unavailable"
+            "value": "Användning ej tillgänglig"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Использование недоступно"
+            "value": "Використання недоступне"
           }
         }
       }
@@ -11494,79 +11494,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Microcompresión"
+            "value": "Microcompactació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mikrokompresja"
+            "value": "Mikrokompakce"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Microcompaction"
+            "value": "Mikrokomprimering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Microcompaction"
+            "value": "Μικροσυμπύκνωση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Microcompresión"
+            "value": "Microcompactación"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Microcompaction"
+            "value": "Mikrotiivistys"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Micro-compression"
+            "value": "Micro-compactage"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Microcompaction"
+            "value": "כיווץ זעיר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Microcompaction"
+            "value": "सूक्ष्म संकुचन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Microcompaction"
+            "value": "Mikrosažimanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Microcompaction"
+            "value": "Mikrotömörítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mikrokompresi"
+            "value": "Pemadatan mikro"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Microcompaction"
+            "value": "Mikrokomprimering"
           }
         },
         "pt-PT": {
@@ -11578,25 +11578,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Microcompressione"
+            "value": "Microcompactare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mikrokompresja"
+            "value": "Mikrokompakcia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Microcompaction"
+            "value": "Mikrokomprimering"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Микросжатие"
+            "value": "Мікропросіснення"
           }
         }
       }
@@ -11726,109 +11726,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ tokens liberados"
+            "value": "%@ tokens esborrats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyczyszczono %@ tokenów"
+            "value": "%@ tokenů vymazáno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ tokens cleared"
+            "value": "%@ tokens ryddet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ tokens cleared"
+            "value": "%@ διακριτικά διαγράφηκαν"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ tokens liberados"
+            "value": "%@ tokens eliminados"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ tokens cleared"
+            "value": "%@ tokenia tyhjennetty"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ tokens effacés"
+            "value": "%@ jetons effacés"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ tokens cleared"
+            "value": "נוקו %@ אסימונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ tokens cleared"
+            "value": "%@ टोकन साफ़ किए गए"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ tokens cleared"
+            "value": "%@ tokena očišćeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ tokens cleared"
+            "value": "%@ token törölve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ token dibersihkan"
+            "value": "%@ token dikosongkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ tokens cleared"
+            "value": "%@ tokens fjernet"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ tokens liberados"
+            "value": "%@ tokens limpos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ token rimossi"
+            "value": "%@ tokenuri șterse"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyczyszczono %@ tokenów"
+            "value": "%@ tokenov vymazaných"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ tokens cleared"
+            "value": "%@ tokens rensade"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Очищено %@ токенов"
+            "value": "%@ токенів очищено"
           }
         }
       }
