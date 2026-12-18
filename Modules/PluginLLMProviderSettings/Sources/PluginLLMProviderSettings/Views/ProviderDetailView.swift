@@ -17,6 +17,9 @@ public struct ProviderDetailView: View {
     @ObservedObject private var viewModel: ProviderDetailViewModel
     @State private var isEditorPresented = false
     @State private var isDeleteConfirmationPresented = false
+    /// 正在新增 / 编辑的模型；`nil` 时不展示表单。
+    @State private var modelEditorTarget: ModelEditorTarget?
+    @State private var isModelResetConfirmationPresented = false
     /// 复制 API Key 后短暂显示「已复制」反馈。
     @State private var isAPIKeyCopied = false
 
@@ -52,6 +55,28 @@ public struct ProviderDetailView: View {
             if let customProviderRemoveError = viewModel.customProviderRemoveError {
                 AppErrorBanner(message: LocalizedStringKey(customProviderRemoveError))
             }
+            if let modelEditError = viewModel.modelEditError {
+                AppErrorBanner(message: LocalizedStringKey(modelEditError))
+            }
+        }
+        .sheet(item: $modelEditorTarget) { target in
+            UserModelEditorSheet(original: target.model) { model in
+                viewModel.saveModel(model)
+                    ? nil
+                    : (viewModel.modelEditError ?? pluginLocalization.string("错误"))
+            }
+        }
+        .confirmationDialog(
+            pluginLocalization.string("恢复默认"),
+            isPresented: $isModelResetConfirmationPresented,
+            titleVisibility: .visible
+        ) {
+            Button(pluginLocalization.string("恢复默认"), role: .destructive) {
+                viewModel.resetModels()
+            }
+            Button(pluginLocalization.string("取消"), role: .cancel) {}
+        } message: {
+            Text(pluginLocalization.string("恢复默认会移除所有自定义模型，恢复到供应商内置清单。"))
         }
         .sheet(isPresented: $isEditorPresented) {
             if let editor = viewModel.makeCustomProviderEditor() {
@@ -229,6 +254,9 @@ public struct ProviderDetailView: View {
     private var modelSection: some View {
         AppSettingSection(title: pluginLocalization.string("可用模型")) {
             VStack(spacing: 0) {
+                if canEditModels {
+                    modelActions
+                }
                 ForEach(viewModel.models.enumerated().map({ $0 }), id: \.element.id) { index, model in
                     if index > 0 {
                         Divider()
@@ -240,8 +268,29 @@ public struct ProviderDetailView: View {
         }
     }
 
+    /// 模型是否可在设置页编辑：只有开放用户模型列表的云端供应商才有入口。
+    private var canEditModels: Bool {
+        !viewModel.isLocal && viewModel.canEditModels
+    }
+
+    private var modelActions: some View {
+        HStack(spacing: 8) {
+            AppButton(pluginLocalization.string("添加模型"), systemImage: "plus", style: .secondary, size: .small) {
+                modelEditorTarget = ModelEditorTarget(model: nil)
+            }
+            if !viewModel.userDefinedModelIDs.isEmpty {
+                AppButton(pluginLocalization.string("恢复默认"), systemImage: "arrow.counterclockwise", style: .secondary, size: .small) {
+                    isModelResetConfirmationPresented = true
+                }
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(.bottom, 8)
+    }
+
     private func modelRow(_ model: LLMModelInfo) -> some View {
         let isSelected = viewModel.isModelSelected(model.id)
+        let isCustom = viewModel.isUserDefinedModel(model.id)
         return AppSettingRow(
             title: model.displayName,
             description: model.contextWindowSize.map {
@@ -250,6 +299,9 @@ public struct ProviderDetailView: View {
             icon: isSelected ? "checkmark.circle.fill" : (model.supportsVision ? "eye" : "cpu")
         ) {
             HStack(spacing: 6) {
+                if isCustom {
+                    AppTag(pluginLocalization.string("自定义"), systemImage: "person.crop.circle", style: .subtle)
+                }
                 if model.supportsVision {
                     AppTag(pluginLocalization.string("视觉"), systemImage: "eye", style: .accent)
                 }
@@ -258,8 +310,26 @@ public struct ProviderDetailView: View {
                 }
             }
         }
+        .contentShape(Rectangle())
         .onTapGesture {
             viewModel.select(modelID: model.id)
+        }
+        .contextMenu {
+            if canEditModels {
+                Button {
+                    modelEditorTarget = ModelEditorTarget(model: model)
+                } label: {
+                    Label(pluginLocalization.string("编辑模型"), systemImage: "pencil")
+                }
+                // 内置模型只能编辑覆盖，删除只对用户自定义项开放。
+                if isCustom {
+                    Button(role: .destructive) {
+                        viewModel.removeModel(id: model.id)
+                    } label: {
+                        Label(pluginLocalization.string("删除模型"), systemImage: "trash")
+                    }
+                }
+            }
         }
     }
 
@@ -366,4 +436,11 @@ private struct ProviderDetailSettingRow<Content: View>: View {
         .padding(.vertical, 4)
         .padding(.horizontal, 8)
     }
+}
+
+/// 模型表单的目标：`model == nil` 表示新增，否则编辑该模型。
+private struct ModelEditorTarget: Identifiable {
+    let model: LLMModelInfo?
+
+    var id: String { model?.id ?? "new" }
 }

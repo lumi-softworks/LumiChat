@@ -1,6 +1,7 @@
 import Combine
 import Foundation
 import KitLLM
+import KitUserModels
 import ProviderLLMManager
 
 /// 供应商设置插件需要的最小管理能力。
@@ -57,6 +58,16 @@ protocol ProviderSettingsCapability: AnyObject {
     /// 删除自定义供应商。持久化失败时抛错，调用方不得当作已删除。
     func removeCustomProvider(id: String) throws
     func makeCustomProviderEditor(configuration: UserDefinedCloudProviderConfiguration?) -> CustomCloudProviderEditor?
+
+    // MARK: 用户模型编辑
+
+    /// 供应商开放用户自定义模型列表时返回编辑能力，否则返回 `nil`。
+    ///
+    /// 只暴露 `KitUserModels` 的窄契约，调用方无需知道具体供应商类型。
+    func userModelsEditor(for providerID: String) -> (any UserModelListProviding)?
+
+    /// 写操作后广播模型池变化，让设置页与模型选择器同步刷新。
+    func notifyModelsChanged(providerID: String)
 
     // MARK: 下载
 
@@ -185,6 +196,15 @@ final class ProviderSettingsCapabilityAdapter: ProviderSettingsCapability {
             store: customProviderStore,
             configuration: configuration
         )
+    }
+
+    func userModelsEditor(for providerID: String) -> (any UserModelListProviding)? {
+        manager.provider(id: providerID) as? any UserModelListProviding
+    }
+
+    func notifyModelsChanged(providerID: String) {
+        // 与模型选择器共用同一条刷新通道：订阅方重读动态模型池。
+        manager.notifyModelsRefreshed(providerID: providerID)
     }
 
     func makeModelDownloadCapability(for providerID: String) -> (any ModelDownloadCapability)? {
