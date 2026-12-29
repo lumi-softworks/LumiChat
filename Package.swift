@@ -470,6 +470,14 @@ let package = Package(
             path: "Modules/PluginConversationInput/Tests/PluginConversationInputTests"
         ),
         .testTarget(
+            name: "PluginConversationSpeedTests",
+            dependencies: [
+                "PluginConversationSpeed",
+                .product(name: "ProviderMessage", package: "LumiProviderMessage"),
+            ],
+            path: "Modules/PluginConversationSpeed/Tests/PluginConversationSpeedTests"
+        ),
+        .testTarget(
             name: "PluginConversationStateTests",
             dependencies: [
                 "PluginConversationState",

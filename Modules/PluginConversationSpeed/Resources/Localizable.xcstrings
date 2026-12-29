@@ -6503,6 +6503,238 @@
           }
         }
       }
+    },
+    "The provider delivered this response in one burst, so generation speed can't be measured.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The provider delivered this response in one burst, so generation speed can't be measured."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提供商将本次响应一次性下发，无法测量生成速度。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提供商將本次回應一次性下發，無法測量生成速度。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提供商將本次回應一次性下發，無法測量生成速度。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提供商將本次回應一次性下發，無法測量生成速度。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロバイダーがこの応答を一括で送信したため、生成速度を測定できません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "제공자가 이 응답을 한꺼번에 보냈기 때문에 생성 속도를 측정할 수 없습니다."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Anbieter hat diese Antwort in einem Schwung gesendet, daher kann die Generierungsgeschwindigkeit nicht gemessen werden."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le fournisseur a envoyé cette réponse d’un seul coup, la vitesse de génération ne peut donc pas être mesurée."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El proveedor envió esta respuesta de una sola vez, por lo que no se puede medir la velocidad de generación."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il provider ha inviato questa risposta in un'unica soluzione, quindi la velocità di generazione non può essere misurata."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O provedor enviou esta resposta de uma só vez, portanto a velocidade de geração não pode ser medida."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поставщик отправил этот ответ одним пакетом, поэтому скорость генерации измерить невозможно."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أرسل الموفر هذا الرد دفعة واحدة، لذا لا يمكن قياس سرعة التوليد."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sağlayıcı bu yanıtı tek seferde gönderdi, bu nedenle oluşturma hızı ölçülemiyor."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De provider heeft dit antwoord in één keer verzonden, dus de generatiesnelheid kan niet worden gemeten."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dostawca wysłał tę odpowiedź w jednym pakiecie, więc szybkości generowania nie można zmierzyć."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhà cung cấp đã gửi phản hồi này trong một lần, vì vậy không thể đo tốc độ tạo."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ผู้ให้บริการส่งการตอบกลับนี้ในครั้งเดียว จึงไม่สามารถวัดความเร็วการสร้างได้"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penyedia mengirim respons ini sekaligus, sehingga kecepatan pembuatan tidak dapat diukur."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El proveïdor ha enviat aquesta resposta de cop, per tant no es pot mesurar la velocitat de generació."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poskytovatel odeslal tuto odpověď najednou, takže rychlost generování nelze změřit."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Udbyderen sendte dette svar i én byge, så genereringshastigheden kan ikke måles."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ο πάροχος έστειλε αυτήν την απάντηση μονομιάς, οπότε η ταχύτητα δημιουργίας δεν μπορεί να μετρηθεί."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El proveedor ha enviado esta respuesta de una sola vez, por lo que no se puede medir la velocidad de generación."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palveluntarjoaja lähetti tämän vastauksen yhtenä purskeena, joten tuotantonopeutta ei voida mitata."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le fournisseur a envoyé cette réponse d'un seul coup, la vitesse de génération ne peut donc pas être mesurée."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הספק שלח את התגובה הזו בהפעמה אחת, ולכן לא ניתן למדוד את מהירות היצירה."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "प्रदाता ने यह उत्तर एक ही बार में भेजा, इसलिए जनरेशन गति नहीं मापी जा सकती।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pružatelj je ovaj odgovor poslao u jednom naletu, pa se brzina generiranja ne može izmjeriti."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A szolgáltató egyetlen adagban küldte el ezt a választ, ezért a generálási sebesség nem mérhető."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pembekal menghantar respons ini dalam satu kelompok, jadi kelajuan penjanaan tidak dapat diukur."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leverandøren sendte dette svaret i én bolk, så genereringshastigheten kan ikke måles."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O fornecedor enviou esta resposta de uma só vez, pelo que a velocidade de geração não pode ser medida."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Furnizorul a trimis acest răspuns dintr-o singură dată, așa că viteza de generare nu poate fi măsurată."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poskytovateľ odoslal túto odpoveď naraz, preto sa rýchlosť generovania nedá zmerať."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leverantören skickade detta svar i en enda klump, så genereringshastigheten kan inte mätas."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Провайдер надіслав цю відповідь одним пакетом, тому швидкість генерації виміряти неможливо."
+          }
+        }
+      }
     }
   },
   "version": "1.0"
