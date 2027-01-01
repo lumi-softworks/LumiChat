@@ -50,6 +50,8 @@ struct ComposerView: View {
             placeholder: pluginLocalization.string("Type a message, press Return to send…"),
             chipPalette: PasteChipPalette(theme: theme),
             onSubmit: onSend,
+            onArrowUp: { viewModel.recallPreviousInput() },
+            onArrowDown: { viewModel.recallNextInput() },
             onEnter: onSend,
             onFileDrop: { urls in
                 // 分流规则收敛在 ViewModel，输入框与附件预览共用同一份；

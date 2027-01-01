@@ -957,17 +957,37 @@ extension ChatInputEditorView {
                 }
                 return submitFromEnter(in: textView)
             } else if commandSelector == #selector(NSResponder.moveUp(_:)) {
-                if let onArrowUp = parent.onArrowUp {
+                // 只有光标在首行时上箭头才调出历史；多行内容里它仍然是移动光标。
+                if let onArrowUp = parent.onArrowUp, isCaretOnFirstLine(in: textView) {
                     onArrowUp()
                     return true
                 }
             } else if commandSelector == #selector(NSResponder.moveDown(_:)) {
-                if let onArrowDown = parent.onArrowDown {
+                // 只有光标在末行时下箭头才在历史里往回走。
+                if let onArrowDown = parent.onArrowDown, isCaretOnLastLine(in: textView) {
                     onArrowDown()
                     return true
                 }
             }
             return false
+        }
+
+        /// 光标（或选区起点）位于首行：它之前没有换行符。
+        @MainActor
+        private func isCaretOnFirstLine(in textView: NSTextView) -> Bool {
+            let selection = textView.selectedRange()
+            let string = textView.string as NSString
+            let location = min(max(selection.location, 0), string.length)
+            return !string.substring(to: location).contains("\n")
+        }
+
+        /// 光标（或选区终点）位于末行：它之后没有换行符。
+        @MainActor
+        private func isCaretOnLastLine(in textView: NSTextView) -> Bool {
+            let selection = textView.selectedRange()
+            let string = textView.string as NSString
+            let end = min(max(selection.location + selection.length, 0), string.length)
+            return !string.substring(from: end).contains("\n")
         }
 
         @MainActor
