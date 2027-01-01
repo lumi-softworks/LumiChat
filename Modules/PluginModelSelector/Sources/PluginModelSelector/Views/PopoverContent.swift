@@ -32,6 +32,10 @@ struct PopoverContent: View {
             )
         }
         .frame(width: 780, height: 600)
+        // 弹窗每次打开都重新加载速度统计：上一轮对话的产出会改变模型平均速度。
+        .onAppear {
+            viewModel.loadModelSpeedStats()
+        }
         .accessibilityIdentifier("lumi.model-selector.popover")
     }
 }

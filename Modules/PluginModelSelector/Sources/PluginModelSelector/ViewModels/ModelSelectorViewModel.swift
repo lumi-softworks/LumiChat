@@ -3,6 +3,7 @@ import Foundation
 import KitLLM
 import KitUserModels
 import ProviderLLMManager
+import ProviderMessage
 
 /// 模型选择器唯一的数据来源与交互入口。
 ///
@@ -52,6 +53,11 @@ final class ModelSelectorViewModel: ObservableObject {
     /// 读取 `providerInfo.models` 会漏掉它们。
     @Published private(set) var modelInfos: [String: [LLMModelInfo]] = [:]
     @Published private(set) var usageRecords: [String: ProviderUsageRecord] = [:]
+    /// 按模型聚合的历史生成速度统计（最近 30 天、跨会话 token 加权平均）。
+    ///
+    /// 弹窗打开时异步加载（见 ``loadModelSpeedStats()``）；无样本的模型
+    /// 不出现在列表中，对应行不显示速度标签。
+    @Published private(set) var modelSpeedStats: [ModelSpeedStat] = []
     /// providerID -> 下载器状态快照。
     ///
     /// 只有实现 `LLMModelDownloadProviding` 的供应商才会出现在这里；
@@ -77,6 +83,10 @@ final class ModelSelectorViewModel: ObservableObject {
     private let box: LLMProviderManagerBox
     private let usageStore: ProviderUsageStore
     private let toastCapability: ModelSelectorToastCapability
+    /// 消息存储；速度统计的唯一数据源。`nil`（测试或存储缺失）时速度不可用。
+    private let messages: (any MessageManaging)?
+    /// 进行中的速度统计加载任务；弹窗每次打开都重新加载（新一轮对话会改变速度）。
+    private var speedStatsTask: Task<Void, Never>?
     private var boxObserverHandle: (any LLMProviderManagerBox.ObserverHandle)?
     private var usageCancellable: AnyCancellable?
     /// providerID -> 下载器状态订阅；供应商注销时一并取消。
@@ -85,11 +95,13 @@ final class ModelSelectorViewModel: ObservableObject {
     init(
         box: LLMProviderManagerBox,
         usageStore: ProviderUsageStore,
-        toastCapability: ModelSelectorToastCapability
+        toastCapability: ModelSelectorToastCapability,
+        messages: (any MessageManaging)? = nil
     ) {
         self.box = box
         self.usageStore = usageStore
         self.toastCapability = toastCapability
+        self.messages = messages
 
         selectedProviderID = box.selectedProviderID ?? box.providerInfos.first?.id
         selectedModel = box.selectedModel
@@ -109,6 +121,8 @@ final class ModelSelectorViewModel: ObservableObject {
         boxObserverHandle = nil
         usageCancellable?.cancel()
         usageCancellable = nil
+        speedStatsTask?.cancel()
+        speedStatsTask = nil
         downloadCancellables.removeAll()
         downloadStates.removeAll()
     }
@@ -246,6 +260,39 @@ final class ModelSelectorViewModel: ObservableObject {
 
     func isMoreFrequentlyUsed(_ lhs: String, than rhs: String) -> Bool {
         usageStore.isMoreFrequentlyUsed(lhs, than: rhs)
+    }
+
+    // MARK: - Model Speed Stats
+
+    /// 速度统计的查询窗口：最近 30 天（与 token 趋势图一致）。
+    ///
+    /// 窗口内的样本足够新鲜且查询量可控；太久的样本（换过网络环境、
+    /// 供应商升级）参考价值低。
+    static let speedWindow: TimeInterval = 30 * 24 * 60 * 60
+
+    /// 指定模型的历史生成速度统计；无样本时返回 `nil`（不显示速度标签）。
+    func speedStat(providerID: String, model: String) -> ModelSpeedStat? {
+        modelSpeedStats.first {
+            $0.providerID == providerID && $0.modelName == model
+        }
+    }
+
+    /// 异步加载模型速度统计（弹窗每次打开时调用）。
+    ///
+    /// 每次都重新加载：上一轮对话的产出会改变模型的平均速度。
+    /// 聚合在消息存储侧后台执行（SQLite 直读，不占主线程）。
+    func loadModelSpeedStats() {
+        guard let messages else {
+            modelSpeedStats = []
+            return
+        }
+        speedStatsTask?.cancel()
+        speedStatsTask = Task { [weak self] in
+            let since = Date().addingTimeInterval(-Self.speedWindow)
+            let stats = await messages.modelSpeedStats(since: since)
+            guard !Task.isCancelled else { return }
+            self?.modelSpeedStats = stats
+        }
     }
 
     // MARK: - User-defined model list

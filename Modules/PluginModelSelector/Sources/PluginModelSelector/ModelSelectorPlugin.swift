@@ -91,7 +91,9 @@ public final class ModelSelectorPlugin: SuperPlugin, SuperLog {
             usageStore: usageStore,
             toastCapability: ModelSelectorToastCapabilityAdapter(
                 toast: kernel.resolveProvider((any ToastProviding).self)
-            )
+            ),
+            // 速度统计的数据源：消息存储（modelSpeedStats 跨会话按模型聚合）。
+            messages: kernel.resolveProvider((any MessageManaging).self)
         )
         self.viewModel = viewModel
 

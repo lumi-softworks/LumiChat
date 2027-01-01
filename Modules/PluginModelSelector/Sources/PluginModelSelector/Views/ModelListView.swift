@@ -156,6 +156,7 @@ struct ModelListView: View {
                                 modelInfo: modelInfo,
                                 isUtilityModel: viewModel.isUtilityModel(providerID: providerID, model: model),
                                 downloadStatus: downloadStatus,
+                                speedStat: viewModel.speedStat(providerID: providerID, model: model),
                                 onSelect: {
                                     viewModel.requestSelection(providerID: providerID, model: model)
                                     // 需要确认下载时不关闭弹层：确认框要留在原地。
