@@ -52,7 +52,8 @@ public final class ConversationModePlugin: SuperPlugin, SuperLog {
             ChatSectionBarItem(
                 id: "\(id).toolbar-button",
                 order: 84,
-                placement: .toolbarTrailing
+                placement: .toolbarTrailing,
+                requiresNativeAgent: true
             ) {
                 AutomationLevelToolbarView(observation: observation)
             },

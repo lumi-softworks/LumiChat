@@ -49,7 +49,8 @@ public final class ConversationSpeedPlugin: SuperPlugin, SuperLog {
             ChatSectionBarItem(
                 id: "\(id).toolbar-button",
                 order: 86,
-                placement: .toolbarLeading
+                placement: .toolbarLeading,
+                requiresNativeAgent: true
             ) {
                 SpeedToolbarView(viewModel: viewModel)
             },

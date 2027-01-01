@@ -26,6 +26,7 @@ final class SkillInjectionHook {
     }
 
     func apply(to context: WillSendToLLMContext) async -> WillSendToLLMContext {
+        guard context.executionMode == .native else { return context }
         let projectPath = await conversations?.fetchConversation(id: context.conversationID)?.projectPath?
             .trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
         // 底座 = 插件贡献 + 内置（由 SkillProviding 聚合）。

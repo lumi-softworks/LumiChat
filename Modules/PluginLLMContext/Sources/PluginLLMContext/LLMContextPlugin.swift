@@ -109,7 +109,8 @@ public final class LLMContextPlugin: SuperPlugin, SuperLog {
             ChatSectionBarItem(
                 id: "\(id).context-toolbar-button",
                 order: 85,
-                placement: .toolbarLeading
+                placement: .toolbarLeading,
+                requiresNativeAgent: true
             ) {
                 ContextToolbarView(
                     provider: provider,

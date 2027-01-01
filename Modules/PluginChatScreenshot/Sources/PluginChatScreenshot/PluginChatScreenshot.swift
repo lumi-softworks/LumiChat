@@ -51,7 +51,8 @@ public final class ChatScreenshotPlugin: SuperPlugin, SuperLog {
             ChatSectionBarItem(
                 id: "\(id).button",
                 order: 81,
-                placement: .actionLeading
+                placement: .actionLeading,
+                requiresNativeAgent: true
             ) {
                 ChatScreenshotButtonView(kernel: kernel)
             },

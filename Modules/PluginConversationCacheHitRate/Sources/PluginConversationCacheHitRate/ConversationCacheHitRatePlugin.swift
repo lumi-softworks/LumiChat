@@ -61,7 +61,8 @@ public final class ConversationCacheHitRatePlugin: SuperPlugin, SuperLog {
             ChatSectionBarItem(
                 id: "\(id).toolbar-button",
                 order: order,
-                placement: .toolbarLeading
+                placement: .toolbarLeading,
+                requiresNativeAgent: true
             ) {
                 CacheHitRateToolbarView(
                     messages: messages,

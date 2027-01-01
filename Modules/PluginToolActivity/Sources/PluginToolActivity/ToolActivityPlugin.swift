@@ -50,7 +50,8 @@ public final class ToolActivityPlugin: SuperPlugin, SuperLog {
             ChatSectionBarItem(
                 id: "\(id).toolbar",
                 order: order,
-                placement: .toolbarTrailing
+                placement: .toolbarTrailing,
+                requiresNativeAgent: true
             ) { [weak self] in
                 if let viewModel = self?.viewModel {
                     ToolActivityToolbarView(viewModel: viewModel)

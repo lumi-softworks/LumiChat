@@ -157,7 +157,8 @@ public final class SkillPlugin: SuperPlugin, SuperLog {
                 ChatSectionBarItem(
                     id: "\(id).toolbar",
                     order: 51,
-                    placement: .toolbarTrailing
+                    placement: .toolbarTrailing,
+                    requiresNativeAgent: true
                 ) {
                     SkillChatToolbarView(viewModel: toolbarViewModel)
                 },

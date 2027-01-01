@@ -32,21 +32,21 @@ let package = Package(
         .library(name: "PluginSkill", targets: ["PluginSkill"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.27.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviders.git", from: "1.31.0"),
         .package(url: "https://github.com/lumi-softworks/LumiKernel.git", from: "1.1.2"),
         .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.18.1"),
         .package(url: "https://github.com/lumi-softworks/LumiLocalization.git", from: "1.0.3"),
         .package(url: "https://github.com/lumi-softworks/LumiLogging.git", from: "1.0.3"),
         .package(url: "https://github.com/lumi-softworks/LumiSettings.git", from: "1.1.1"),
-        .package(url: "https://github.com/lumi-softworks/LumiKitLLM.git", from: "1.3.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiKitLLM.git", from: "1.5.0"),
         .package(url: "https://github.com/lumi-softworks/LumiKitUserModels.git", from: "1.0.0"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderToolManager.git", from: "1.0.5"),
         .package(url: "https://github.com/lumi-softworks/LumiKitMarkdown.git", from: "1.0.1"),
         .package(url: "https://github.com/lumi-softworks/LumiKitMessageList.git", from: "1.1.0"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviderAgentLoop.git", from: "1.0.1"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviderAgentLoop.git", from: "1.0.2"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderConversationInputBlock.git", from: "1.0.0"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderConversationState.git", from: "1.0.0"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviderLifecycleHooks.git", from: "1.0.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviderLifecycleHooks.git", from: "1.1.0"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderLLMManager.git", from: "1.0.0"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderMessage.git", from: "1.1.1"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderMessageRendering.git", from: "1.0.0"),
@@ -468,6 +468,16 @@ let package = Package(
                 .product(name: "ProviderLLMManager", package: "LumiProviderLLMManager"),
             ],
             path: "Modules/PluginConversationInput/Tests/PluginConversationInputTests"
+        ),
+        .testTarget(
+            name: "PluginSkillTests",
+            dependencies: [
+                "PluginSkill",
+                .product(name: "KitLLM", package: "LumiKitLLM"),
+                .product(name: "ProviderLifecycleHooks", package: "LumiProviderLifecycleHooks"),
+                .product(name: "ProviderSkill", package: "LumiProviders"),
+            ],
+            path: "Modules/PluginSkill/Tests/PluginSkillTests"
         ),
         .testTarget(
             name: "PluginConversationSpeedTests",

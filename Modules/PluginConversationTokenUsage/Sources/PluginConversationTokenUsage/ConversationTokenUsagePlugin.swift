@@ -68,7 +68,8 @@ public final class ConversationTokenUsagePlugin: SuperPlugin, SuperLog {
             ChatSectionBarItem(
                 id: "\(id).header",
                 order: order,
-                placement: .headerTrailing
+                placement: .headerTrailing,
+                requiresNativeAgent: true
             ) {
                 TokenUsageHeaderView(
                     messages: messages,
