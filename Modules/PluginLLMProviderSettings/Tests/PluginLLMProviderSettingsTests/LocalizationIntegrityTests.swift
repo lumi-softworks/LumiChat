@@ -36,6 +36,8 @@ struct LocalizationIntegrityTests {
         "%lld 个模型",
         "%lld 个本地供应商",
         "%lld 个云端供应商",
+        "云端",
+        "本地",
         "添加供应商",
         "未找到供应商",
         "选择一个供应商",
@@ -65,6 +67,18 @@ struct LocalizationIntegrityTests {
         "继续下载",
         "取消下载",
         "下载",
+        "设备信息",
+        "芯片",
+        "%lld 核 CPU",
+        "统一内存",
+        "可用磁盘",
+        "共 %@",
+        "内存决定能运行多大的模型，可用磁盘决定还能下载多少模型。",
+        "下载失败",
+        "排队中",
+        "删除模型？",
+        "删除后需要重新下载才能再次使用。",
+        "当前正在使用该模型，删除后下次发送会自动重新下载。",
     ]
 
     @Test("供应商设置页的可见文案都有 en 翻译")
@@ -85,6 +99,23 @@ struct LocalizationIntegrityTests {
                 english != key,
                 "「\(key)」的 en 翻译仍是中文原文，英文界面不会生效"
             )
+        }
+    }
+
+    @Test("供应商设置页的可见文案都有简体中文翻译")
+    func userFacingKeysIncludeSimplifiedChinese() throws {
+        let catalog = try Self.loadCatalog()
+
+        for key in Self.userFacingKeys {
+            let entry = try #require(
+                catalog[key],
+                "「\(key)」未出现在 xcstrings 中，但代码里已作为可见文案使用"
+            )
+            let chinese = try #require(
+                entry["zh-Hans"],
+                "「\(key)」缺少 zh-Hans 翻译，中文界面会回退到英文"
+            )
+            #expect(!chinese.isEmpty, "「\(key)」的 zh-Hans 翻译为空")
         }
     }
 

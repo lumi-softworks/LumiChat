@@ -91,6 +91,8 @@ enum ModelCategory: String, CaseIterable {
 struct ModelListView: View {
     @LumiTheme private var theme
     @ObservedObject private var viewModel: ModelSelectorViewModel
+    /// 正在编辑自定义模型的供应商 id；`nil` 表示编辑面板未展示。
+    @State private var editingProviderID: String?
     var onSelect: ((_ providerID: String, _ model: String) -> Void)? = nil
 
     init(
@@ -124,7 +126,8 @@ struct ModelListView: View {
                 ModelSearchRow(
                     text: $viewModel.modelSearchText,
                     showsSearchBar: viewModel.showsModelSearchBar,
-                    refreshAction: refreshAction
+                    refreshAction: refreshAction,
+                    editAction: editAction
                 )
 
                 AppDivider()
@@ -153,9 +156,13 @@ struct ModelListView: View {
                                 modelInfo: modelInfo,
                                 isUtilityModel: viewModel.isUtilityModel(providerID: providerID, model: model),
                                 downloadStatus: downloadStatus,
+                                speedStat: viewModel.speedStat(providerID: providerID, model: model),
                                 onSelect: {
-                                    viewModel.select(providerID: providerID, model: model)
-                                    onSelect?(providerID, model)
+                                    viewModel.requestSelection(providerID: providerID, model: model)
+                                    // 需要确认下载时不关闭弹层：确认框要留在原地。
+                                    if viewModel.pendingDownloadSelection == nil {
+                                        onSelect?(providerID, model)
+                                    }
                                 }
                             )
                         }
@@ -171,6 +178,52 @@ struct ModelListView: View {
             }
         }
         .background(theme.background)
+        .confirmationDialog(
+            pluginLocalization.string("Download this model?"),
+            isPresented: Binding(
+                get: { viewModel.pendingDownloadSelection != nil },
+                set: { if !$0 { viewModel.cancelPendingDownloadSelection() } }
+            ),
+            titleVisibility: .visible
+        ) {
+            Button(pluginLocalization.string("Download and Switch")) {
+                guard let pending = viewModel.pendingDownloadSelection else { return }
+                viewModel.confirmPendingDownloadSelection()
+                onSelect?(pending.providerID, pending.model)
+            }
+            Button(pluginLocalization.string("Cancel"), role: .cancel) {
+                viewModel.cancelPendingDownloadSelection()
+            }
+        } message: {
+            if let pending = viewModel.pendingDownloadSelection {
+                Text(pending.messageText)
+            }
+        }
+        .sheet(isPresented: Binding(
+            get: { editingProviderID != nil },
+            set: { presented in
+                if !presented { editingProviderID = nil }
+            }
+        )) {
+            if let providerID = editingProviderID {
+                UserModelsEditorView(viewModel: viewModel, providerID: providerID)
+            }
+        }
+    }
+
+    // MARK: - User-defined models
+
+    /// 当前供应商是否开放编辑模型列表。
+    private var canEditSelectedProvider: Bool {
+        guard let providerID = viewModel.selectedProviderID else { return false }
+        return viewModel.canEditModels(providerID: providerID)
+    }
+
+    /// 编辑按钮动作；供应商不支持自定义模型时为 `nil`（不显示按钮）。
+    private var editAction: (() -> Void)? {
+        guard let providerID = viewModel.selectedProviderID,
+              viewModel.canEditModels(providerID: providerID) else { return nil }
+        return { editingProviderID = providerID }
     }
 
     // MARK: - Refreshing
@@ -185,7 +238,7 @@ struct ModelListView: View {
     ///
     /// 两者都没有时整行连同分割线一并隐藏，避免占位空白。
     private var showsSearchOrRefresh: Bool {
-        viewModel.showsModelSearchBar || canRefreshSelectedProvider
+        viewModel.showsModelSearchBar || canRefreshSelectedProvider || canEditSelectedProvider
     }
 
     /// 刷新按钮的动作；当前供应商不支持远程刷新时为 `nil`（不显示按钮）。
@@ -207,13 +260,13 @@ struct ModelListView: View {
 ///
 /// 高度与内边距必须与 `ProviderSearchRow` 一致，否则左右两栏的分割线无法对齐。
 struct ModelSearchRow: View {
-    @LumiTheme private var theme
-
     @Binding var text: String
     /// 是否展示搜索框；为 `false` 时只保留右侧刷新按钮。
     var showsSearchBar: Bool
     /// 刷新按钮的动作；为 `nil` 时不显示按钮。
     var refreshAction: (() -> Void)?
+    /// 自定义模型编辑按钮的动作；为 `nil` 时不显示按钮。
+    var editAction: (() -> Void)?
 
     var body: some View {
         HStack(spacing: 4) {
@@ -227,17 +280,17 @@ struct ModelSearchRow: View {
             }
 
             if let refreshAction {
-                Button(action: refreshAction) {
-                    Image(systemName: "arrow.clockwise")
-                        .font(.system(size: 13, weight: .medium))
-                        .foregroundColor(theme.textTertiary)
-                        .frame(width: 28, height: 28)
-                        .contentShape(Rectangle())
-                }
-                .buttonStyle(.plain)
-                .help(pluginLocalization.string("Refresh Models"))
-                .accessibilityLabel(pluginLocalization.string("Refresh Models"))
-                .accessibilityIdentifier("lumi.model-selector.refresh")
+                AppIconButton(systemImage: "arrow.clockwise", action: refreshAction)
+                    .help(pluginLocalization.string("Refresh Models"))
+                    .accessibilityLabel(pluginLocalization.string("Refresh Models"))
+                    .accessibilityIdentifier("lumi.model-selector.refresh")
+            }
+
+            if let editAction {
+                AppIconButton(systemImage: "square.and.pencil", action: editAction)
+                    .help(pluginLocalization.string("Edit Models"))
+                    .accessibilityLabel(pluginLocalization.string("Edit Models"))
+                    .accessibilityIdentifier("lumi.model-selector.edit-models")
             }
         }
         // 行高锁死为搜索框高度：只剩刷新按钮时按钮本身比搜索框矮，

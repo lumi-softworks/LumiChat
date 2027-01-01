@@ -5,7 +5,7 @@
 PluginModelSelector Model Selector 插件（KernelCore 体系），由旧版 `Plugins/ModelSelectorPlugin` （KernelLumi / LumiPlugin 架构）完美复刻而来。
 
 平台: macOS 14+, iOS 17+
-测试文件: 10 个，用例总数: 49
+测试文件: 13 个，用例总数: 67
 
 核心组件（源码目录）:
 - `Capabilities/`
@@ -40,6 +40,9 @@ PluginModelSelector Model Selector 插件（KernelCore 体系），由旧版 `Pl
 - **本地化**（4 条）：中转站分组标题必须经 `ProviderListLocalization` 解析（`Relay` 词条，**#906**）；模型切换摘要必须经注入的解析器取词，`Switched to %@` / `Switched from %@ to %@` / `Unknown model` 需覆盖 5 种语言（**#905**）。
 - **轻量模型标记**（4 条）：由 `declaredUtilityModelIsRecognized`、`providerWithoutUtilityModelHasNoMarker`、`unknownProviderHasNoMarker`、`utilityModelRemainsFullyUsable` 锁定；轻量任务模型只做视觉标记，不改变选择、筛选或搜索行为。
 - **选中态推导**（3 条）：由 `selectionMatchesOnlyTheActiveModel`、`selectionCheckDoesNotRescanProviderPool`、`highlightFollowsSelectionChange` 锁定——选中态必须从 VM 快照推导，每行渲染不得回查管理器重扫动态模型池（**#1255**）。
+
+- **ModelDownloadStatusTests**（7 条）：由 `downloadingOnlyAppliesToActiveModel`、`pausedOnlyAppliesToActiveModel`、`failedOnlyAppliesToActiveModel` 等用例锁定；改动该模块时优先跑对应测试文件。
+- **Pending download selection**（11 条）：由 `undownloadedModelRequestsConfirmation`、`failedModelRequestsConfirmation`、`downloadedModelSelectsImmediately` 等用例锁定；改动该模块时优先跑对应测试文件。
 
 ## 测试用例清单
 
@@ -94,27 +97,45 @@ PluginModelSelector Model Selector 插件（KernelCore 体系），由旧版 `Pl
 | 47 | 选中态推导 | 选中态命中且仅命中当前生效模型（**#1255**） | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `selectionMatchesOnlyTheActiveModel` |
 | 48 | 选中态推导 | 选中态推导不得回查供应商模型池（**回归 #1255**） | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `selectionCheckDoesNotRescanProviderPool` |
 | 49 | 选中态推导 | 切换选中后高亮随之移动（**#1255**） | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `highlightFollowsSelectionChange` |
+| 50 | ModelDownloadStatusTests | 下载中只归属当前模型，其余模型按已落盘集合判断 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `downloadingOnlyAppliesToActiveModel` |
+| 51 | ModelDownloadStatusTests | 暂停只标记当前模型，其他模型不受影响 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `pausedOnlyAppliesToActiveModel` |
+| 52 | ModelDownloadStatusTests | 失败只标记当前模型，已下载模型保持已下载 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `failedOnlyAppliesToActiveModel` |
+| 53 | ModelDownloadStatusTests | 异常进度被限制在 0...1 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `progressIsClamped` |
+| 54 | ModelDownloadStatusTests | 未下载模型没有百分比文案 | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `nonProgressStatesHaveNoPercent` |
+| 55 | ModelDownloadStatusTests | 选择器订阅下载器，状态变化立即反映到模型列表 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `viewModelTracksDownloaderState` |
+| 56 | ModelDownloadStatusTests | 不支持下载的供应商不展示下载角标 | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `providerWithoutDownloadingHasNoBadge` |
+| 57 | Pending download selection | 未下载模型挂起确认，不写入选择也不开始下载 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `undownloadedModelRequestsConfirmation` |
+| 58 | Pending download selection | 下载失败的模型重新确认（需要重试下载） | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `failedModelRequestsConfirmation` |
+| 59 | Pending download selection | 已下载模型直接切换，不弹确认 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `downloadedModelSelectsImmediately` |
+| 60 | Pending download selection | 下载中的模型直接切换（已在拉取，不再重复确认） | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `downloadingModelSelectsImmediately` |
+| 61 | Pending download selection | 暂停中的模型直接切换（续传由下载器负责） | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `pausedModelSelectsImmediately` |
+| 62 | Pending download selection | 远程供应商没有下载概念，直接切换 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `remoteProviderSelectsImmediately` |
+| 63 | Pending download selection | 确认后先切换再开始下载，并清空待确认项 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `confirmSwitchesAndStartsDownload` |
+| 64 | Pending download selection | 取消后既不切换也不下载 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `cancelKeepsSelectionAndSkipsDownload` |
+| 65 | Pending download selection | 没有待确认项时确认是空操作 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `confirmWithoutPendingDoesNothing` |
+| 66 | Pending download selection | 确认文案带体积，缺体积时退回无体积版本 | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `pendingMessageReflectsKnownSize` |
+| 67 | Pending download selection | 下载确认相关词条在编译产物里都有译文 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `downloadConfirmationKeysAreTranslated` |
 
-> 说明：全部 **49 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **67 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
-- P0: 已覆盖 6 / 6
-- P1: 已覆盖 43 / 43
-- P2: 已覆盖 0 / 0
-- **合计: 49 / 49**（仅表示清单场景，非源码覆盖率）
+- P0: 已覆盖 8 / 8
+- P1: 已覆盖 56 / 56
+- P2: 已覆盖 3 / 3
+- **合计: 67 / 67**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（6 条）
-- **P1**: 其余功能性用例（43 条）
-- **P2**: 稳定常量、占位、文案、空集合等边界用例（0 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（8 条）
+- **P1**: 其余功能性用例（56 条）
+- **P2**: 稳定常量、占位、文案、空集合等边界用例（3 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 49 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 67 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 - 本地化用例依赖 SwiftBuild 编译出的 `.xcstrings`，需确认 `en` 与四种中文变体 `.lproj` 均已产出
 
 ## 测试执行

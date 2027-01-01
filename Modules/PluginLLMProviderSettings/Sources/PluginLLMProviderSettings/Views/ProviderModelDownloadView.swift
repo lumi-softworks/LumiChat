@@ -20,6 +20,11 @@ struct ProviderModelDownloadView: View {
     private let isModelSelected: (String) -> Bool
     @ObservedObject private var viewModel: ProviderModelDownloadViewModel
     @State private var speedLimitBytes: Int
+    /// 等待确认删除的模型 id；`nil` 表示没有弹窗。
+    @State private var pendingDeleteModelID: String?
+    #if os(macOS)
+    @State private var deviceInfo: LocalDeviceInfo
+    #endif
 
     init(
         models: [LLMModelInfo],
@@ -34,9 +39,15 @@ struct ProviderModelDownloadView: View {
         self.onSelectModel = onSelectModel
         self.isModelSelected = isModelSelected
         _speedLimitBytes = State(initialValue: viewModel.downloadState.speedLimitBytesPerSecond ?? 0)
+        #if os(macOS)
+        _deviceInfo = State(initialValue: .current(cacheDirectory: capability.modelCacheDirectoryURL))
+        #endif
     }
 
     var body: some View {
+        #if os(macOS)
+        DeviceInfoSection(info: deviceInfo)
+        #endif
         AppSettingSection(title: pluginLocalization.string("模型下载")) {
             VStack(spacing: 0) {
                 cacheRow
@@ -56,7 +67,35 @@ struct ProviderModelDownloadView: View {
                 }
             }
         }
-        .onAppear { capability.refreshDownloadState() }
+        .onAppear {
+            capability.refreshDownloadState()
+            #if os(macOS)
+            deviceInfo = .current(cacheDirectory: capability.modelCacheDirectoryURL)
+            #endif
+        }
+        .confirmationDialog(
+            pluginLocalization.string("删除模型？"),
+            isPresented: Binding(
+                get: { pendingDeleteModelID != nil },
+                set: { if !$0 { pendingDeleteModelID = nil } }
+            ),
+            titleVisibility: .visible
+        ) {
+            Button(pluginLocalization.string("删除"), role: .destructive) {
+                guard let modelID = pendingDeleteModelID else { return }
+                pendingDeleteModelID = nil
+                viewModel.deleteModel(modelID: modelID, capability: capability)
+            }
+            Button(pluginLocalization.string("取消"), role: .cancel) {
+                pendingDeleteModelID = nil
+            }
+        } message: {
+            if let modelID = pendingDeleteModelID, isModelSelected(modelID) {
+                Text(pluginLocalization.string("当前正在使用该模型，删除后下次发送会自动重新下载。"))
+            } else {
+                Text(pluginLocalization.string("删除后需要重新下载才能再次使用。"))
+            }
+        }
     }
 
     private var downloadState: LLMModelDownloadState { viewModel.downloadState }
@@ -96,6 +135,29 @@ struct ProviderModelDownloadView: View {
             }
         }
     }
+
+    /// 把状态（或模型 id）与内存/磁盘需求拼成一行。
+    ///
+    /// 已下载模型用实际磁盘占用，未下载模型用元数据里的完整体积（标注「约」）。
+    private static func composedDescription(
+        status: String,
+        minimumMemoryBytes: Int64?,
+        sizeBytes: Int64?,
+        sizeIsExact: Bool
+    ) -> String {
+        var parts = [status]
+        if let minimumMemoryBytes, minimumMemoryBytes > 0 {
+            let gib = (minimumMemoryBytes + 1_073_741_823) / 1_073_741_824
+            parts.append(String(format: pluginLocalization.string("最低 %lld GB 内存"), gib))
+        }
+        if let sizeBytes, sizeBytes > 0 {
+            let formatted = ByteCountFormatter.string(fromByteCount: sizeBytes, countStyle: .file)
+            let key = sizeIsExact ? "%@ 磁盘" : "约 %@ 磁盘"
+            parts.append(String(format: pluginLocalization.string(key), formatted))
+        }
+        return parts.joined(separator: " · ")
+    }
+
     private var speedLimitDescription: String {
         switch speedLimitBytes {
         case 0: pluginLocalization.string("不限速")
@@ -111,6 +173,8 @@ struct ProviderModelDownloadView: View {
     private func modelRow(_ model: LLMModelInfo) -> some View {
         let isDownloading = downloadState.modelID == model.id && downloadState.status == .downloading
         let isPaused = downloadState.modelID == model.id && downloadState.status == .paused
+        let isFailed = Self.isFailed(downloadState, modelID: model.id)
+        let isQueued = viewModel.queuedModelIDs.contains(model.id)
         let isCached = !isDownloading && !isPaused && downloadState.downloadedModelIDs.contains(model.id)
         let isSelected = isModelSelected(model.id)
         // 根据状态确定图标
@@ -118,19 +182,29 @@ struct ProviderModelDownloadView: View {
             if isSelected { return "checkmark.circle.fill" }
             if isDownloading { return "arrow.down.circle" }
             if isPaused { return "pause.circle" }
+            if isFailed { return "exclamationmark.triangle" }
+            if isQueued { return "clock" }
             if isCached { return "externaldrive.fill" }
             return "arrow.down.circle"
         }()
-        // 根据状态确定描述
-        let rowDescription: String? = {
+        // 根据状态确定描述；状态之后追加最低内存与磁盘占用。
+        let statusText: String = {
             if isDownloading { return pluginLocalization.string("正在下载...") }
             if isPaused { return pluginLocalization.string("已暂停") }
+            if isFailed { return pluginLocalization.string("下载失败") }
+            if isQueued { return pluginLocalization.string("排队中") }
             if isCached { return pluginLocalization.string("已下载") }
-            return nil
+            return model.id
         }()
+        let cachedSizeBytes = isCached ? downloadState.downloadedModelSizesBytes[model.id] : nil
         AppSettingRow(
             title: model.displayName,
-            description: rowDescription ?? model.id,
+            description: Self.composedDescription(
+                status: statusText,
+                minimumMemoryBytes: model.minimumMemoryBytes,
+                sizeBytes: cachedSizeBytes ?? model.downloadSizeBytes,
+                sizeIsExact: cachedSizeBytes != nil
+            ),
             icon: rowIcon
         ) {
             HStack(spacing: 6) {
@@ -152,6 +226,7 @@ struct ProviderModelDownloadView: View {
                     modelID: model.id,
                     isDownloading: isDownloading,
                     isPaused: isPaused,
+                    isQueued: isQueued,
                     isCached: isCached
                 )
             }
@@ -169,7 +244,7 @@ struct ProviderModelDownloadView: View {
                 .padding(.bottom, 4)
         }
         // 错误信息
-        if viewModel.errorModelID == model.id, let errorMessage = viewModel.errorMessage {
+        if let errorMessage = failureMessage(for: model.id) {
             Text(errorMessage)
                 .font(.appMicro)
                 .foregroundStyle(theme.error)
@@ -178,31 +253,56 @@ struct ProviderModelDownloadView: View {
         }
     }
 
+    /// 该行是否处于失败态：下载器把失败原因挂在出错的模型上。
+    private static func isFailed(_ state: LLMModelDownloadState, modelID: String) -> Bool {
+        guard state.modelID == modelID, case .failed = state.status else { return false }
+        return true
+    }
+
+    /// 该行要显示的失败原因：最近一次操作（下载 / 删除）优先，其次是下载器状态。
+    private func failureMessage(for modelID: String) -> String? {
+        if viewModel.errorModelID == modelID, let message = viewModel.errorMessage {
+            return message
+        }
+        guard downloadState.modelID == modelID, case let .failed(message) = downloadState.status else {
+            return nil
+        }
+        return message
+    }
+
     @ViewBuilder
     private func actionButtons(
         modelID: String,
         isDownloading: Bool,
         isPaused: Bool,
+        isQueued: Bool,
         isCached: Bool
     ) -> some View {
         if isCached {
             AppButton(pluginLocalization.string("删除"), systemImage: "trash", style: .destructive, size: .small) {
-                delete(modelID)
+                pendingDeleteModelID = modelID
             }
         } else if isDownloading {
             AppButton(systemImage: "pause.fill", style: .tonal, size: .small) {
                 capability.pauseDownload()
             }
             .help(pluginLocalization.string("暂停下载"))
+            AppButton(systemImage: "xmark", style: .ghost, size: .small) {
+                viewModel.cancelDownload(capability: capability)
+            }
+            .help(pluginLocalization.string("取消下载"))
         } else if isPaused {
             AppButton(systemImage: "play.fill", style: .tonal, size: .small) {
                 resumeDownload(modelID)
             }
             .help(pluginLocalization.string("继续下载"))
             AppButton(systemImage: "xmark", style: .ghost, size: .small) {
-                capability.cancelDownload()
+                viewModel.cancelDownload(capability: capability)
             }
             .help(pluginLocalization.string("取消下载"))
+        } else if isQueued {
+            // 已在队列中：不再给按钮，避免重复入队。
+            EmptyView()
         } else {
             AppButton(pluginLocalization.string("下载"), systemImage: "arrow.down.circle", style: .primary, size: .small) {
                 startDownload(modelID)
@@ -220,16 +320,6 @@ struct ProviderModelDownloadView: View {
     private func resumeDownload(_ modelID: String) {
         Task {
             await viewModel.resumeDownload(modelID: modelID, capability: capability)
-        }
-    }
-
-    private func delete(_ modelID: String) {
-        viewModel.clearError()
-        do {
-            try capability.deleteDownloadedModel(modelID: modelID)
-            capability.refreshDownloadState()
-        } catch {
-            viewModel.reportError(modelID: modelID, message: error.localizedDescription)
         }
     }
 }

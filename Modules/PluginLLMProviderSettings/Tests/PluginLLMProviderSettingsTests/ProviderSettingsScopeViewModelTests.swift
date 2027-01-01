@@ -149,8 +149,9 @@ struct ProviderSettingsScopeViewModelTests {
     @Test("范围枚举提供云端 / 本地两个页签标题与图标")
     func scopeExposesTitlesAndIcons() {
         #expect(ProviderSettingsScope.allCases == [.cloud, .local])
-        #expect(ProviderSettingsScope.cloud.title == pluginLocalization.string("Cloud"))
-        #expect(ProviderSettingsScope.local.title == pluginLocalization.string("Local"))
+        // 与实现用同一个 key 比较：直接拿英文字面量比会随系统语言时过时灵。
+        #expect(ProviderSettingsScope.cloud.title == pluginLocalization.string("云端"))
+        #expect(ProviderSettingsScope.local.title == pluginLocalization.string("本地"))
         #expect(ProviderSettingsScope.cloud.systemImage == "cloud")
         #expect(ProviderSettingsScope.local.systemImage == "cpu")
     }

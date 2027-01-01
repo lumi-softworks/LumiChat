@@ -99,6 +99,8 @@ enum ChatGPTTimelineMarkerStyle {
         case MessageTimelineEvent.agentLoopRetryRenderKind: return "arrow.clockwise"
         case MessageTimelineEvent.goalTaskContinuationRenderKind: return "flag"
         case MessageTimelineEvent.modelSwitchedRenderKind: return "arrow.left.arrow.right"
+        case MessageTimelineEvent.reasoningEffortChangedRenderKind:
+            return ReasoningEffortChangedPresentation.iconName(for: message)
         default: return "info.circle"
         }
     }

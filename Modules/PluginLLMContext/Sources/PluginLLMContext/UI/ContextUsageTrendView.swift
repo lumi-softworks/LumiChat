@@ -5,18 +5,18 @@ import SwiftUI
 ///
 /// 作为 `ContextPopover` 的一段，展示当前会话每次请求的输入规模变化。
 ///
-/// 曲线按**固定间距**排布：请求次数少时铺满图表，请求次数多时保持间距并
-/// 支持横向滚动，屏幕上的点密度不会随对话变长而变密。数据一个不丢，
-/// 因此每一次压缩回落都仍然可见。
+/// 曲线始终铺满图表宽度，不需要横向滚动。请求次数超过上限后按桶取每桶
+/// 极值降采样：尖峰与压缩回落仍然保留，因此长会话也能一眼看全趋势。
 struct ContextUsageTrendView: View {
     @LumiTheme private var theme
 
     let history: ContextUsageHistory
 
-    /// 曲线上相邻数据点的固定间距（点）。
+    /// 图表最多绘制的数据点数。
     ///
-    /// 8 点是「圆点不重叠」与「一屏能看足够多点」之间的平衡点。
-    private static let pointSpacing: CGFloat = 8
+    /// 超过后降采样，曲线保持一屏可见；150 点在常见弹窗宽度下
+    /// 相邻点左右间距约 2pt，趋势与压缩回落仍然清晰。
+    private static let maximumVisiblePoints = 150
 
     private var chartPoints: [AppLineChartPoint] {
         history.samples.map { AppLineChartPoint(date: $0.date, value: Double($0.tokens)) }
@@ -50,7 +50,9 @@ struct ContextUsageTrendView: View {
                     valueLabel: { value in
                         Int(value).formattedContextSize
                     },
-                    fixedPointSpacing: Self.pointSpacing,
+                    maximumVisiblePoints: Self.maximumVisiblePoints,
+                    // 铺满宽度后点会变密，交给组件在重叠时自动隐藏圆点。
+                    pointStyle: .automatic,
                     guides: guides,
                     // 横轴是请求序号而不是时间：同一天里的多次请求在日期标签下
                     // 完全无法区分，标成序号才与横轴的真实含义一致。

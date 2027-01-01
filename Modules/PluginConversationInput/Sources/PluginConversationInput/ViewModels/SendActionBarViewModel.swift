@@ -17,9 +17,23 @@ final class SendActionBarViewModel: ObservableObject, SuperLog {
 
     private let capability: any ConversationInputCapability
     /// 是否已经在等待在途附件读取。避免重复点击排起多条发送链。
-    private var isWaitingForAttachmentReads = false
+/// 编辑模式下的发送转交目标，由插件接到输入框 ViewModel 的 `send()`。
+    var onEditSubmit: (() -> Void)?
+
+        private var isWaitingForAttachmentReads = false
 
     @Published private(set) var state: SendActionBarState
+
+    /// 待确认的大内存本地模型告警；非 `nil` 时视图弹出二次确认。
+    @Published private(set) var pendingLocalModelWarning: LocalModelMemoryWarning?
+
+    /// 等待大模型二次确认的发送快照。确认后按这份快照继续，取消则丢弃。
+    private struct PendingSend {
+        let content: String
+        let blocks: [CollapsedContentBlock]
+        let conversationID: UUID?
+    }
+    private var pendingWarningSend: PendingSend?
 
     // MARK: - Lifecycle
 
@@ -95,6 +109,13 @@ final class SendActionBarViewModel: ObservableObject, SuperLog {
         // 附件）当成新消息重复提交。标记由两条发送入口共用。
         guard !capability.isCommittingDraft else { return }
 
+        // 编辑模式下的提交只由输入框 ViewModel 负责：它持有编辑会话、暂存的
+        // 编辑前草稿与失败重试状态，这里直接转交，避免两处各写一遍编辑路径。
+        if capability.editSession != nil {
+            onEditSubmit?()
+            return
+        }
+
         // 在按下 Send 的瞬间快照正文与折叠块。附件异步读取期间用户可能继续
         // 编辑，发出去的必须是按下 Send 时的那一份草稿，而不是读取结束后
         // 输入框里的新内容（#1172）。附件本身仍等读取结束再快照（#1023）。
@@ -104,6 +125,42 @@ final class SendActionBarViewModel: ObservableObject, SuperLog {
         // 仍落在发起发送的那个会话，绝不能把新会话的独立草稿当成这次发送（#1173）。
         let conversationID = capability.selectedConversationID
 
+        // 大内存本地模型：先二次确认再提交。确认发生在落库之前，取消时
+        // 用户消息不会先上屏再消失，输入框草稿原样保留。编辑模式的提交
+        // 已在上面转交输入框 ViewModel，由它的门禁覆盖。
+        if let warning = capability.localModelMemoryWarning(for: conversationID) {
+            pendingWarningSend = PendingSend(
+                content: content,
+                blocks: blocks,
+                conversationID: conversationID
+            )
+            pendingLocalModelWarning = warning
+            return
+        }
+
+        proceedSend(content: content, blocks: blocks, conversationID: conversationID)
+    }
+
+    /// 大模型二次确认：继续发送。
+    func confirmLocalModelSend() {
+        guard let pending = pendingWarningSend else { return }
+        pendingWarningSend = nil
+        pendingLocalModelWarning = nil
+        proceedSend(
+            content: pending.content,
+            blocks: pending.blocks,
+            conversationID: pending.conversationID
+        )
+    }
+
+    /// 大模型二次确认：取消发送，草稿原样保留。
+    func cancelLocalModelSend() {
+        pendingWarningSend = nil
+        pendingLocalModelWarning = nil
+    }
+
+    /// 确认通过（或无需确认）后的提交链路。
+    private func proceedSend(content: String, blocks: [CollapsedContentBlock], conversationID: UUID?) {
         // 附件还在异步读取：等读取结束再提交，否则这条消息会漏掉用户刚选中
         // 的附件，附件又滚进下一条无关消息（#1023）。
         if capability.pendingAttachmentReadCount > 0 {

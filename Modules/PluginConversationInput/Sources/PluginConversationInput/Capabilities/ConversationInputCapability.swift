@@ -1,8 +1,11 @@
 import Foundation
+import KitLLM
+import PluginMessageSender
 import ProviderConversation
 import ProviderConversationInput
 import ProviderConversationInputBlock
 import ProviderConversationState
+import ProviderLLMManager
 import ProviderMessage
 import ProviderMessageSender
 import SwiftUI
@@ -80,6 +83,19 @@ protocol ConversationInputCapability: AnyObject {
 
     func cancelCurrentRequest()
 
+    // MARK: - Editing
+
+    /// 进行中的编辑会话。由输入框 ViewModel 维护；发送按钮据此改走编辑提交路径。
+    var editSession: MessageEditSession? { get set }
+    @discardableResult
+    func addEditingObserver(
+        _ callback: @escaping (MessageEditingEvent) -> Void
+    ) -> any MessageEditingObserverHandle
+    /// 截断被编辑的消息及其之后的全部消息，再把草稿作为新回合发出。
+    func submitEdit(_ draft: MessageEditDraft) async throws -> MessageSendCommit
+    /// 结束编辑会话，不改动时间线。
+    func cancelEditing()
+
     // MARK: - Conversation / sending state
 
     var selectedConversationID: UUID? { get }
@@ -89,6 +105,14 @@ protocol ConversationInputCapability: AnyObject {
     ///
     /// 停止按钮的可见性由它决定：只要还有活没干完，就给用户一个停止入口。
     func canStop(for conversationID: UUID?) -> Bool
+
+    // MARK: - Local model memory confirmation
+
+    /// 目标会话当前生效模型的大内存二次确认信息；无需确认时返回 `nil`。
+    ///
+    /// 两条发送入口在提交前都要过这道门：本地模型首次加载可能占用数 GB
+    /// 内存并拖慢整机，确认发生在落库之前，用户取消时输入框草稿原样保留。
+    func localModelMemoryWarning(for conversationID: UUID?) -> LocalModelMemoryWarning?
 
     // MARK: - Observation
 
@@ -123,6 +147,14 @@ protocol ConversationInputCapability: AnyObject {
     ) -> any ConversationStateObserverHandle
 }
 
+extension ConversationInputCapability {
+    /// 默认不做大模型确认：未接入 LLM 管理能力的实现（含既有测试替身）
+    /// 无需改动即可编译，行为与接入前一致。
+    func localModelMemoryWarning(for conversationID: UUID?) -> LocalModelMemoryWarning? {
+        nil
+    }
+}
+
 /// 将输入/发送相关 Provider 适配为插件能力。
 @MainActor
 final class ConversationInputCapabilityAdapter: ConversationInputCapability {
@@ -131,23 +163,31 @@ final class ConversationInputCapabilityAdapter: ConversationInputCapability {
     private let sender: (any MessageSendingProviding)?
     private let conversations: (any ConversationManaging)?
     private let conversationState: (any ConversationStateProviding)?
+    private let editing: (any MessageEditingProviding)?
+    /// LLM 管理能力。可选依赖：缺失时跳过大模型确认，发送照常。
+    private let llmManager: (any LLMManaging)?
     /// 草稿里的折叠块区间。草稿级状态，随正文一起清空。
     private var storedCollapsedBlocks: [CollapsedContentBlock] = []
     /// 草稿提交中标记。两条发送入口共用，见协议声明。
     private var storedIsCommittingDraft = false
+    private var storedEditSession: MessageEditSession?
 
     init(
         input: (any ConversationInputProviding)?,
         blocks: (any ConversationInputBlockProviding)? = nil,
         sender: (any MessageSendingProviding)?,
         conversations: (any ConversationManaging)?,
-        conversationState: (any ConversationStateProviding)?
+        conversationState: (any ConversationStateProviding)?,
+        editing: (any MessageEditingProviding)? = nil,
+        llmManager: (any LLMManaging)? = nil
     ) {
         self.input = input
         self.blocks = blocks
         self.sender = sender
         self.conversations = conversations
         self.conversationState = conversationState
+        self.editing = editing
+        self.llmManager = llmManager
     }
 
     // MARK: - Input
@@ -289,6 +329,29 @@ final class ConversationInputCapabilityAdapter: ConversationInputCapability {
         sender?.cancelCurrentRequest()
     }
 
+    // MARK: - Editing
+
+    var editSession: MessageEditSession? {
+        get { storedEditSession }
+        set { storedEditSession = newValue }
+    }
+
+    func addEditingObserver(
+        _ callback: @escaping (MessageEditingEvent) -> Void
+    ) -> any MessageEditingObserverHandle {
+        editing?.addObserver(callback) ?? NoopMessageEditingObserverHandle()
+    }
+
+    func submitEdit(_ draft: MessageEditDraft) async throws -> MessageSendCommit {
+        guard let editing else { throw MessageEditError.noActiveEdit }
+        return try await editing.submitEdit(draft)
+    }
+
+    func cancelEditing() {
+        guard let session = storedEditSession else { return }
+        editing?.cancelEditing(in: session.draft.conversationID)
+    }
+
     // MARK: - Conversation / sending state
 
     var selectedConversationID: UUID? {
@@ -303,6 +366,36 @@ final class ConversationInputCapabilityAdapter: ConversationInputCapability {
     func canStop(for conversationID: UUID?) -> Bool {
         guard let conversationID else { return false }
         return conversationState?.state(for: conversationID).canStop ?? false
+    }
+
+    // MARK: - Local model memory confirmation
+
+    func localModelMemoryWarning(for conversationID: UUID?) -> LocalModelMemoryWarning? {
+        guard let llmManager,
+              let modelID = effectiveModelID(for: conversationID),
+              let route = llmManager.modelRoute(for: modelID) else {
+            return nil
+        }
+        // 驻留状态由供应商自报：已驻留的模型不会再触发加载，不再打扰用户。
+        let residency = llmManager.provider(id: route.providerID) as? any LLMModelResidencyProviding
+        let isResident = residency?.isModelResident(modelID: route.modelInfo.id)
+        return LocalModelMemoryWarning.warningIfHeavy(
+            providerInfo: route.providerInfo,
+            modelInfo: route.modelInfo,
+            physicalMemoryBytes: Int64(ProcessInfo.processInfo.physicalMemory),
+            isModelResident: isResident
+        )
+    }
+
+    /// 目标会话的生效模型：会话级选择优先；未设置或已失效时回退全局选中。
+    private func effectiveModelID(for conversationID: UUID?) -> LLMModelID? {
+        if let conversationID,
+           let raw = conversations?.modelID(for: conversationID),
+           let parsed = LLMModelID(rawValue: raw),
+           llmManager?.modelRoute(for: parsed) != nil {
+            return parsed
+        }
+        return llmManager?.selectedModelID
     }
 
     // MARK: - Observation
@@ -351,5 +444,9 @@ private final class NoopTextInputObserverHandle: TextInputObserverHandle {
 }
 
 private final class NoopMessageSenderObserverHandle: MessageSenderObserverHandle {
+    func cancel() {}
+}
+
+private final class NoopMessageEditingObserverHandle: MessageEditingObserverHandle {
     func cancel() {}
 }

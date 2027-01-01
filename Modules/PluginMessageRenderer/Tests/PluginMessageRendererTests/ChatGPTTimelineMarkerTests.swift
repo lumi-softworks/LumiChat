@@ -81,6 +81,34 @@ struct ChatGPTTimelineMarkerTests {
         #expect(ChatGPTTimelineMarkerStyle.goalTitles(for: withoutGoal).isEmpty)
     }
 
+    @Test("推理强度切换按目标档位取图标，关闭时回退大脑轮廓")
+    func reasoningEffortIconFollowsTarget() {
+        let maxed = message(
+            renderKind: MessageTimelineEvent.reasoningEffortChangedRenderKind,
+            metadata: [
+                MessageTimelineEvent.metadataKey: MessageTimelineEvent.reasoningEffortChanged,
+                MessageTimelineEvent.reasoningEffortToKey: "max",
+            ]
+        )
+        #expect(ChatGPTTimelineMarkerStyle.iconName(for: maxed) == "flame.fill")
+
+        let off = message(
+            renderKind: MessageTimelineEvent.reasoningEffortChangedRenderKind,
+            metadata: [
+                MessageTimelineEvent.metadataKey: MessageTimelineEvent.reasoningEffortChanged,
+                MessageTimelineEvent.reasoningEffortToKey: MessageTimelineEvent.reasoningEffortOff,
+            ]
+        )
+        #expect(ChatGPTTimelineMarkerStyle.iconName(for: off) == "brain.head.profile")
+
+        // 文案使用写入时已本地化的正文。
+        let switched = message(
+            content: "推理强度：高 → 最高",
+            renderKind: MessageTimelineEvent.reasoningEffortChangedRenderKind
+        )
+        #expect(ChatGPTTimelineMarkerStyle.displayText(for: switched) == "推理强度：高 → 最高")
+    }
+
     @Test("图标按事件类型选择，都是系统 SF Symbol")
     func iconsAreSystemSymbols() {
         let cases: [(String, String)] = [

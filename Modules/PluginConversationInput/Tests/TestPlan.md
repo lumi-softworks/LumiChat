@@ -97,6 +97,12 @@ PluginConversationInput 是编辑器底部输入区的实现包，包含**发送
 - **CollapsedContentChip 配色一致性**（4 条）：由 `usesInjectedFillColor`、`usesInjectedTitleColor` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **CollapsedContentChip 垂直对齐**（5 条）：由 `alignsChipTitleWithBodyText`、`alignsPillWithBodyTextBand` 等用例锁定；改动该模块时优先跑对应测试文件。
 
+- **输入框编辑会话**（15 条）：由 `beginEditingPrefillsDraftAndStashesCurrentInput`、`endingEditingRestoresStashedDraft`、`endedEventForOtherConversationIsIgnored` 等用例锁定；改动该模块时优先跑对应测试文件。
+- **大内存本地模型纯判定**（9 条）：由 `cloudModelNeverWarns`、`unknownOrZeroMemoryNeverWarns`、`lightLocalModelDoesNotWarn` 等用例锁定；改动该模块时优先跑对应测试文件。
+- **发送按钮大模型确认门禁**（5 条）：由 `sendWithWarningDoesNotCommit`、`confirmCommitsAndClearsWarning`、`confirmCommitsSnapshotTakenAtSendPress` 等用例锁定；改动该模块时优先跑对应测试文件。
+- **输入框大模型确认门禁**（4 条）：由 `sendWithWarningDoesNotCommit`、`confirmCommitsAndClearsWarning`、`cancelDiscardsPendingSend` 等用例锁定；改动该模块时优先跑对应测试文件。
+- **输入能力大模型告警适配**（6 条）：由 `conversationLevelModelWarns`、`unsetConversationModelFallsBackToGlobalSelection`、`staleConversationModelFallsBackToGlobalSelection` 等用例锁定；改动该模块时优先跑对应测试文件。
+
 ## 测试用例清单
 
 | ID | 类别 | 描述 | 前置条件 | 操作步骤 | 预期结果 | 优先级 | 状态 | 测试方法 |
@@ -397,8 +403,8 @@ PluginConversationInput 是编辑器底部输入区的实现包，包含**发送
 | 188 | 命中测试 | chip 矩形外的空白点不命中 chip | 同上 | `pastePreviewHit(at: 矩形下方 30px)` | nil（空白区不再吞点击） | P1 | ✅ 已覆盖 | `pointOutsideChipDoesNotHit` |
 | 189 | 命中测试 | chip 矩形左侧的空白点不命中 chip | 同上 | `pastePreviewHit(at: 矩形左侧 40px)` | nil | P1 | ✅ 已覆盖 | `pointLeftOfChipDoesNotHit` |
 
-> 说明：清单 **233 条场景 / 239 个测试方法**已在 macOS 上实跑通过
-> （`swift test` → 208 tests in 31 suites，全部通过；早期记录的 6 条 chip 几何
+> 说明：清单 **272 条场景 / 269 个测试方法**已在 macOS 上实跑通过
+> （`swift test` → 278 tests in 41 suites，全部通过；早期记录的 6 条 chip 几何
 > 用例失败已不复现，当前 HEAD 无失败用例）。
 >
 > 实现中几条易错约定已在用例里显式锁定：
@@ -646,6 +652,45 @@ PluginConversationInput 是编辑器底部输入区的实现包，包含**发送
 | 231 | 拖放 | 拖入读取失败的图片时展示具体原因（**回归 #520**） | 目录冒充 `unreadable.png` | `attachImage` 后等待 `errorMessage` | 错误提示非空，池为空 | P1 | ✅ 已覆盖 | `droppingUnreadableImageSurfacesReason` |
 | 232 | 拖放 | 批量拖入含空图片时同样上报错误，其余附件正常入池（**回归 #520**） | 0 字节 PNG + `note.txt` | `attach(droppedURLs:)` 后等待 `errorMessage` | 错误提示包含文件名，图片池空、文件池仅 `note.txt` | P1 | ✅ 已覆盖 | `batchDropWithEmptyImageSurfacesError` |
 | 233 | 拖放 | 拖入 Provider 不支持的 TIFF 图片时转码为 PNG（**回归 #519**） | ImageIO 生成的 1×1 TIFF | `attachImage` 后等待挂起池 | `mimeType == image/png` 且字节带 PNG 签名 | P1 | ✅ 已覆盖 | `droppingProviderUnsupportedImageTranscodesToPNG` |
+| 234 | 输入框编辑会话 | 进入编辑：暂存未发送草稿，输入框换成被编辑消息的正文、附件与折叠块 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `beginEditingPrefillsDraftAndStashesCurrentInput` |
+| 235 | 输入框编辑会话 | 编辑结束：恢复编辑前的正文、附件与折叠块，并清空编辑会话 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `endingEditingRestoresStashedDraft` |
+| 236 | 输入框编辑会话 | 其他会话的结束事件不影响当前编辑会话 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `endedEventForOtherConversationIsIgnored` |
+| 237 | 输入框编辑会话 | 取消编辑：转给编辑 Provider，由它发布结束事件并恢复草稿 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `cancelEditingRestoresStash` |
+| 238 | 输入框编辑会话 | 编辑模式下发送只走编辑提交，普通发送路径不被调用 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `submitUsesEditPathExactlyOnce` |
+| 239 | 输入框编辑会话 | 提交成功后编辑会话结束，输入框回到编辑前的草稿 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `successfulSubmitEndsEditingAndRestoresStash` |
+| 240 | 输入框编辑会话 | 等待回合停下的窗口里重复触发发送不会重复提交 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `repeatedSendWhileSubmittingIsIgnored` |
+| 241 | 输入框编辑会话 | 编辑模式下发送按钮只转交给输入框 ViewModel | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `actionBarForwardsSendWhileEditing` |
+| 242 | 输入框编辑会话 | 提交失败：保留编辑后的正文与附件，显示错误，仍处于编辑模式 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `submitErrorKeepsDraftAndEditSession` |
+| 243 | 输入框编辑会话 | 失败后重试再次走编辑提交 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `retryAfterErrorSubmitsAgain` |
+| 244 | 输入框编辑会话 | 切换会话结束编辑：先恢复编辑前草稿，再按常规切换清空输入框 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `conversationSwitchEndsEditingAndClearsInput` |
+| 245 | 输入框编辑会话 | 编辑期间增删附件，提交的是提交瞬间的附件集合 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `attachmentChangesWhileEditingReachSubmitEdit` |
+| 246 | 输入框编辑会话 | 去掉全部附件后只提交正文 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `removingAllAttachmentsSubmitsTextOnly` |
+| 247 | 输入框编辑会话 | 按折叠块生成的富文本拍平后与原草稿一致（chip 还原不改正文与区间） | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `restoredChipsFlattenBackToTheSameDraft` |
+| 248 | 输入框编辑会话 | 区间越界的折叠块按纯文本保留，不会丢字 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `outOfRangeBlocksStayAsPlainText` |
+| 249 | 大内存本地模型纯判定 | 云模型不提醒：没有加载开销 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `cloudModelNeverWarns` |
+| 250 | 大内存本地模型纯判定 | 内存需求未知或为零时不提醒 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `unknownOrZeroMemoryNeverWarns` |
+| 251 | 大内存本地模型纯判定 | 权重体积小的本地模型不提醒，即使档位声明压线 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `lightLocalModelDoesNotWarn` |
+| 252 | 大内存本地模型纯判定 | 权重体积未知时回退档位声明，压线仍提醒 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `tierOnlyModelWarns` |
+| 253 | 大内存本地模型纯判定 | 物理内存读取失败时不提醒，避免拿 0 当分母 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `unknownPhysicalMemoryNeverWarns` |
+| 254 | 大内存本地模型纯判定 | 估算占用按权重体积放大，体积未知才回退档位声明 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `estimatedMemoryUsesWeightsThenFallsBackToTier` |
+| 255 | 大内存本地模型纯判定 | 权重体积为零等同于未知，按档位声明估算 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `zeroWeightSizeFallsBackToTier` |
+| 256 | 大内存本地模型纯判定 | 达到内存占比线的大本地模型提醒，并带出模型名与估算占用 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `heavyLocalModelWarns` |
+| 257 | 大内存本地模型纯判定 | 已驻留的模型不再提醒；未驻留与驻留未知均按保守策略提醒 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `residencyDecidesWhetherToWarn` |
+| 258 | 发送按钮大模型确认门禁 | 有告警时发送不提交，草稿原样保留等待确认 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `sendWithWarningDoesNotCommit` |
+| 259 | 发送按钮大模型确认门禁 | 确认后按快照提交并清空告警 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `confirmCommitsAndClearsWarning` |
+| 260 | 发送按钮大模型确认门禁 | 确认期间修改文本，提交的仍是按下 Send 时的快照 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `confirmCommitsSnapshotTakenAtSendPress` |
+| 261 | 发送按钮大模型确认门禁 | 取消后不提交、告警清空、草稿原样保留 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `cancelDiscardsPendingSend` |
+| 262 | 发送按钮大模型确认门禁 | 无告警时发送直接提交，不进入待确认状态 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `sendWithoutWarningCommitsDirectly` |
+| 263 | 输入框大模型确认门禁 | 回车发送有告警时不提交，草稿原样保留等待确认 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `sendWithWarningDoesNotCommit` |
+| 264 | 输入框大模型确认门禁 | 确认后按快照提交并清空告警 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `confirmCommitsAndClearsWarning` |
+| 265 | 输入框大模型确认门禁 | 取消后不提交、告警清空、草稿原样保留 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `cancelDiscardsPendingSend` |
+| 266 | 输入框大模型确认门禁 | 无告警时发送直接提交，不进入待确认状态 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `sendWithoutWarningCommitsDirectly` |
+| 267 | 输入能力大模型告警适配 | 会话级选中的大本地模型命中告警 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `conversationLevelModelWarns` |
+| 268 | 输入能力大模型告警适配 | 会话未设置模型时回退全局选中模型 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `unsetConversationModelFallsBackToGlobalSelection` |
+| 269 | 输入能力大模型告警适配 | 会话级模型已失效时回退全局选中模型 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `staleConversationModelFallsBackToGlobalSelection` |
+| 270 | 输入能力大模型告警适配 | 供应商自报已驻留时不提醒，未驻留时提醒 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `residencyFromProviderDecidesWarning` |
+| 271 | 输入能力大模型告警适配 | 供应商未接入驻留查询时按未知保守提醒 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `providerWithoutResidencyWarnsConservatively` |
+| 272 | 输入能力大模型告警适配 | 缺 LLM 管理能力时直接放行 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `missingLLMManagerNeverWarns` |
 
 > **#803 变异验证**（恢复后 GREEN）：M1 去掉 `updateNSView` 里的 `syncFocus` 调用
 > （还原「从不消费焦点 binding」的旧行为）→ ID 228 RED（焦点停在代码编辑器替身）、
@@ -658,10 +703,10 @@ PluginConversationInput 是编辑器底部输入区的实现包，包含**发送
 
 ## 覆盖率统计
 
-- P0: 已覆盖 85 / 85
-- P1: 已覆盖 130 / 130
-- P2: 已覆盖 18 / 18
-- **合计: 233 / 233**（仅表示清单场景，非源码覆盖率）
+- P0: 已覆盖 88 / 88
+- P1: 已覆盖 167 / 167
+- P2: 已覆盖 17 / 17
+- **合计: 272 / 272**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 

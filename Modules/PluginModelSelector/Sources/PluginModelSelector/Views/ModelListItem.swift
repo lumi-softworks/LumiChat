@@ -1,6 +1,7 @@
 import Foundation
 import LumiUI
 import ProviderLLMManager
+import ProviderMessage
 import KitLLM
 import SwiftUI
 
@@ -26,6 +27,10 @@ struct ModelListItem: View {
     let isUtilityModel: Bool
     /// 本地模型的下载状态；远程供应商为 `.unavailable`（不展示角标）。
     let downloadStatus: ModelDownloadStatus
+    /// 该模型的历史生成速度统计（跨会话 token 加权平均）。
+    ///
+    /// 弹窗打开时异步加载；无样本时为 `nil`，不显示速度标签。
+    let speedStat: ModelSpeedStat?
     let onSelect: () -> Void
 
     init(
@@ -35,6 +40,7 @@ struct ModelListItem: View {
         modelInfo: LLMModelInfo?,
         isUtilityModel: Bool = false,
         downloadStatus: ModelDownloadStatus = .unavailable,
+        speedStat: ModelSpeedStat? = nil,
         onSelect: @escaping () -> Void
     ) {
         self.displayName = displayName
@@ -43,6 +49,7 @@ struct ModelListItem: View {
         self.modelInfo = modelInfo
         self.isUtilityModel = isUtilityModel
         self.downloadStatus = downloadStatus
+        self.speedStat = speedStat
         self.onSelect = onSelect
     }
 
@@ -87,7 +94,7 @@ struct ModelListItem: View {
                     }
                 }
 
-                if let modelInfo, hasAnyCapability(modelInfo) {
+                if hasAnyCapability(modelInfo) || downloadSizeText != nil || speedStat != nil {
                     capabilityRow(modelInfo)
                 }
             }
@@ -128,28 +135,79 @@ struct ModelListItem: View {
 
     // MARK: - Capability Row
 
-    private func hasAnyCapability(_ info: LLMModelInfo) -> Bool {
-        info.supportsVision || info.supportsTools
+    /// 未下载模型的体积提示：点下去之前就能看到要占多少磁盘。
+    ///
+    /// 已下载 / 下载中的模型不重复展示：角标已经说明了状态。
+    private var downloadSizeText: String? {
+        guard let sizeBytes = modelInfo?.downloadSizeBytes, sizeBytes > 0 else { return nil }
+        switch downloadStatus {
+        case .notDownloaded, .failed:
+            let size = ByteCountFormatter.string(fromByteCount: sizeBytes, countStyle: .file)
+            return String(format: pluginLocalization.string("About %@"), size)
+        case .unavailable, .downloading, .paused, .downloaded:
+            return nil
+        }
+    }
+
+    private func hasAnyCapability(_ info: LLMModelInfo?) -> Bool {
+        info?.supportsVision == true || info?.supportsTools == true
     }
 
     @ViewBuilder
-    private func capabilityRow(_ info: LLMModelInfo) -> some View {
+    private func capabilityRow(_ info: LLMModelInfo?) -> some View {
         HStack(spacing: 6) {
-            if info.supportsVision {
+            if info?.supportsVision == true {
                 AppTag("Vision", systemImage: "eye")
             }
-            if info.supportsTools {
+            if info?.supportsTools == true {
                 AppTag("Tools", systemImage: "wrench.and.screwdriver")
+            }
+            if let downloadSizeText {
+                Text(downloadSizeText)
+                    .font(.appMicroEmphasized)
+                    .foregroundColor(theme.textTertiary)
+            }
+
+            if let speedStat {
+                speedTag(speedStat)
             }
 
             Spacer()
 
-            if let contextWindowSize = info.contextWindowSize {
+            if let contextWindowSize = info?.contextWindowSize {
                 Text(formatContextWindow(contextWindowSize))
                     .font(.appMicroEmphasized)
                     .foregroundColor(theme.textTertiary)
             }
         }
+    }
+
+    /// 历史平均生成速度：gauge 图标 + token 加权平均 tokens/s。
+    ///
+    /// 无样本时整行不显示（`nil` 的 `speedStat` 不渲染 capabilityRow 的这一段）。
+    private func speedTag(_ stat: ModelSpeedStat) -> some View {
+        HStack(spacing: 3) {
+            Image(systemName: "speedometer")
+                .font(.appMicroEmphasized)
+            Text(formatTokensPerSecond(stat.averageTokensPerSecond))
+                .font(.appMicroEmphasized)
+                .contentTransition(.numericText())
+        }
+        .foregroundColor(theme.textTertiary)
+        .help(speedTooltip(stat))
+    }
+
+    /// 速度数值格式：一位小数；≥100 时取整（宽度过高的精度没有意义）。
+    private func formatTokensPerSecond(_ tps: Double) -> String {
+        tps >= 100 ? String(format: "%.0f tok/s", tps) : String(format: "%.1f tok/s", tps)
+    }
+
+    /// 悬浮说明：解释统计口径，帮助用户理解「为什么是平均速度」。
+    private func speedTooltip(_ stat: ModelSpeedStat) -> String {
+        String(
+            format: pluginLocalization.string("Average generation speed over the last 30 days (token-weighted, %@ samples)"),
+            stat.sampleCount
+        )
     }
 
     /// 上下文窗口按 K / M 缩写展示（与旧版一致）。

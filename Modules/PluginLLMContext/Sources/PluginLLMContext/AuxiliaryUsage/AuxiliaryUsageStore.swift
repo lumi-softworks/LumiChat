@@ -30,7 +30,9 @@ actor AuxiliaryUsageStore {
                 cacheTotalInputTokenCount: entry.cacheTotalInputTokenCount,
                 isEstimated: entry.isEstimated,
                 date: entry.date,
-                sourceLastMessageID: entry.sourceLastMessageID
+                sourceLastMessageID: entry.sourceLastMessageID,
+                clearedTokenCount: entry.clearedTokenCount,
+                avoidedCompaction: entry.avoidedCompaction
             )
         )
         try context.save()
@@ -84,7 +86,9 @@ actor AuxiliaryUsageStore {
             cacheTotalInputTokenCount: model.cacheTotalInputTokenCount,
             isEstimated: model.isEstimated,
             date: model.date,
-            sourceLastMessageID: model.sourceLastMessageID
+            sourceLastMessageID: model.sourceLastMessageID,
+            clearedTokenCount: model.clearedTokenCount,
+            avoidedCompaction: model.avoidedCompaction
         )
     }
 }

@@ -6,6 +6,7 @@ import LumiUI
 import ProviderChatSection
 import ProviderConversation
 import ProviderLLMManager
+import ProviderMessage
 import ProviderToast
 import LumiLoggingKit
 import SwiftUI
@@ -56,7 +57,10 @@ public final class ConversationReasoningPlugin: SuperPlugin, SuperLog {
                 ReasoningActionBarButton(
                     conversations: conversations,
                     toast: kernel.resolveProvider((any ToastProviding).self),
-                    llm: kernel.resolveProvider((any LLMManaging).self)
+                    llm: kernel.resolveProvider((any LLMManaging).self),
+                    recorder: ReasoningEffortTimelineRecorder(
+                        messages: kernel.resolveProvider((any MessageManaging).self)
+                    )
                 )
             },
         ])
@@ -75,6 +79,8 @@ struct ReasoningActionBarButton: View {
     let toast: (any ToastProviding)?
     /// 用于读取当前模型的思考能力；缺失时按通用行为渲染菜单。
     let llm: (any LLMManaging)?
+    /// 把档位变更写进当前会话时间线；缺失时只改偏好不记录。
+    let recorder: ReasoningEffortTimelineRecorder?
 
     @State private var isPopoverPresented = false
     @State private var refreshToken = 0
@@ -84,11 +90,13 @@ struct ReasoningActionBarButton: View {
     init(
         conversations: any ConversationManaging,
         toast: (any ToastProviding)? = nil,
-        llm: (any LLMManaging)? = nil
+        llm: (any LLMManaging)? = nil,
+        recorder: ReasoningEffortTimelineRecorder? = nil
     ) {
         self.conversations = conversations
         self.toast = toast
         self.llm = llm
+        self.recorder = recorder
     }
 
     /// 是否开启思考（nil = 关闭）。
@@ -195,11 +203,16 @@ struct ReasoningActionBarButton: View {
     }
 
     func apply(_ option: ReasoningOption) {
+        // 先记下变更前的档位，写入之后再记一条时间线事件；
+        // 事件只写进真实会话，New Chat 的全局默认变更没有时间线可落。
+        let previousEffort = selectedEffort
+        let conversationID = conversations.selectedConversationID
+
         // 选中会话时只改该会话；只有 New Chat（无选中会话）才改全局默认值，
         // 否则调整一个已有会话会连带改掉之后新建会话的默认档位。
         switch option {
         case .off:
-            if let id = conversations.selectedConversationID {
+            if let id = conversationID {
                 conversations.clearReasoningEffort(for: id)
             } else {
                 conversations.setGlobalReasoningEffort(nil)
@@ -210,7 +223,7 @@ struct ReasoningActionBarButton: View {
                 detail: pluginLocalization.string("Off"),
             )
         case let .effort(effort):
-            if let id = conversations.selectedConversationID {
+            if let id = conversationID {
                 conversations.setReasoningEffort(effort, for: id)
             } else {
                 conversations.setGlobalReasoningEffort(effort)
@@ -221,12 +234,26 @@ struct ReasoningActionBarButton: View {
                 detail: effort.levelCode,
             )
         }
+
+        recorder?.record(
+            conversationID: conversationID,
+            from: previousEffort,
+            to: option.effortValue
+        )
     }
 }
 
 enum ReasoningOption: Equatable {
     case off
     case effort(ReasoningEffort)
+
+    /// 该选项对应的实际档位（`nil` 为关闭）。
+    var effortValue: ReasoningEffort? {
+        switch self {
+        case .off: nil
+        case let .effort(effort): effort
+        }
+    }
 }
 
 private struct ReasoningPopover: View {

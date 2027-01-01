@@ -37,11 +37,25 @@ struct ConversationInputView: View {
                 .padding(.bottom, 4)
             }
 
+            if viewModel.editSession != nil {
+                EditSessionBanner(onCancel: { viewModel.cancelEditing() })
+                    .padding(.bottom, 4)
+            }
+
             ComposerView(
                 viewModel: viewModel,
                 onSend: { viewModel.send() }
             )
         }
         .background(theme.background)
+        // 回车发送路径的大模型二次确认。
+        .localModelMemoryWarningDialog(
+            warning: Binding(
+                get: { viewModel.pendingLocalModelWarning },
+                set: { _ in viewModel.cancelLocalModelSend() }
+            ),
+            onConfirm: { viewModel.confirmLocalModelSend() },
+            onCancel: { viewModel.cancelLocalModelSend() }
+        )
     }
 }

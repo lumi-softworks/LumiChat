@@ -30,7 +30,7 @@ struct CollapsedContentChips: View {
                     switch segment {
                     case let .plain(value):
                         Text(value)
-                            .font(.appBody)
+                            .font(ChatBodyTypography.font)
                             .foregroundColor(theme.textPrimary)
                             .lineSpacing(3)
                             .textSelection(.enabled)

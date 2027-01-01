@@ -197,11 +197,11 @@ struct MessageRendererPluginTests {
         )
     }
 
-    @Test("13 个内置渲染器全部注册")
+    @Test("14 个内置渲染器全部注册")
     func registersAllBuiltinRenderers() throws {
         let kernel = try makeKernel()
         let manager = try #require(kernel.resolveProvider((any MessageRenderingProviding).self))
-        #expect(manager.allRenderers.count == 13)
+        #expect(manager.allRenderers.count == 14)
         let ids = Set(manager.allRenderers.map(\.id))
         #expect(ids.contains("core-user-message"))
         #expect(ids.contains("core-assistant-message"))
@@ -214,6 +214,7 @@ struct MessageRendererPluginTests {
         #expect(ids.contains("core-agent-loop-retry"))
         #expect(ids.contains("core-goal-task-continuation"))
         #expect(ids.contains("core-model-switched"))
+        #expect(ids.contains("core-reasoning-effort-changed"))
         #expect(ids.contains("core-tool-step-group"))
         #expect(ids.contains("core-default-markdown"))
     }
@@ -246,6 +247,8 @@ struct MessageRendererPluginTests {
         // 模型切换时间线：role 为 system 时也必须走专用渲染器，
         // 而不是被通用的 core-system-message 接管。
         #expect(manager.renderer(for: message(role: .system, renderKind: MessageTimelineEvent.modelSwitchedRenderKind))?.id == "core-model-switched")
+        // 推理强度切换同样是 system 消息里的时间线事件（#1325）。
+        #expect(manager.renderer(for: message(role: .system, renderKind: MessageTimelineEvent.reasoningEffortChangedRenderKind))?.id == "core-reasoning-effort-changed")
         // 错误消息
         #expect(manager.renderer(for: message(role: .assistant, isError: true))?.id == "core-error-message")
     }

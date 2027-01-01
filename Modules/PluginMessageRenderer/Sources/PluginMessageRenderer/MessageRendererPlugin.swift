@@ -104,6 +104,9 @@ public final class MessageRendererPlugin: SuperPlugin, SuperLog {
             CoreModelSwitchedRenderer.item(capability: capability, baseOrder: base)
         )
         manager.register(
+            CoreReasoningEffortChangedRenderer.item(capability: capability, baseOrder: base)
+        )
+        manager.register(
             CoreStatusMessageRenderer.item(capability: capability, baseOrder: base)
         )
         manager.register(

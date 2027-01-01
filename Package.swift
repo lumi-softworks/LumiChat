@@ -38,21 +38,22 @@ let package = Package(
         .package(url: "https://github.com/lumi-softworks/LumiLocalization.git", from: "1.0.3"),
         .package(url: "https://github.com/lumi-softworks/LumiLogging.git", from: "1.0.3"),
         .package(url: "https://github.com/lumi-softworks/LumiSettings.git", from: "1.1.1"),
-        .package(url: "https://github.com/lumi-softworks/LumiKitLLM.git", from: "1.1.1"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviderToolManager.git", from: "1.0.4"),
+        .package(url: "https://github.com/lumi-softworks/LumiKitLLM.git", from: "1.3.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiKitUserModels.git", from: "1.0.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviderToolManager.git", from: "1.0.5"),
         .package(url: "https://github.com/lumi-softworks/LumiKitMarkdown.git", from: "1.0.1"),
-        .package(url: "https://github.com/lumi-softworks/LumiKitMessageList.git", from: "1.0.0"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviderAgentLoop.git", from: "1.0.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiKitMessageList.git", from: "1.1.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviderAgentLoop.git", from: "1.0.1"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderConversationInputBlock.git", from: "1.0.0"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderConversationState.git", from: "1.0.0"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderLifecycleHooks.git", from: "1.0.0"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderLLMManager.git", from: "1.0.0"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviderMessage.git", from: "1.0.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviderMessage.git", from: "1.1.1"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderMessageRendering.git", from: "1.0.0"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviderMessageSender.git", from: "1.0.0"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviderMessageStreaming.git", from: "1.0.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviderMessageSender.git", from: "1.0.1"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviderMessageStreaming.git", from: "1.1.0"),
         .package(url: "https://github.com/lumi-softworks/LumiKitAgentTool.git", from: "1.0.5"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviderLLMContext.git", from: "1.0.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviderLLMContext.git", from: "1.1.0"),
     ],
     targets: [
         .target(
@@ -68,7 +69,10 @@ let package = Package(
                 .product(name: "ProviderConversationInput", package: "LumiProviders"),
                 .product(name: "ProviderMessage", package: "LumiProviderMessage"),
                 .product(name: "ProviderMessageSender", package: "LumiProviderMessageSender"),
+                .product(name: "ProviderLLMManager", package: "LumiProviderLLMManager"),
+                .product(name: "KitLLM", package: "LumiKitLLM"),
                 .product(name: "LumiLoggingKit", package: "LumiLogging"),
+                "PluginMessageSender",
             ],
             path: "Modules/PluginConversationInput/Sources/PluginConversationInput",
             resources: [.process("../../Resources/Localizable.xcstrings")]
@@ -141,6 +145,7 @@ let package = Package(
                 .product(name: "ProviderConversation", package: "LumiProviders"),
                 .product(name: "ProviderMessage", package: "LumiProviderMessage"),
                 .product(name: "LumiLoggingKit", package: "LumiLogging"),
+                .product(name: "ProviderToolManager", package: "LumiProviderToolManager"),
             ],
             path: "Modules/PluginMessageSender/Sources/PluginMessageSender"
         ),
@@ -156,6 +161,7 @@ let package = Package(
                 .product(name: "ProviderMessage", package: "LumiProviderMessage"),
                 .product(name: "ProviderStorage", package: "LumiProviders"),
                 .product(name: "KitLLM", package: "LumiKitLLM"),
+                .product(name: "KitUserModels", package: "LumiKitUserModels"),
                 .product(name: "ProviderToast", package: "LumiProviders"),
             ],
             path: "Modules/PluginModelSelector/Sources/PluginModelSelector",
@@ -310,6 +316,7 @@ let package = Package(
                 .product(name: "ProviderLLMManager", package: "LumiProviderLLMManager"),
                 .product(name: "ProviderToast", package: "LumiProviders"),
                 .product(name: "ProviderAgentLoop", package: "LumiProviderAgentLoop"),
+                .product(name: "ProviderMessage", package: "LumiProviderMessage"),
             ],
             path: "Modules/PluginConversationBehavior/Sources/PluginConversationBehavior",
             resources: [.process("../../Resources/Localizable.xcstrings")]
@@ -436,9 +443,19 @@ let package = Package(
             ]
         ),
         .testTarget(
+            name: "PluginConversationBehaviorTests",
+            dependencies: [
+                "PluginConversationBehavior",
+                .product(name: "ProviderMessage", package: "LumiProviderMessage"),
+                .product(name: "ProviderConversation", package: "LumiProviders"),
+            ],
+            path: "Modules/PluginConversationBehavior/Tests/PluginConversationBehaviorTests"
+        ),
+        .testTarget(
             name: "PluginConversationInputTests",
             dependencies: [
                 "PluginConversationInput",
+                "PluginMessageSender",
                 .product(name: "ProviderAgentLoop", package: "LumiProviderAgentLoop"),
                 .product(name: "ProviderConversation", package: "LumiProviders"),
                 .product(name: "ProviderConversationInput", package: "LumiProviders"),
@@ -446,6 +463,8 @@ let package = Package(
                 .product(name: "ProviderLifecycleHooks", package: "LumiProviderLifecycleHooks"),
                 .product(name: "ProviderMessage", package: "LumiProviderMessage"),
                 .product(name: "ProviderMessageSender", package: "LumiProviderMessageSender"),
+                .product(name: "KitLLM", package: "LumiKitLLM"),
+                .product(name: "ProviderLLMManager", package: "LumiProviderLLMManager"),
             ],
             path: "Modules/PluginConversationInput/Tests/PluginConversationInputTests"
         ),
@@ -489,6 +508,7 @@ let package = Package(
                 .product(name: "ProviderLifecycleHooks", package: "LumiProviderLifecycleHooks"),
                 .product(name: "ProviderConversation", package: "LumiProviders"),
                 .product(name: "ProviderMessage", package: "LumiProviderMessage"),
+                .product(name: "ProviderToolManager", package: "LumiProviderToolManager"),
             ],
             path: "Modules/PluginMessageSender/Tests/PluginMessageSenderTests"
         ),
@@ -520,6 +540,17 @@ let package = Package(
                 .product(name: "ProviderLLMManager", package: "LumiProviderLLMManager"),
             ],
             path: "Modules/PluginLLMProviderOpenAI/Tests/PluginLLMProviderOpenAITests"
+        ),
+        .testTarget(
+            name: "PluginLLMContextTests",
+            dependencies: [
+                "PluginLLMContext",
+                .product(name: "ProviderLLMContext", package: "LumiProviderLLMContext"),
+                .product(name: "ProviderConversation", package: "LumiProviders"),
+                .product(name: "ProviderLLMManager", package: "LumiProviderLLMManager"),
+                .product(name: "ProviderMessage", package: "LumiProviderMessage"),
+            ],
+            path: "Modules/PluginLLMContext/Tests/PluginLLMContextTests"
         ),
     ]
 )
