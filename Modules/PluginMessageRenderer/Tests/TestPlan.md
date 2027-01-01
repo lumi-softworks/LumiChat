@@ -2,10 +2,10 @@
 
 ## 包概述
 
-PluginMessageRenderer 的实现包，包含 14 个主要类型；当前测试覆盖 339 条用例。
+PluginMessageRenderer 的实现包，包含 14 个主要类型；当前测试覆盖 345 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 34 个，用例总数: 339
+测试文件: 38 个，用例总数: 345
 
 核心组件（源码目录）:
 - `Capabilities/`
@@ -422,27 +422,33 @@ PluginMessageRenderer 的实现包，包含 14 个主要类型；当前测试覆
 | 337 | ReasoningEffortChangedPresentation | 图标按目标档位取 ReasoningEffort 的图标（#1325） | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `iconFollowsTargetEffort` |
 | 338 | ReasoningEffortChangedPresentation | 关闭与未知档位回退到大脑轮廓（#1325） | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `offAndUnknownFallBackToBrain` |
 | 339 | ReasoningEffortChangedPresentation | 正文使用写入时已本地化的摘要（#1325） | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `displayTextUsesPersistedSummary` |
+| 340 | ToolJobActivityHub | 同一 manager 的多张卡片共享一个底层 Job observer | 30 张卡片订阅同一 ToolManagerProviding | 初始化卡片并触发一条 jobID 事件 | 底层 addToolJobObserver 仅注册 1 次，仅目标卡片更新 | P1 | ✅ 已覆盖 | `manyCardsShareSingleManagerObserver` |
+| 341 | ToolJobActivityHub | live 事件按 jobID 或会话内 key 精确命中，不同回合同 toolCallID 不得串扰 | 3 张卡片含同 toolCallID 不同 turnID 组合 | 依次发送 completed 与 started 事件 | jobID 事件只更新对应 jobID 卡片，key 事件不跨 turn 更新 | P0 | ✅ 已覆盖 | `liveEventsRespectJobIDAndScopedKey` |
+| 342 | ToolJobActivityHub | 初始无 jobID 时按 key 匹配并把后续索引迁移到新 jobID | manager 初始查询返回 nil 的卡片 | 先发 started 快照再发 key 不匹配的 output 事件 | 首事件经 key 兜底命中，后续经新 jobID 索引命中更新 | P1 | ✅ 已覆盖 | `nilInitialJobRebindsJobIDIndex` |
+| 343 | ToolJobActivityHub | restored 批量快照优先按 jobID 匹配、key 兜底，未命中卡片保持不变 | 3 张卡片与交错顺序的恢复数组 | 发送单条 restored 批量事件 | jobID 命中优先于 key，仅 key 命中走兜底，未命中保持原快照 | P1 | ✅ 已覆盖 | `restoredBatchPrefersJobIDThenKey` |
+| 344 | ToolJobActivityHub | 相同快照去重不重复发布，内容变化才发布 | 已绑定初始 job 的卡片订阅 $job | 连续提交两份相同快照后再提交新快照 | 相同快照零次新增发布，新快照恰好发布 1 次 | P1 | ✅ 已覆盖 | `equalSnapshotDoesNotRepublish` |
+| 345 | ToolJobActivityHub | Hub 弱引用卡片避免泄漏，死订阅回收与句柄释放后可安全重订阅 | 临时卡片已释放且另有存活卡片的共享 Hub | 触发恢复清理、释放剩余卡片、再新建卡片订阅 | Hub 不强持有卡片，部分存活时句柄保留，全清后取消并支持重订阅 | P0 | ✅ 已覆盖 | `weakLifecycleAndHandleTeardown` |
 
 > 说明：全部 **339 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
-- P0: 已覆盖 53 / 53
-- P1: 已覆盖 242 / 242
+- P0: 已覆盖 55 / 55
+- P1: 已覆盖 246 / 246
 - P2: 已覆盖 44 / 44
-- **合计: 339 / 339**（仅表示清单场景，非源码覆盖率）
+- **合计: 345 / 345**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（53 条）
-- **P1**: 其余功能性用例（242 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（55 条）
+- **P1**: 其余功能性用例（246 条）
 - **P2**: 稳定常量、占位、文案、空集合等边界用例（44 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 339 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 345 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 
