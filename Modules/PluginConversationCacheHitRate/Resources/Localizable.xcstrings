@@ -1,2610 +1,4878 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Export Failed" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Export Failed"
+  "sourceLanguage": "en",
+  "strings": {
+    "Export Failed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Failed"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "匯出失敗"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯出失敗"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "导出失败"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出失败"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "匯出失敗"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯出失敗"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "匯出失敗"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯出失敗"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "書き出し失敗"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "書き出し失敗"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "내보내기 실패"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "내보내기 실패"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Export fehlgeschlagen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export fehlgeschlagen"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Échec de l’export"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échec de l’export"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Error de exportación"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error de exportación"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esportazione non riuscita"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esportazione non riuscita"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Falha na exportação"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha na exportação"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Экспорт не выполнен"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Экспорт не выполнен"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "فشل التصدير"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشل التصدير"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dışa Aktarma Başarısız"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dışa Aktarma Başarısız"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Exporteren mislukt"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporteren mislukt"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eksport nie powiódł się"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksport nie powiódł się"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xuất không thành công"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xuất không thành công"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การส่งออกล้มเหลว"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การส่งออกล้มเหลว"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ekspor Gagal"
-          }
-        }
-      }
-    },
-    "OK" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekspor Gagal"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "好"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'exportació ha fallat"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "好"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export se nezdařil"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "好"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksport mislykkedes"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "好"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η εξαγωγή απέτυχε"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error al exportar"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "확인"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vienti epäonnistui"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échec de l'exportation"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הייצוא נכשל"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एक्सपोर्ट विफल"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Va bene"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izvoz nije uspio"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az exportálás sikertelen"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ОК"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksport Gagal"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "حسنًا"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksport mislyktes"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "tamam"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha na exportação"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Oké"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportul a eșuat"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export zlyhal"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "được rồi"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporten misslyckades"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ตกลง"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Oke"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося експортувати"
           }
         }
       }
     },
-    "Average hit rate" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Average hit rate"
+    "OK": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "平均命中率"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "好"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "平均命中率"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "好"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "平均命中率"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "好"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "平均命中率"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "好"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "平均ヒット率"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "평균 적중률"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "확인"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Durchschnittliche Trefferquote"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taux de réussite moyen"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tasa de aciertos promedio"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tasso di successo medio"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Va bene"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taxa média de acerto"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Средняя результативность"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ОК"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "متوسط معدل الإصابة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حسنًا"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ortalama isabet oranı"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tamam"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gemiddeld trefferpercentage"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oké"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Średni współczynnik trafień"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tỷ lệ trúng trung bình"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "được rồi"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อัตราการเข้าชมเฉลี่ย"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ตกลง"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tingkat keberhasilan rata-rata"
-          }
-        }
-      }
-    },
-    "Cache Hit Rate" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cache Hit Rate"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oke"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "缓存命中率"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "D'acord"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快取命中率"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快取命中率"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快取命中率"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "キャッシュヒット率"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aceptar"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "캐시 적중률"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cache-Trefferquote"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taux de réussite du cache"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "אישור"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tasa de aciertos de caché"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ठीक है"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tasso di riscontri nella cache"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "U redu"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taxa de acertos do cache"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rendben"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Скорость попадания в кэш"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "معدل ضرب ذاكرة التخزين المؤقت"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Önbellek İsabet Oranı"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cachehitpercentage"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Współczynnik trafień w pamięci podręcznej"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tỷ lệ truy cập bộ đệm"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อัตราการเข้าถึงแคช"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tingkat Hit Cache"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Гаразд"
           }
         }
       }
     },
-    "Cache hit rate trend" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cache hit rate trend"
+    "Average hit rate": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Average hit rate"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "缓存命中率趋势"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均命中率"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快取命中率趨勢"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均命中率"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快取命中率趨勢"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均命中率"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快取命中率趨勢"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均命中率"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "キャッシュヒット率の推移"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均ヒット率"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "캐시 적중률 추이"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "평균 적중률"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cache-Trefferquotentrend"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durchschnittliche Trefferquote"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tendance du taux de réussite du cache"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite moyen"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tendencia de la tasa de aciertos de caché"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos promedio"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andamento del tasso di successo della cache"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasso di successo medio"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tendência da taxa de acertos do cache"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa média de acerto"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Тенденция попадания в кэш"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Средняя результативность"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "بلغت ذاكرة التخزين المؤقت اتجاه المعدل"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متوسط معدل الإصابة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Önbellek isabet oranı eğilimi"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ortalama isabet oranı"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trend van het cachetrefferpercentage"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemiddeld trefferpercentage"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trend współczynnika trafień w pamięci podręcznej"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Średni współczynnik trafień"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xu hướng tỷ lệ truy cập bộ đệm"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tỷ lệ trúng trung bình"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แนวโน้มอัตราการเข้าชมแคช"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อัตราการเข้าชมเฉลี่ย"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tren tingkat hit cache"
-          }
-        }
-      }
-    },
-    "Cache hit rate unavailable" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cache hit rate unavailable"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tingkat keberhasilan rata-rata"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "缓存命中率暂不可用"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa d'encerts mitjana"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快取命中率暫不可用"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Průměrná míra zásahů"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快取命中率暫不可用"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gennemsnitlig hitrate"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快取命中率暫不可用"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μέσο ποσοστό επιτυχιών"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "キャッシュヒット率を取得できません"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos media"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "캐시 적중률을 사용할 수 없음"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keskimääräinen osumatarkkuus"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cache-Trefferquote nicht verfügbar"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite moyen"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taux de réussite du cache indisponible"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שיעור פגיעות ממוצע"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tasa de aciertos de caché no disponible"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "औसत हिट दर"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Percentuale di riscontri nella cache non disponibile"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prosječna stopa pogodaka"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taxa de acertos do cache indisponível"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Átlagos találati arány"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Коэффициент попадания в кэш недоступен."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kadar hit purata"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "معدل الوصول إلى ذاكرة التخزين المؤقت غير متاح"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gjennomsnittlig treffrate"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Önbellek isabet oranı mevcut değil"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa de acertos média"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cachehitpercentage niet beschikbaar"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rată medie de reușită"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Współczynnik trafień w pamięci podręcznej niedostępny"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Priemerná miera zásahov"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tỷ lệ truy cập bộ đệm không có sẵn"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Genomsnittlig träffrekvens"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อัตราการเข้าถึงแคชไม่พร้อมใช้งาน"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tingkat cache hit tidak tersedia"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Середній показник влучань"
           }
         }
       }
     },
-    "Cache hit rate unavailable: click for details" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cache hit rate unavailable: click for details"
+    "Cache Hit Rate": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache Hit Rate"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "缓存命中率暂不可用：点击查看详情"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缓存命中率"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快取命中率暫不可用：點擊查看詳情"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快取命中率"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快取命中率暫不可用：點擊查看詳情"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快取命中率"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快取命中率暫不可用：點擊查看詳情"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快取命中率"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "キャッシュヒット率を取得できません: 詳細をクリック"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャッシュヒット率"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "캐시 적중률을 사용할 수 없음: 자세히 보기 클릭"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "캐시 적중률"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cache-Trefferquote nicht verfügbar: Details anzeigen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache-Trefferquote"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taux de réussite du cache indisponible : cliquez pour les détails"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite du cache"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tasa de aciertos de caché no disponible: haz clic para ver detalles"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos de caché"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Percentuale di riscontri nella cache non disponibile: fare clic per i dettagli"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasso di riscontri nella cache"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taxa de acertos do cache indisponível: clique para obter detalhes"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa de acertos do cache"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Показатель попадания в кэш недоступен: нажмите, чтобы узнать подробности."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скорость попадания в кэш"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "معدل ضربات ذاكرة التخزين المؤقت غير متاح: انقر للحصول على التفاصيل"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "معدل ضرب ذاكرة التخزين المؤقت"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Önbellek isabet oranı mevcut değil: ayrıntılar için tıklayın"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önbellek İsabet Oranı"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cachehitpercentage niet beschikbaar: klik voor details"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cachehitpercentage"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Współczynnik trafień w pamięci podręcznej niedostępny: kliknij, aby uzyskać szczegółowe informacje"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Współczynnik trafień w pamięci podręcznej"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tỷ lệ truy cập bộ đệm không có sẵn: nhấp để biết chi tiết"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tỷ lệ truy cập bộ đệm"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อัตราการเข้าถึงแคชไม่พร้อมใช้งาน: คลิกเพื่อดูรายละเอียด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อัตราการเข้าถึงแคช"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tingkat cache hit tidak tersedia: klik untuk detailnya"
-          }
-        }
-      }
-    },
-    "Cached tokens" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cached tokens"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tingkat Hit Cache"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已缓存令牌"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa d'encerts de memòria cau"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已快取權杖"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Míra zásahů mezipaměti"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已快取權杖"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache-hitrate"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已快取權杖"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ποσοστό επιτυχιών προσωρινής μνήμης"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "キャッシュ済みトークン"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos de caché"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "캐시된 토큰"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Välimuistin osumatarkkuus"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zwischengespeicherte Token"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite du cache"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jetons mis en cache"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שיעור פגיעות מטמון"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tokens en caché"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कैश हिट दर"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token memorizzati nella cache"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopa pogodaka predmemorije"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tokens armazenados em cache"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gyorsítótár-találati arány"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Кэшированные токены"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kadar Hit Cache"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الرموز المخزنة مؤقتا"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hurtigbuffer-treffrate"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Önbelleğe alınmış jetonlar"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa de acertos de cache"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gecachte tokens"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rată de reușită cache"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tokeny buforowane"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Miera zásahov vyrovnávacej pamäte"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mã thông báo được lưu trong bộ nhớ đệm"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cachens träffrekvens"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "โทเค็นแคช"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token yang di-cache"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відсоток влучань у кеш"
           }
         }
       }
     },
-    "Cumulative" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cumulative"
+    "Cache hit rate trend": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache hit rate trend"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "累计"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缓存命中率趋势"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "累計"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快取命中率趨勢"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "累計"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快取命中率趨勢"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "累計"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快取命中率趨勢"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "累積"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャッシュヒット率の推移"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "누적"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "캐시 적중률 추이"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kumuliert"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache-Trefferquotentrend"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cumulatif"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendance du taux de réussite du cache"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Acumulado"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendencia de la tasa de aciertos de caché"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cumulativo"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Andamento del tasso di successo della cache"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cumulativo"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendência da taxa de acertos do cache"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "кумулятивный"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тенденция попадания в кэш"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تراكمي"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بلغت ذاكرة التخزين المؤقت اتجاه المعدل"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kümülatif"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önbellek isabet oranı eğilimi"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cumulatief"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trend van het cachetrefferpercentage"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Skumulowane"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trend współczynnika trafień w pamięci podręcznej"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "tích lũy"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xu hướng tỷ lệ truy cập bộ đệm"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "สะสม"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แนวโน้มอัตราการเข้าชมแคช"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kumulatif"
-          }
-        }
-      }
-    },
-    "Current hit rate" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Current hit rate"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tren tingkat hit cache"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "当前命中率"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendència de la taxa d'encerts de memòria cau"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "目前命中率"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trend míry zásahů mezipaměti"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "目前命中率"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trend for cache-hitrate"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "目前命中率"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τάση ποσοστού επιτυχιών προσωρινής μνήμης"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "現在のヒット率"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendencia de la tasa de aciertos de caché"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "현재 적중률"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Välimuistin osumatarkkuuden trendi"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktuelle Trefferquote"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendance du taux de réussite du cache"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taux de réussite actuel"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מגמת שיעור פגיעות המטמון"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tasa de aciertos actual"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कैश हिट दर प्रवृत्ति"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tasso di successo attuale"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trend stope pogodaka predmemorije"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taxa de acerto atual"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gyorsítótár-találati arány trendje"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Текущий процент попаданий"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trend Kadar Hit Cache"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "معدل الضرب الحالي"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trend for hurtigbuffer-treffrate"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mevcut isabet oranı"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendência da taxa de acertos de cache"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Huidig trefferpercentage"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendința ratei de reușită cache"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktualny współczynnik trafień"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trend miery zásahov vyrovnávacej pamäte"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tỷ lệ trúng hiện tại"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trend för cachens träffrekvens"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อัตราการเข้าชมปัจจุบัน"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tingkat keberhasilan saat ini"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Динаміка відсотка влучань у кеш"
           }
         }
       }
     },
-    "Highest hit rate" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Highest hit rate"
+    "Cache hit rate unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache hit rate unavailable"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最高命中率"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缓存命中率暂不可用"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最高命中率"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快取命中率暫不可用"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最高命中率"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快取命中率暫不可用"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最高命中率"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快取命中率暫不可用"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最高ヒット率"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャッシュヒット率を取得できません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "최고 적중률"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "캐시 적중률을 사용할 수 없음"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Höchste Trefferquote"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache-Trefferquote nicht verfügbar"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taux de réussite le plus élevé"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite du cache indisponible"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tasa de aciertos más alta"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos de caché no disponible"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tasso di successo più alto"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Percentuale di riscontri nella cache non disponibile"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Maior taxa de acerto"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa de acertos do cache indisponível"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Самый высокий процент попаданий"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Коэффициент попадания в кэш недоступен."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "أعلى معدل ضرب"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "معدل الوصول إلى ذاكرة التخزين المؤقت غير متاح"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "En yüksek isabet oranı"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önbellek isabet oranı mevcut değil"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hoogste hitpercentage"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cachehitpercentage niet beschikbaar"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Najwyższy współczynnik trafień"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Współczynnik trafień w pamięci podręcznej niedostępny"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tỷ lệ trúng cao nhất"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tỷ lệ truy cập bộ đệm không có sẵn"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อัตราการเข้าชมสูงสุด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อัตราการเข้าถึงแคชไม่พร้อมใช้งาน"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tingkat hit tertinggi"
-          }
-        }
-      }
-    },
-    "Lowest hit rate" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lowest hit rate"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tingkat cache hit tidak tersedia"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最低命中率"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa d'encerts de memòria cau no disponible"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最低命中率"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Míra zásahů mezipaměti není k dispozici"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最低命中率"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache-hitrate ikke tilgængelig"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最低命中率"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το ποσοστό επιτυχιών προσωρινής μνήμης δεν είναι διαθέσιμο"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最低ヒット率"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos de caché no disponible"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "최저 적중률"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Välimuistin osumatarkkuus ei saatavilla"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Niedrigste Trefferquote"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite du cache indisponible"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taux de réussite le plus bas"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שיעור פגיעות המטמון אינו זמין"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tasa de aciertos más baja"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कैश हिट दर उपलब्ध नहीं"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tasso di successo più basso"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopa pogodaka predmemorije nije dostupna"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taxa de acerto mais baixa"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gyorsítótár-találati arány nem érhető el"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Самый низкий процент попаданий"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kadar Hit Cache tidak tersedia"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "أدنى معدل ضرب"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hurtigbuffer-treffrate er utilgjengelig"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "En düşük isabet oranı"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa de acertos de cache indisponível"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Laagste hitpercentage"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rata de reușită cache indisponibilă"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Najniższy współczynnik trafień"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Miera zásahov vyrovnávacej pamäte nie je k dispozícii"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tỷ lệ trúng thấp nhất"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cachens träffrekvens är inte tillgänglig"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อัตราการเข้าชมต่ำสุด"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tingkat hit terendah"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відсоток влучань у кеш недоступний"
           }
         }
       }
     },
-    "No cache usage history yet" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No cache usage history yet"
+    "Cache hit rate unavailable: click for details": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache hit rate unavailable: click for details"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暂无缓存用量历史"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缓存命中率暂不可用：点击查看详情"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暫無快取用量歷史"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快取命中率暫不可用：點擊查看詳情"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暫無快取用量歷史"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快取命中率暫不可用：點擊查看詳情"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暫無快取用量歷史"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快取命中率暫不可用：點擊查看詳情"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "キャッシュ使用量の履歴がまだありません"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャッシュヒット率を取得できません: 詳細をクリック"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "아직 캐시 사용 기록이 없습니다"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "캐시 적중률을 사용할 수 없음: 자세히 보기 클릭"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Noch keine Cache-Nutzungshistorie"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache-Trefferquote nicht verfügbar: Details anzeigen"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pas encore d’historique d’utilisation du cache"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite du cache indisponible : cliquez pour les détails"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aún no hay historial de uso de caché"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos de caché no disponible: haz clic para ver detalles"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessuna cronologia di utilizzo della cache ancora"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Percentuale di riscontri nella cache non disponibile: fare clic per i dettagli"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ainda não há histórico de uso de cache"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa de acertos do cache indisponível: clique para obter detalhes"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Истории использования кэша пока нет."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показатель попадания в кэш недоступен: нажмите, чтобы узнать подробности."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا يوجد سجل استخدام ذاكرة التخزين المؤقت حتى الآن"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "معدل ضربات ذاكرة التخزين المؤقت غير متاح: انقر للحصول على التفاصيل"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Henüz önbellek kullanım geçmişi yok"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önbellek isabet oranı mevcut değil: ayrıntılar için tıklayın"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nog geen geschiedenis van cachegebruik"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cachehitpercentage niet beschikbaar: klik voor details"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie ma jeszcze historii użycia pamięci podręcznej"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Współczynnik trafień w pamięci podręcznej niedostępny: kliknij, aby uzyskać szczegółowe informacje"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chưa có lịch sử sử dụng bộ đệm"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tỷ lệ truy cập bộ đệm không có sẵn: nhấp để biết chi tiết"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ยังไม่มีประวัติการใช้แคช"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อัตราการเข้าถึงแคชไม่พร้อมใช้งาน: คลิกเพื่อดูรายละเอียด"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Belum ada riwayat penggunaan cache"
-          }
-        }
-      }
-    },
-    "No conversation selected. Select a conversation to see cache hit rate." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No conversation selected. Select a conversation to see cache hit rate."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tingkat cache hit tidak tersedia: klik untuk detailnya"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未选择对话。选择一个对话以查看缓存命中率。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa d'encerts de memòria cau no disponible: fes clic per veure els detalls"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選擇對話。選擇一個對話以查看快取命中率。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Míra zásahů mezipaměti není k dispozici: klikněte pro podrobnosti"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選擇對話。選擇一個對話以查看快取命中率。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache-hitrate ikke tilgængelig: klik for detaljer"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選擇對話。選擇一個對話以查看快取命中率。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το ποσοστό επιτυχιών προσωρινής μνήμης δεν είναι διαθέσιμο: κάντε κλικ για λεπτομέρειες"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "会話が選択されていません。キャッシュヒット率を表示するには会話を選択してください。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos de caché no disponible: haz clic para ver los detalles"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "선택된 대화가 없습니다. 캐시 적중률을 보려면 대화를 선택하세요."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Välimuistin osumatarkkuus ei saatavilla: näytä tiedot napsauttamalla"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keine Unterhaltung ausgewählt. Wählen Sie eine Unterhaltung, um die Cache-Trefferquote zu sehen."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite du cache indisponible : cliquez pour plus de détails"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucune conversation sélectionnée. Sélectionnez une conversation pour voir le taux de réussite du cache."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שיעור פגיעות המטמון אינו זמין: לחץ לפרטים"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se seleccionó ninguna conversación. Selecciona una para ver la tasa de aciertos de caché."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कैश हिट दर उपलब्ध नहीं: विवरण के लिए क्लिक करें"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessuna conversazione selezionata. Seleziona una conversazione per visualizzare la percentuale di riscontri nella cache."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopa pogodaka predmemorije nije dostupna: klikni za pojedinosti"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nenhuma conversa selecionada. Selecione uma conversa para ver a taxa de acertos do cache."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gyorsítótár-találati arány nem érhető el: kattints a részletekért"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ни один разговор не выбран. Выберите разговор, чтобы увидеть процент попаданий в кеш."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kadar Hit Cache tidak tersedia: klik untuk butiran"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لم يتم تحديد أي محادثة. حدد محادثة لمعرفة معدل دخول ذاكرة التخزين المؤقت."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hurtigbuffer-treffrate er utilgjengelig: klikk for detaljer"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hiçbir görüşme seçilmedi. Önbellek isabet oranını görmek için bir görüşme seçin."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa de acertos de cache indisponível: clique para ver detalhes"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geen gesprek geselecteerd. Selecteer een gesprek om het cachetrefferpercentage te zien."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rata de reușită cache indisponibilă: dă clic pentru detalii"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie wybrano żadnej rozmowy. Wybierz rozmowę, aby zobaczyć współczynnik trafień w pamięci podręcznej."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Miera zásahov vyrovnávacej pamäte nie je k dispozícii: kliknite pre podrobnosti"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không có cuộc trò chuyện nào được chọn. Chọn một cuộc trò chuyện để xem tỷ lệ truy cập vào bộ nhớ đệm."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cachens träffrekvens är inte tillgänglig: klicka för detaljer"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่ได้เลือกการสนทนา เลือกการสนทนาเพื่อดูอัตราการเข้าถึงแคช"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak ada percakapan yang dipilih. Pilih percakapan untuk melihat tingkat cache hit."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відсоток влучань у кеш недоступний: натисніть, щоб переглянути подробиці"
           }
         }
       }
     },
-    "Requests" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Requests"
+    "Cached tokens": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cached tokens"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "请求数"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已缓存令牌"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請求數"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已快取權杖"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請求數"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已快取權杖"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請求數"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已快取權杖"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "リクエスト"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャッシュ済みトークン"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "요청"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "캐시된 토큰"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anfragen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zwischengespeicherte Token"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Requêtes"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jetons mis en cache"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Solicitudes"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokens en caché"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Richieste"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token memorizzati nella cache"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Solicitações"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokens armazenados em cache"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Запросы"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кэшированные токены"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الطلبات"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الرموز المخزنة مؤقتا"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "İstekler"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önbelleğe alınmış jetonlar"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verzoeken"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gecachte tokens"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Żądania"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokeny buforowane"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Yêu cầu"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mã thông báo được lưu trong bộ nhớ đệm"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "คำขอ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "โทเค็นแคช"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Permintaan"
-          }
-        }
-      }
-    },
-    "Save as image" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Save as image"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token yang di-cache"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "保存为图片"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokens a la memòria cau"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "儲存為圖片"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokeny v mezipaměti"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "儲存為圖片"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cachede tokens"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "儲存為圖片"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διακριτικά προσωρινής μνήμης"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "画像として保存"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokens en caché"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이미지로 저장"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Välimuistiin tallennetut tokenit"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Als Bild speichern"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jetons en cache"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Enregistrer comme image"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "אסימונים במטמון"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Guardar como imagen"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कैश किए गए टोकन"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Salva come immagine"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokeni u predmemoriji"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Salvar como imagem"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gyorsítótárazott tokenek"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Сохранить как изображение"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token dicache"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "حفظ كصورة"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bufrede tokens"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Resim olarak kaydet"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokens em cache"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Opslaan als afbeelding"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokenuri în cache"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zapisz jako obraz"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokeny vo vyrovnávacej pamäti"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lưu dưới dạng hình ảnh"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cachade tokens"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "บันทึกเป็นภาพ"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Simpan sebagai gambar"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Токени в кеші"
           }
         }
       }
     },
-    "The provider did not report cache token usage for this conversation. The model or endpoint may not support caching, the stable prefix may be too short, or no cache has been created yet." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The provider did not report cache token usage for this conversation. The model or endpoint may not support caching, the stable prefix may be too short, or no cache has been created yet."
+    "Cumulative": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cumulative"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "服务提供商未报告本次对话的缓存令牌用量。该模型或端点可能不支持缓存，稳定前缀可能过短，或缓存尚未创建。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "累计"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "服務提供者未回報本次對話的快取權杖用量。該模型或端點可能不支援快取，穩定前綴可能過短，或快取尚未建立。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "累計"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "服務提供者未回報本次對話的快取權杖用量。該模型或端點可能不支援快取，穩定前綴可能過短，或快取尚未建立。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "累計"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "服務提供者未回報本次對話的快取權杖用量。該模型或端點可能不支援快取，穩定前綴可能過短，或快取尚未建立。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "累計"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "この会話ではプロバイダーがキャッシュトークン使用量を報告しませんでした。モデルまたはエンドポイントがキャッシュに対応していない、安定プレフィックスが短すぎる、またはまだキャッシュが作成されていない可能性があります。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "累積"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이 대화에서 제공자가 캐시 토큰 사용량을 보고하지 않았습니다. 모델이나 엔드포인트가 캐싱을 지원하지 않거나, 안정적인 접두사가 너무 짧거나, 아직 캐시가 생성되지 않았을 수 있습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "누적"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der Anbieter hat für diese Unterhaltung keine Cache-Token-Nutzung gemeldet. Modell oder Endpunkt unterstützen möglicherweise kein Caching, das stabile Präfix ist zu kurz oder es wurde noch kein Cache erstellt."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumuliert"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Le fournisseur n’a pas signalé d’utilisation de jetons en cache pour cette conversation. Le modèle ou le point d’accès peut ne pas prendre en charge la mise en cache, le préfixe stable peut être trop court, ou aucun cache n’a encore été créé."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cumulatif"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "El proveedor no informó del uso de tokens de caché en esta conversación. Es posible que el modelo o el endpoint no admitan caché, que el prefijo estable sea demasiado corto o que aún no se haya creado ninguna caché."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acumulado"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il provider non ha segnalato l'utilizzo del token della cache per questa conversazione. Il modello o l'endpoint potrebbero non supportare la memorizzazione nella cache, il prefisso stabile potrebbe essere troppo breve o non è stata ancora creata alcuna cache."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cumulativo"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O provedor não informou o uso do token de cache para esta conversa. O modelo ou endpoint pode não suportar cache, o prefixo estável pode ser muito curto ou nenhum cache foi criado ainda."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cumulativo"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Поставщик не сообщил об использовании токена кэша для этого разговора. Модель или конечная точка могут не поддерживать кэширование, префикс стабильной версии может быть слишком коротким или кеш еще не создан."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "кумулятивный"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لم يُبلغ الموفر عن استخدام رمز ذاكرة التخزين المؤقت لهذه المحادثة. قد لا يدعم النموذج أو نقطة النهاية التخزين المؤقت، أو قد تكون البادئة الثابتة قصيرة جدًا، أو لم يتم إنشاء ذاكرة تخزين مؤقت حتى الآن."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تراكمي"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sağlayıcı bu görüşme için önbellek belirteci kullanımını bildirmedi. Model veya uç nokta önbelleğe almayı desteklemiyor olabilir, kararlı önek çok kısa olabilir veya henüz önbellek oluşturulmamış olabilir."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kümülatif"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "De provider heeft het cachetokengebruik voor dit gesprek niet gerapporteerd. Het model of eindpunt ondersteunt mogelijk geen caching, het stabiele voorvoegsel is mogelijk te kort of er is nog geen cache gemaakt."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cumulatief"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dostawca nie zgłosił użycia tokena pamięci podręcznej w tej rozmowie. Model lub punkt końcowy może nie obsługiwać buforowania, stabilny prefiks może być za krótki lub nie utworzono jeszcze pamięci podręcznej."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skumulowane"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nhà cung cấp không báo cáo việc sử dụng mã thông báo bộ nhớ đệm cho cuộc trò chuyện này. Mô hình hoặc điểm cuối có thể không hỗ trợ bộ đệm, tiền tố ổn định có thể quá ngắn hoặc chưa có bộ đệm nào được tạo."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tích lũy"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ผู้ให้บริการไม่ได้รายงานการใช้โทเค็นแคชสำหรับการสนทนานี้ โมเดลหรือจุดสิ้นสุดอาจไม่รองรับการแคช คำนำหน้าที่เสถียรอาจสั้นเกินไป หรือยังไม่มีการสร้างแคช"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สะสม"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Penyedia tidak melaporkan penggunaan token cache untuk percakapan ini. Model atau titik akhir mungkin tidak mendukung caching, awalan stabil mungkin terlalu pendek, atau belum ada cache yang dibuat."
-          }
-        }
-      }
-    },
-    "This request" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "This request"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumulatif"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "本次请求"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acumulatiu"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "本次請求"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumulativní"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "本次請求"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumulativ"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "本次請求"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σωρευτικό"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "このリクエスト"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acumulado"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이 요청"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumulatiivinen"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Diese Anfrage"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cumulatif"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cette requête"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מצטבר"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esta solicitud"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "संचयी"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Questa richiesta"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumulativno"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Este pedido"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumulatív"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Этот запрос"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumulatif"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "هذا الطلب"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumulativ"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bu istek"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acumulado"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dit verzoek"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cumulativ"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ta prośba"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumulatívne"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Yêu cầu này"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumulativ"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "คำขอนี้"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Permintaan ini"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кумулятивний"
           }
         }
       }
     },
-    "Token-weighted cache hit rate: %@ (%lld requests)" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token-weighted cache hit rate: %1$@ (%2$lld requests)"
+    "Current hit rate": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current hit rate"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "按令牌加权的缓存命中率：%1$@（%2$lld 条请求）"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前命中率"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "按權杖加權的快取命中率：%1$@（%2$lld 條請求）"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前命中率"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "按權杖加權的快取命中率：%1$@（%2$lld 條請求）"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前命中率"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "按權杖加權的快取命中率：%1$@（%2$lld 筆請求）"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前命中率"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "トークン加重キャッシュヒット率: %1$@ (%2$lld リクエスト)"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在のヒット率"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "토큰 가중 캐시 적중률: %1$@ (%2$lld회 요청)"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 적중률"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tokengewichtete Cache-Trefferquote: %1$@ (%2$lld Anfragen)"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuelle Trefferquote"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taux de réussite du cache pondéré par jetons : %1$@ (%2$lld requêtes)"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite actuel"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tasa de aciertos de caché ponderada por tokens: %1$@ (%2$lld solicitudes)"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos actual"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Percentuale di riscontri nella cache ponderata con token: %1$@ (%2$lld richieste)"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasso di successo attuale"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taxa de acertos do cache ponderada por token: %1$@ (%2$lld solicitações)"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa de acerto atual"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Коэффициент попадания в кэш по токенам: %1$@ (%2$lld запросов)"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Текущий процент попаданий"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "معدل ضربات ذاكرة التخزين المؤقت المرجحة بالرمز المميز: %1$@ (%2$lld طلبات)"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "معدل الضرب الحالي"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jeton ağırlıklı önbellek isabet oranı: %1$@ (%2$lld istekler)"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mevcut isabet oranı"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tokengewogen cachetrefferpercentage: %1$@ (%2$lld verzoeken)"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Huidig trefferpercentage"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Współczynnik trafień w pamięci podręcznej ważonej tokenem: %1$@ (żądania%2$lld)"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualny współczynnik trafień"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tỷ lệ truy cập bộ nhớ đệm theo trọng số mã thông báo: %1$@ (%2$lld yêu cầu)"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tỷ lệ trúng hiện tại"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อัตราการเข้าชมแคชแบบถ่วงน้ำหนักโทเค็น: %1$@ (%2$lld คำขอ)"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อัตราการเข้าชมปัจจุบัน"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tingkat pencapaian cache berbobot token: %1$@ (%2$lld permintaan)"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tingkat keberhasilan saat ini"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa d'encerts actual"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuální míra zásahů"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuel hitrate"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τρέχον ποσοστό επιτυχιών"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos actual"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nykyinen osumatarkkuus"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite actuel"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שיעור פגיעות נוכחי"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "वर्तमान हिट दर"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trenutačna stopa pogodaka"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jelenlegi találati arány"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kadar hit semasa"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gjeldende treffrate"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa de acertos atual"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rata de reușită actuală"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuálna miera zásahov"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuell träffrekvens"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поточний відсоток влучань"
           }
         }
       }
     },
-    "Total input tokens" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total input tokens"
+    "Highest hit rate": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Highest hit rate"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "输入令牌总数"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最高命中率"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "輸入權杖總數"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最高命中率"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "輸入權杖總數"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最高命中率"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "輸入權杖總數"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最高命中率"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "入力トークン合計"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最高ヒット率"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "총 입력 토큰"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최고 적중률"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gesamte Eingabe-Token"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Höchste Trefferquote"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total des jetons d’entrée"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite le plus élevé"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total de tokens de entrada"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos más alta"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token di input totali"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasso di successo più alto"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total de tokens de entrada"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maior taxa de acerto"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Общее количество входных токенов"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Самый высокий процент попаданий"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إجمالي رموز الإدخال"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أعلى معدل ضرب"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toplam giriş jetonları"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En yüksek isabet oranı"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Totaal aantal invoertokens"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoogste hitpercentage"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Łączna liczba tokenów wejściowych"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najwyższy współczynnik trafień"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tổng số mã thông báo đầu vào"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tỷ lệ trúng cao nhất"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "โทเค็นอินพุตทั้งหมด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อัตราการเข้าชมสูงสุด"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Total token masukan"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tingkat hit tertinggi"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa d'encerts més alta"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nejvyšší míra zásahů"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Højeste hitrate"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Υψηλότερο ποσοστό επιτυχιών"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos más alta"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korkein osumatarkkuus"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite le plus élevé"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שיעור הפגיעות הגבוה ביותר"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सर्वाधिक हिट दर"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najviša stopa pogodaka"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legmagasabb találati arány"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kadar hit tertinggi"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Høyeste treffrate"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa de acertos mais alta"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cea mai mare rată de reușită"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najvyššia miera zásahov"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Högsta träffrekvens"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Найвищий відсоток влучань"
           }
         }
       }
     },
-    "Waiting for the first assistant response with cache usage data." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Waiting for the first assistant response with cache usage data."
+    "Lowest hit rate": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lowest hit rate"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "等待第一条包含缓存用量数据的助手回复。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最低命中率"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "等待第一條包含快取用量資料的助手回覆。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最低命中率"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "等待第一條包含快取用量資料的助手回覆。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最低命中率"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "等待第一筆包含快取用量資料的助手回覆。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最低命中率"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "キャッシュ使用量データを含む最初のアシスタントの応答を待っています。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最低ヒット率"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "캐시 사용량 데이터가 포함된 첫 어시스턴트 응답을 기다리는 중입니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최저 적중률"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Warten auf die erste Assistentenantwort mit Cache-Nutzungsdaten."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niedrigste Trefferquote"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "En attente de la première réponse de l’assistant avec des données d’utilisation du cache."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite le plus bas"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esperando la primera respuesta del asistente con datos de uso de caché."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos más baja"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In attesa della prima risposta dell'assistente con i dati sull'utilizzo della cache."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasso di successo più basso"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aguardando a primeira resposta do assistente com dados de uso do cache."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa de acerto mais baixa"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ожидаем ответа первого помощника с данными об использовании кэша."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Самый низкий процент попаданий"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "في انتظار استجابة المساعد الأول ببيانات استخدام ذاكرة التخزين المؤقت."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدنى معدل ضرب"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Önbellek kullanım verilerini içeren ilk asistanın yanıtı bekleniyor."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En düşük isabet oranı"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wachten op de eerste assistent-reactie met cachegebruiksgegevens."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laagste hitpercentage"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Oczekiwanie na pierwszą odpowiedź asystenta zawierającą dane o wykorzystaniu pamięci podręcznej."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najniższy współczynnik trafień"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đang chờ phản hồi của trợ lý đầu tiên với dữ liệu sử dụng bộ đệm."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tỷ lệ trúng thấp nhất"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "กำลังรอการตอบสนองของผู้ช่วยคนแรกพร้อมข้อมูลการใช้งานแคช"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อัตราการเข้าชมต่ำสุด"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Menunggu respon asisten pertama dengan data penggunaan cache."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tingkat hit terendah"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa d'encerts més baixa"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nejnižší míra zásahů"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laveste hitrate"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χαμηλότερο ποσοστό επιτυχιών"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos más baja"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alhaisin osumatarkkuus"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite le plus bas"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שיעור הפגיעות הנמוך ביותר"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सबसे कम हिट दर"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najniža stopa pogodaka"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legalacsonyabb találati arány"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kadar hit terendah"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laveste treffrate"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa de acertos mais baixa"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cea mai mică rată de reușită"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Najnižšia miera zásahov"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lägsta träffrekvens"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Найнижчий відсоток влучань"
+          }
+        }
+      }
+    },
+    "No cache usage history yet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No cache usage history yet"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无缓存用量历史"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫無快取用量歷史"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫無快取用量歷史"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫無快取用量歷史"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャッシュ使用量の履歴がまだありません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 캐시 사용 기록이 없습니다"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Cache-Nutzungshistorie"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore d’historique d’utilisation du cache"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay historial de uso de caché"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna cronologia di utilizzo della cache ancora"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não há histórico de uso de cache"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Истории использования кэша пока нет."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد سجل استخدام ذاكرة التخزين المؤقت حتى الآن"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Henüz önbellek kullanım geçmişi yok"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nog geen geschiedenis van cachegebruik"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie ma jeszcze historii użycia pamięci podręcznej"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có lịch sử sử dụng bộ đệm"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ยังไม่มีประวัติการใช้แคช"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum ada riwayat penggunaan cache"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encara no hi ha historial d'ús de la memòria cau"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zatím žádná historie využití mezipaměti"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen cacheforbrugshistorik endnu"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν υπάρχει ακόμη ιστορικό χρήσης προσωρινής μνήμης"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay historial de uso de caché"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei vielä välimuistin käyttöhistoriaa"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore d'historique d'utilisation du cache"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "אין עדיין היסטוריית שימוש במטמון"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अभी तक कोई कैश उपयोग इतिहास नहीं"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Još nema povijesti korištenja predmemorije"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Még nincs gyorsítótár-használati előzmény"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum ada sejarah penggunaan cache"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen hurtigbufferbrukshistorikk ennå"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não há histórico de utilização de cache"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Încă nu există istoric de utilizare a cache-ului"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zatiaľ žiadna história využitia vyrovnávacej pamäte"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen cacheanvändningshistorik än"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ще немає історії використання кешу"
+          }
+        }
+      }
+    },
+    "No conversation selected. Select a conversation to see cache hit rate.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No conversation selected. Select a conversation to see cache hit rate."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未选择对话。选择一个对话以查看缓存命中率。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選擇對話。選擇一個對話以查看快取命中率。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選擇對話。選擇一個對話以查看快取命中率。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選擇對話。選擇一個對話以查看快取命中率。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会話が選択されていません。キャッシュヒット率を表示するには会話を選択してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택된 대화가 없습니다. 캐시 적중률을 보려면 대화를 선택하세요."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Unterhaltung ausgewählt. Wählen Sie eine Unterhaltung, um die Cache-Trefferquote zu sehen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune conversation sélectionnée. Sélectionnez une conversation pour voir le taux de réussite du cache."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se seleccionó ninguna conversación. Selecciona una para ver la tasa de aciertos de caché."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna conversazione selezionata. Seleziona una conversazione per visualizzare la percentuale di riscontri nella cache."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma conversa selecionada. Selecione uma conversa para ver a taxa de acertos do cache."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ни один разговор не выбран. Выберите разговор, чтобы увидеть процент попаданий в кеш."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم تحديد أي محادثة. حدد محادثة لمعرفة معدل دخول ذاكرة التخزين المؤقت."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiçbir görüşme seçilmedi. Önbellek isabet oranını görmek için bir görüşme seçin."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen gesprek geselecteerd. Selecteer een gesprek om het cachetrefferpercentage te zien."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano żadnej rozmowy. Wybierz rozmowę, aby zobaczyć współczynnik trafień w pamięci podręcznej."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có cuộc trò chuyện nào được chọn. Chọn một cuộc trò chuyện để xem tỷ lệ truy cập vào bộ nhớ đệm."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่ได้เลือกการสนทนา เลือกการสนทนาเพื่อดูอัตราการเข้าถึงแคช"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada percakapan yang dipilih. Pilih percakapan untuk melihat tingkat cache hit."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No s'ha seleccionat cap conversa. Selecciona'n una per veure la taxa d'encerts de memòria cau."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Není vybrána žádná konverzace. Vyberte konverzaci a zobrazte míru zásahů mezipaměti."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen samtale valgt. Vælg en samtale for at se cache-hitrate."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν έχει επιλεγεί συνομιλία. Επιλέξτε συνομιλία για να δείτε το ποσοστό επιτυχιών προσωρινής μνήμης."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha seleccionado ninguna conversación. Selecciona una para ver la tasa de aciertos de caché."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keskustelua ei valittu. Valitse keskustelu nähdäksesi välimuistin osumatarkkuuden."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune conversation sélectionnée. Sélectionnez une conversation pour voir le taux de réussite du cache."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לא נבחרה שיחה. בחר שיחה כדי לראות את שיעור פגיעות המטמון."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कोई बातचीत चयनित नहीं है। कैश हिट दर देखने के लिए बातचीत चुनें।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nije odabran razgovor. Odaberi razgovor za prikaz stope pogodaka predmemorije."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nincs kiválasztott beszélgetés. Válassz beszélgetést a gyorsítótár-találati arány megtekintéséhez."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiada perbualan dipilih. Pilih perbualan untuk melihat kadar hit cache."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen samtale valgt. Velg en samtale for å se hurtigbuffer-treffraten."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma conversa selecionada. Selecione uma conversa para ver a taxa de acertos de cache."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicio conversație selectată. Selectează o conversație pentru a vedea rata de reușită cache."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie je vybraná žiadna konverzácia. Vyberte konverzáciu na zobrazenie miery zásahov vyrovnávacej pamäte."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen konversation vald. Välj en konversation för att se cachens träffrekvens."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розмову не вибрано. Виберіть розмову, щоб переглянути відсоток влучань у кеш."
+          }
+        }
+      }
+    },
+    "Requests": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requests"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请求数"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請求數"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請求數"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請求數"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リクエスト"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "요청"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anfragen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requêtes"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solicitudes"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Richieste"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solicitações"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запросы"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الطلبات"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İstekler"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verzoeken"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Żądania"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yêu cầu"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "คำขอ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permintaan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sol·licituds"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Požadavky"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anmodninger"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αιτήματα"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solicitudes"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pyynnöt"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requêtes"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "בקשות"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अनुरोध"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zahtjevi"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kérések"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permintaan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forespørsler"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pedidos"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cereri"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Požiadavky"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Förfrågningar"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запити"
+          }
+        }
+      }
+    },
+    "Save as image": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save as image"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存为图片"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存為圖片"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存為圖片"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存為圖片"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画像として保存"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이미지로 저장"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Als Bild speichern"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrer comme image"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar como imagen"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salva come immagine"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvar como imagem"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохранить как изображение"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حفظ كصورة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resim olarak kaydet"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opslaan als afbeelding"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zapisz jako obraz"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu dưới dạng hình ảnh"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "บันทึกเป็นภาพ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simpan sebagai gambar"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desa com a imatge"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uložit jako obrázek"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gem som billede"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αποθήκευση ως εικόνα"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar como imagen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tallenna kuvana"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrer comme image"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שמור כתמונה"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "छवि के रूप में सहेजें"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spremi kao sliku"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mentés képként"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simpan sebagai imej"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lagre som bilde"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar como imagem"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvează ca imagine"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uložiť ako obrázok"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spara som bild"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зберегти як зображення"
+          }
+        }
+      }
+    },
+    "The provider did not report cache token usage for this conversation. The model or endpoint may not support caching, the stable prefix may be too short, or no cache has been created yet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The provider did not report cache token usage for this conversation. The model or endpoint may not support caching, the stable prefix may be too short, or no cache has been created yet."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务提供商未报告本次对话的缓存令牌用量。该模型或端点可能不支持缓存，稳定前缀可能过短，或缓存尚未创建。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服務提供者未回報本次對話的快取權杖用量。該模型或端點可能不支援快取，穩定前綴可能過短，或快取尚未建立。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服務提供者未回報本次對話的快取權杖用量。該模型或端點可能不支援快取，穩定前綴可能過短，或快取尚未建立。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服務提供者未回報本次對話的快取權杖用量。該模型或端點可能不支援快取，穩定前綴可能過短，或快取尚未建立。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この会話ではプロバイダーがキャッシュトークン使用量を報告しませんでした。モデルまたはエンドポイントがキャッシュに対応していない、安定プレフィックスが短すぎる、またはまだキャッシュが作成されていない可能性があります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 대화에서 제공자가 캐시 토큰 사용량을 보고하지 않았습니다. 모델이나 엔드포인트가 캐싱을 지원하지 않거나, 안정적인 접두사가 너무 짧거나, 아직 캐시가 생성되지 않았을 수 있습니다."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Anbieter hat für diese Unterhaltung keine Cache-Token-Nutzung gemeldet. Modell oder Endpunkt unterstützen möglicherweise kein Caching, das stabile Präfix ist zu kurz oder es wurde noch kein Cache erstellt."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le fournisseur n’a pas signalé d’utilisation de jetons en cache pour cette conversation. Le modèle ou le point d’accès peut ne pas prendre en charge la mise en cache, le préfixe stable peut être trop court, ou aucun cache n’a encore été créé."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El proveedor no informó del uso de tokens de caché en esta conversación. Es posible que el modelo o el endpoint no admitan caché, que el prefijo estable sea demasiado corto o que aún no se haya creado ninguna caché."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il provider non ha segnalato l'utilizzo del token della cache per questa conversazione. Il modello o l'endpoint potrebbero non supportare la memorizzazione nella cache, il prefisso stabile potrebbe essere troppo breve o non è stata ancora creata alcuna cache."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O provedor não informou o uso do token de cache para esta conversa. O modelo ou endpoint pode não suportar cache, o prefixo estável pode ser muito curto ou nenhum cache foi criado ainda."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поставщик не сообщил об использовании токена кэша для этого разговора. Модель или конечная точка могут не поддерживать кэширование, префикс стабильной версии может быть слишком коротким или кеш еще не создан."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُبلغ الموفر عن استخدام رمز ذاكرة التخزين المؤقت لهذه المحادثة. قد لا يدعم النموذج أو نقطة النهاية التخزين المؤقت، أو قد تكون البادئة الثابتة قصيرة جدًا، أو لم يتم إنشاء ذاكرة تخزين مؤقت حتى الآن."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sağlayıcı bu görüşme için önbellek belirteci kullanımını bildirmedi. Model veya uç nokta önbelleğe almayı desteklemiyor olabilir, kararlı önek çok kısa olabilir veya henüz önbellek oluşturulmamış olabilir."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De provider heeft het cachetokengebruik voor dit gesprek niet gerapporteerd. Het model of eindpunt ondersteunt mogelijk geen caching, het stabiele voorvoegsel is mogelijk te kort of er is nog geen cache gemaakt."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dostawca nie zgłosił użycia tokena pamięci podręcznej w tej rozmowie. Model lub punkt końcowy może nie obsługiwać buforowania, stabilny prefiks może być za krótki lub nie utworzono jeszcze pamięci podręcznej."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhà cung cấp không báo cáo việc sử dụng mã thông báo bộ nhớ đệm cho cuộc trò chuyện này. Mô hình hoặc điểm cuối có thể không hỗ trợ bộ đệm, tiền tố ổn định có thể quá ngắn hoặc chưa có bộ đệm nào được tạo."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ผู้ให้บริการไม่ได้รายงานการใช้โทเค็นแคชสำหรับการสนทนานี้ โมเดลหรือจุดสิ้นสุดอาจไม่รองรับการแคช คำนำหน้าที่เสถียรอาจสั้นเกินไป หรือยังไม่มีการสร้างแคช"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penyedia tidak melaporkan penggunaan token cache untuk percakapan ini. Model atau titik akhir mungkin tidak mendukung caching, awalan stabil mungkin terlalu pendek, atau belum ada cache yang dibuat."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El proveïdor no ha informat de l'ús de tokens de memòria cau en aquesta conversa. Pot ser que el model o el punt final no admetin memòria cau, que el prefix estable sigui massa curt o que encara no s'hagi creat cap memòria cau."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poskytovatel nenahlásil využití tokenů mezipaměti pro tuto konverzaci. Model nebo koncový bod nemusí podporovat ukládání do mezipaměti, stabilní prefix může být příliš krátký nebo ještě nebyla vytvořena žádná mezipaměť."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Udbyderen rapporterede ikke cache-tokenforbrug for denne samtale. Modellen eller slutpunktet understøtter muligvis ikke caching, det stabile præfiks kan være for kort, eller der er endnu ikke oprettet en cache."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ο πάροχος δεν ανέφερε χρήση διακριτικών προσωρινής μνήμης για αυτή τη συνομιλία. Το μοντέλο ή το τελικό σημείο ενδέχεται να μην υποστηρίζουν προσωρινή μνήμη, το σταθερό πρόθεμα μπορεί να είναι πολύ σύντομο ή δεν έχει δημιουργηθεί ακόμη προσωρινή μνήμη."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El proveedor no ha informado del uso de tokens de caché en esta conversación. Puede que el modelo o el punto de conexión no admitan caché, que el prefijo estable sea demasiado corto o que aún no se haya creado ninguna caché."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palveluntarjoaja ei ilmoittanut välimuistitokenien käyttöä tässä keskustelussa. Malli tai päätepiste ei ehkä tue välimuistia, vakaa etuliite voi olla liian lyhyt tai välimuistia ei ole vielä luotu."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le fournisseur n'a pas signalé d'utilisation de jetons de cache pour cette conversation. Le modèle ou le point de terminaison peut ne pas prendre en charge la mise en cache, le préfixe stable peut être trop court, ou aucun cache n'a encore été créé."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הספק לא דיווח על שימוש באסימוני מטמון בשיחה זו. ייתכן שהמודל או נקודת הקצה אינם תומכים במטמון, שהקידומת היציבה קצרה מדי, או שעדיין לא נוצר מטמון."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "प्रदाता ने इस बातचीत के लिए कैश टोकन उपयोग रिपोर्ट नहीं किया। हो सकता है कि मॉडल या एंडपॉइंट कैशिंग का समर्थन न करें, स्थिर प्रीफ़िक्स बहुत छोटा हो, या अभी तक कोई कैश नहीं बनाया गया हो।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pružatelj nije prijavio korištenje tokena predmemorije za ovaj razgovor. Model ili završna točka možda ne podržavaju predmemoriranje, stabilni prefiks može biti prekratak ili predmemorija još nije stvorena."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A szolgáltató nem jelzett gyorsítótár-tokenhasználatot ehhez a beszélgetéshez. Lehet, hogy a modell vagy a végpont nem támogatja a gyorsítótárazást, a stabil előtag túl rövid, vagy még nem jött létre gyorsítótár."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pembekal tidak melaporkan penggunaan token cache untuk perbualan ini. Model atau titik akhir mungkin tidak menyokong cache, awalan stabil mungkin terlalu pendek, atau cache belum dicipta."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leverandøren rapporterte ikke hurtigbuffer-tokenbruk for denne samtalen. Modellen eller endepunktet støtter kanskje ikke hurtigbufring, det stabile prefikset kan være for kort, eller det er ennå ikke opprettet en hurtigbuffer."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O fornecedor não comunicou a utilização de tokens de cache nesta conversa. O modelo ou o ponto final pode não suportar cache, o prefixo estável pode ser demasiado curto ou ainda não foi criada nenhuma cache."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Furnizorul nu a raportat utilizarea tokenurilor cache pentru această conversație. Este posibil ca modelul sau punctul final să nu accepte cache, prefixul stabil poate fi prea scurt sau nu a fost creat încă niciun cache."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poskytovateľ nenahlásil využitie tokenov vyrovnávacej pamäte pre túto konverzáciu. Model alebo koncový bod nemusia podporovať ukladanie do vyrovnávacej pamäte, stabilný prefix môže byť príliš krátky alebo ešte nebola vytvorená žiadna vyrovnávacia pamäť."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leverantören rapporterade ingen cache-tokenanvändning för den här konversationen. Modellen eller slutpunkten kanske inte stöder cachelagring, det stabila prefixet kan vara för kort, eller så har ingen cache skapats än."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Провайдер не повідомив про використання токенів кешу для цієї розмови. Можливо, модель або кінцева точка не підтримують кешування, стабільний префікс занадто короткий, або кеш ще не створено."
+          }
+        }
+      }
+    },
+    "This request": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This request"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本次请求"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本次請求"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本次請求"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本次請求"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このリクエスト"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 요청"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Anfrage"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette requête"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta solicitud"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questa richiesta"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este pedido"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Этот запрос"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا الطلب"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu istek"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dit verzoek"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta prośba"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yêu cầu này"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "คำขอนี้"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permintaan ini"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aquesta sol·licitud"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tento požadavek"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denne anmodning"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αυτό το αίτημα"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta solicitud"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tämä pyyntö"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette requête"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הבקשה הזו"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "यह अनुरोध"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ovaj zahtjev"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ez a kérés"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permintaan ini"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denne forespørselen"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este pedido"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Această cerere"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Táto požiadavka"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Den här förfrågan"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Цей запит"
+          }
+        }
+      }
+    },
+    "Token-weighted cache hit rate: %@ (%lld requests)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token-weighted cache hit rate: %1$@ (%2$lld requests)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按令牌加权的缓存命中率：%1$@（%2$lld 条请求）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按權杖加權的快取命中率：%1$@（%2$lld 條請求）"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按權杖加權的快取命中率：%1$@（%2$lld 條請求）"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按權杖加權的快取命中率：%1$@（%2$lld 筆請求）"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トークン加重キャッシュヒット率: %1$@ (%2$lld リクエスト)"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "토큰 가중 캐시 적중률: %1$@ (%2$lld회 요청)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokengewichtete Cache-Trefferquote: %1$@ (%2$lld Anfragen)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite du cache pondéré par jetons : %1$@ (%2$lld requêtes)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos de caché ponderada por tokens: %1$@ (%2$lld solicitudes)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Percentuale di riscontri nella cache ponderata con token: %1$@ (%2$lld richieste)"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa de acertos do cache ponderada por token: %1$@ (%2$lld solicitações)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Коэффициент попадания в кэш по токенам: %1$@ (%2$lld запросов)"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "معدل ضربات ذاكرة التخزين المؤقت المرجحة بالرمز المميز: %1$@ (%2$lld طلبات)"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeton ağırlıklı önbellek isabet oranı: %1$@ (%2$lld istekler)"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokengewogen cachetrefferpercentage: %1$@ (%2$lld verzoeken)"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Współczynnik trafień w pamięci podręcznej ważonej tokenem: %1$@ (żądania%2$lld)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tỷ lệ truy cập bộ nhớ đệm theo trọng số mã thông báo: %1$@ (%2$lld yêu cầu)"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อัตราการเข้าชมแคชแบบถ่วงน้ำหนักโทเค็น: %1$@ (%2$lld คำขอ)"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tingkat pencapaian cache berbobot token: %1$@ (%2$lld permintaan)"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa d'encerts de memòria cau ponderada per tokens: %1$@ (%2$lld sol·licituds)"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Míra zásahů mezipaměti vážená tokeny: %1$@ (%2$lld požadavků)"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token-vægtet cache-hitrate: %1$@ (%2$lld anmodninger)"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ποσοστό επιτυχιών προσωρινής μνήμης σταθμισμένο κατά διακριτικά: %1$@ (%2$lld αιτήματα)"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de aciertos de caché ponderada por tokens: %1$@ (%2$lld solicitudes)"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokeneilla painotettu välimuistin osumatarkkuus: %1$@ (%2$lld pyyntöä)"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux de réussite du cache pondéré par les jetons : %1$@ (%2$lld requêtes)"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שיעור פגיעות מטמון משוקלל אסימונים: %1$@ (%2$lld בקשות)"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "टोकन-भारित कैश हिट दर: %1$@ (%2$lld अनुरोध)"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopa pogodaka predmemorije ponderirana tokenima: %1$@ (%2$lld zahtjeva)"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokenekkel súlyozott gyorsítótár-találati arány: %1$@ (%2$lld kérés)"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kadar hit cache berwajaran token: %1$@ (%2$lld permintaan)"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokenvektet hurtigbuffer-treffrate: %1$@ (%2$lld forespørsler)"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxa de acertos de cache ponderada por tokens: %1$@ (%2$lld pedidos)"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rată de reușită cache ponderată cu tokenuri: %1$@ (%2$lld cereri)"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Miera zásahov vyrovnávacej pamäte vážená tokenmi: %1$@ (%2$lld požiadaviek)"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokenviktad cache-träffrekvens: %1$@ (%2$lld förfrågningar)"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відсоток влучань у кеш із вагою токенів: %1$@ (%2$lld запитів)"
+          }
+        }
+      }
+    },
+    "Total input tokens": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total input tokens"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入令牌总数"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入權杖總數"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入權杖總數"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入權杖總數"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力トークン合計"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "총 입력 토큰"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesamte Eingabe-Token"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total des jetons d’entrée"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total de tokens de entrada"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token di input totali"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total de tokens de entrada"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Общее количество входных токенов"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إجمالي رموز الإدخال"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toplam giriş jetonları"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totaal aantal invoertokens"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Łączna liczba tokenów wejściowych"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tổng số mã thông báo đầu vào"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "โทเค็นอินพุตทั้งหมด"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total token masukan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokens d'entrada totals"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Celkové vstupní tokeny"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Samlede input-tokens"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Συνολικά διακριτικά εισόδου"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokens de entrada totales"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Syötetokenit yhteensä"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jetons d'entrée totaux"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "סך אסימוני הקלט"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कुल इनपुट टोकन"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukupni ulazni tokeni"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teljes bemeneti tokenek"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jumlah token input"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totalt antall inndatatokens"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total de tokens de entrada"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total tokenuri de intrare"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Celkové vstupné tokeny"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totalt antal indatatokens"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Загальна кількість токенів входу"
+          }
+        }
+      }
+    },
+    "Waiting for the first assistant response with cache usage data.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for the first assistant response with cache usage data."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待第一条包含缓存用量数据的助手回复。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待第一條包含快取用量資料的助手回覆。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待第一條包含快取用量資料的助手回覆。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待第一筆包含快取用量資料的助手回覆。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャッシュ使用量データを含む最初のアシスタントの応答を待っています。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "캐시 사용량 데이터가 포함된 첫 어시스턴트 응답을 기다리는 중입니다."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warten auf die erste Assistentenantwort mit Cache-Nutzungsdaten."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En attente de la première réponse de l’assistant avec des données d’utilisation du cache."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esperando la primera respuesta del asistente con datos de uso de caché."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In attesa della prima risposta dell'assistente con i dati sull'utilizzo della cache."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aguardando a primeira resposta do assistente com dados de uso do cache."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ожидаем ответа первого помощника с данными об использовании кэша."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "في انتظار استجابة المساعد الأول ببيانات استخدام ذاكرة التخزين المؤقت."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önbellek kullanım verilerini içeren ilk asistanın yanıtı bekleniyor."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wachten op de eerste assistent-reactie met cachegebruiksgegevens."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oczekiwanie na pierwszą odpowiedź asystenta zawierającą dane o wykorzystaniu pamięci podręcznej."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chờ phản hồi của trợ lý đầu tiên với dữ liệu sử dụng bộ đệm."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "กำลังรอการตอบสนองของผู้ช่วยคนแรกพร้อมข้อมูลการใช้งานแคช"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menunggu respon asisten pertama dengan data penggunaan cache."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S'espera la primera resposta de l'assistent amb dades d'ús de memòria cau."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Čeká se na první odpověď asistenta s daty o využití mezipaměti."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Venter på assistentens første svar med cacheforbrugsdata."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αναμονή για την πρώτη απόκριση του βοηθού με δεδομένα χρήσης προσωρινής μνήμης."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esperando la primera respuesta del asistente con datos de uso de caché."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odotetaan avustajan ensimmäistä vastausta, jossa on välimuistin käyttötiedot."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En attente de la première réponse de l'assistant avec des données d'utilisation du cache."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ממתין לתגובת העוזר הראשונה עם נתוני שימוש במטמון."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कैश उपयोग डेटा के साथ सहायक की पहली प्रतिक्रिया की प्रतीक्षा हो रही है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Čeka se prvi odgovor asistenta s podacima o korištenju predmemorije."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Várakozás az asszisztens első válaszára gyorsítótár-használati adatokkal."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menunggu respons pembantu pertama dengan data penggunaan cache."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Venter på assistentens første svar med hurtigbufferbruksdata."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A aguardar a primeira resposta do assistente com dados de utilização de cache."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se așteaptă primul răspuns al asistentului cu date de utilizare a cache-ului."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Čaká sa na prvú odpoveď asistenta s údajmi o využití vyrovnávacej pamäte."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Väntar på assistentens första svar med cacheanvändningsdata."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очікування першої відповіді помічника з даними про використання кешу."
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

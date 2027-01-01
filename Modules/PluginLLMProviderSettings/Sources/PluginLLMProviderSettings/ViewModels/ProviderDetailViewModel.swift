@@ -24,6 +24,10 @@ final class ProviderDetailViewModel: ObservableObject {
     @Published private(set) var websiteURL: URL?
     @Published private(set) var isLocal: Bool
     @Published private(set) var models: [LLMModelInfo] = []
+    /// 用户自定义模型的 id 集合：决定哪一行可以删除、以及是否显示「自定义」标记。
+    @Published private(set) var userDefinedModelIDs: Set<String> = []
+    /// 最近一次模型写操作失败的原因（成功后清空）。
+    @Published private(set) var modelEditError: String?
     @Published private(set) var selectedModelID: String?
     @Published private(set) var downloadCapability: (any ModelDownloadCapability)?
     @Published private(set) var downloadViewModel: ProviderModelDownloadViewModel?
@@ -54,6 +58,7 @@ final class ProviderDetailViewModel: ObservableObject {
         isLocal = info?.isLocal ?? false
         // 优先读取动态模型池（远程型：availableModels；静态型：providerInfo.models）
         models = capability.availableModels(for: providerID)
+        userDefinedModelIDs = capability.userModelsEditor(for: providerID)?.userDefinedModelIDs ?? []
         selectedModelID = capability.selectedModelID
         downloadCapability = capability.makeModelDownloadCapability(for: providerID)
         isCustomProvider = capability.isCustomProvider(id: providerID)
@@ -68,6 +73,7 @@ final class ProviderDetailViewModel: ObservableObject {
             self.websiteURL = info?.websiteURL
             self.isLocal = info?.isLocal ?? false
             self.models = self.capability.availableModels(for: self.providerID)
+            self.userDefinedModelIDs = self.capability.userModelsEditor(for: self.providerID)?.userDefinedModelIDs ?? []
             // @Published 在 willSet 广播，此刻 store.configurations 仍是旧值；
             // 自定义身份要用广播带来的新配置判断，否则删除后仍标记为自定义。
             self.isCustomProvider = configurations.contains { $0.id == self.providerID }
@@ -78,6 +84,7 @@ final class ProviderDetailViewModel: ObservableObject {
             .sink { [weak self] _ in
                 guard let self else { return }
                 self.models = self.capability.availableModels(for: providerID)
+                self.userDefinedModelIDs = self.capability.userModelsEditor(for: providerID)?.userDefinedModelIDs ?? []
             }
         // 全局选中可能在别处变化（其他供应商、模型选择器、会话联动），
         // 「当前」标记必须跟着全局值走，不能停在初始化时的快照（issue #940）。
@@ -188,6 +195,75 @@ final class ProviderDetailViewModel: ObservableObject {
         capability.makeCustomProviderEditor(
             configuration: capability.customProviderConfiguration(id: providerID)
         )
+    }
+
+    // MARK: - 用户模型
+
+    /// 供应商是否开放用户自定义模型列表编辑。
+    ///
+    /// 只有遵守 `UserModelListProviding` 的供应商才有写入口；本地模型走下载流程，
+    /// 不在此列。
+    var canEditModels: Bool {
+        capability.userModelsEditor(for: providerID) != nil
+    }
+
+    func isUserDefinedModel(_ modelID: String) -> Bool {
+        userDefinedModelIDs.contains(modelID)
+    }
+
+    /// 新增模型，或按同 id 覆盖已有模型（含内置模型）。
+    ///
+    /// 成功后重读动态模型池并广播，模型选择器与设置页同步；失败时保留
+    /// `modelEditError` 并返回 `false`，调用方据此保持表单打开。
+    @discardableResult
+    func saveModel(_ model: LLMModelInfo) -> Bool {
+        guard let editor = capability.userModelsEditor(for: providerID) else { return false }
+        modelEditError = nil
+        do {
+            try editor.addUserModel(model)
+            didChangeUserModels()
+            return true
+        } catch {
+            modelEditError = error.localizedDescription
+            return false
+        }
+    }
+
+    /// 删除一个用户模型。
+    ///
+    /// 内置模型没有删除语义，只能编辑覆盖；调用方应先判断 `isUserDefinedModel`。
+    func removeModel(id modelID: String) {
+        guard let editor = capability.userModelsEditor(for: providerID),
+              userDefinedModelIDs.contains(modelID)
+        else {
+            return
+        }
+        modelEditError = nil
+        do {
+            try editor.removeUserModel(id: modelID)
+            didChangeUserModels()
+        } catch {
+            modelEditError = error.localizedDescription
+        }
+    }
+
+    /// 清空用户模型，回到供应商内置清单。
+    func resetModels() {
+        guard let editor = capability.userModelsEditor(for: providerID) else { return }
+        modelEditError = nil
+        do {
+            try editor.resetUserModels()
+            didChangeUserModels()
+        } catch {
+            modelEditError = error.localizedDescription
+        }
+    }
+
+    /// 写操作后同步本地快照，并广播给其他界面（模型选择器等）。
+    private func didChangeUserModels() {
+        userDefinedModelIDs = capability.userModelsEditor(for: providerID)?.userDefinedModelIDs ?? []
+        models = capability.availableModels(for: providerID)
+        capability.notifyModelsChanged(providerID: providerID)
     }
 
     // MARK: - Private

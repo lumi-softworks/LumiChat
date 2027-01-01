@@ -554,6 +554,11 @@ final class SendActionBarTestCapability: ConversationInputCapability {
         localModelWarningResult
     }
 
+    /// 上箭头历史导航的数据源（最新的在前）。
+    var history: [String] = []
+
+    func userMessageHistory() -> [String] { history }
+
     // MARK: - Input
 
     func clearInput() {

@@ -17,10 +17,28 @@ struct UserModelsEditorView: View {
 
     @State private var modelID = ""
     @State private var displayName = ""
-    @State private var contextWindow = ""
+    /// 上下文长度滑条的档位索引。
+    @State private var contextWindowStep = UserModelsEditorView.defaultContextWindowStepIndex
     @State private var supportsVision = false
     @State private var supportsTools = true
     @State private var showResetConfirmation = false
+
+    /// 上下文长度可选档位（token 数）。
+    ///
+    /// 取整数 K，让滑条读数与列表展示（`count / 1000` + "K"）保持一致；
+    /// 覆盖本地小模型到超长上下文模型。
+    private static let contextWindowSteps: [Int] = [
+        8_000, 16_000, 32_000, 64_000, 128_000, 200_000,
+        256_000, 512_000, 1_000_000, 2_000_000,
+    ]
+    /// 滑条默认档位：128K，最常用的上下文长度。
+    private static let defaultContextWindowStepIndex: Double = 4
+
+    private var selectedContextWindow: Int {
+        let lastIndex = Self.contextWindowSteps.count - 1
+        let index = min(max(Int(contextWindowStep.rounded()), 0), lastIndex)
+        return Self.contextWindowSteps[index]
+    }
 
     private var providerName: String {
         viewModel.providerInfo(id: providerID)?.displayName ?? providerID
@@ -86,10 +104,31 @@ struct UserModelsEditorView: View {
                     TextField(pluginLocalization.string("Display Name"), text: $displayName)
                 }
 
-                HStack(spacing: 8) {
-                    TextField(pluginLocalization.string("Context Window"), text: $contextWindow)
+                HStack(spacing: 10) {
+                    Text(pluginLocalization.string("Context Window"))
+                        .font(.appCaption)
+                        .foregroundColor(theme.textSecondary)
+
+                    Slider(
+                        value: $contextWindowStep,
+                        in: 0...Double(Self.contextWindowSteps.count - 1),
+                        step: 1
+                    )
+                    .tint(theme.primary)
+                    .accessibilityLabel(pluginLocalization.string("Context Window"))
+                    .accessibilityValue(formatContextWindow(selectedContextWindow))
+
+                    Text(formatContextWindow(selectedContextWindow))
+                        .font(.appCaption)
+                        .monospacedDigit()
+                        .foregroundColor(theme.textSecondary)
+                        .frame(width: 52, alignment: .trailing)
+                }
+
+                HStack(spacing: 12) {
                     Toggle(pluginLocalization.string("Supports Vision"), isOn: $supportsVision)
                     Toggle(pluginLocalization.string("Supports Tools"), isOn: $supportsTools)
+                    Spacer(minLength: 0)
                 }
 
                 HStack(spacing: 8) {
@@ -182,20 +221,19 @@ struct UserModelsEditorView: View {
         let id = modelID.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !id.isEmpty else { return }
         let name = displayName.trimmingCharacters(in: .whitespacesAndNewlines)
-        let window = Int(contextWindow.trimmingCharacters(in: .whitespacesAndNewlines))
         viewModel.addUserModel(
             providerID: providerID,
             model: LLMModelInfo(
                 id: id,
                 displayName: name.isEmpty ? nil : name,
-                contextWindowSize: window,
+                contextWindowSize: selectedContextWindow,
                 supportsVision: supportsVision,
                 supportsTools: supportsTools
             )
         )
         modelID = ""
         displayName = ""
-        contextWindow = ""
+        contextWindowStep = Self.defaultContextWindowStepIndex
         supportsVision = false
         supportsTools = true
     }

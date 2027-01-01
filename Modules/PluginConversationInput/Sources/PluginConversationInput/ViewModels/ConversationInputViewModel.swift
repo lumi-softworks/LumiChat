@@ -79,6 +79,13 @@ final class ConversationInputViewModel: ObservableObject, SuperLog {
     private var draftConversationID: UUID?
     private var conversationSwitchTask: Task<Void, Never>?
 
+    /// 上箭头历史导航的已发送内容（最新的在前）。进入导航时从能力层载入一次。
+    private var historyEntries: [String] = []
+    /// 历史导航当前停在第几条；`nil` 表示停在当前草稿。
+    private var historyIndex: Int?
+    /// 进入历史导航前的草稿文本，向下回到草稿时恢复。
+    private var stashedDraft = ""
+
     /// 待发送图片附件的位图解码缓存。
     ///
     /// 预览挂在输入框上方，输入框每次按键都会让本 ViewModel 发出失效广播，
@@ -208,6 +215,7 @@ final class ConversationInputViewModel: ObservableObject, SuperLog {
             self.chipRestoration = nil
             self.capability.clearInput()
             self.capability.clearAttachments()
+            self.resetHistoryNavigation()
             // 未消费的折叠块同样属于旧草稿：归属别的对话的块一律丢弃，
             // 切回原对话也不复活，避免 A 的代码选区插进 B 的输入框（#518）。
             // 只丢弃不匹配的条目：切换窗口内为新对话递交的块要保留。
@@ -229,6 +237,8 @@ final class ConversationInputViewModel: ObservableObject, SuperLog {
     ///   这里同步重算是刻意的冗余：Observer 随后会再算一次，结论相同、幂等
     ///   无副作用；换来的是按钮状态不再依赖异步通知的时序。
     func setText(_ value: String) {
+        // 手动编辑（含程序写入）退出历史导航：再按上箭头从最新一条重新开始。
+        resetHistoryNavigation()
         capability.text = value
         // 本地同步 `text` 与 `canSend`，避免界面滞后于用户输入一拍。
         //
@@ -316,6 +326,61 @@ final class ConversationInputViewModel: ObservableObject, SuperLog {
         // insertion point back to the left of the newly typed character.
         setCursorPositionInternal(value)
         capability.inputCursorPosition = value
+    }
+
+    // MARK: - 输入历史（上 / 下箭头）
+
+    /// 上箭头：调出更早一条已发送的用户消息。
+    ///
+    /// 第一次按先从能力层载入历史并暂存当前草稿；到最早一条后再按保持不动。
+    func recallPreviousInput() {
+        if historyIndex == nil {
+            let entries = capability.userMessageHistory()
+            guard !entries.isEmpty else { return }
+            historyEntries = entries
+            stashedDraft = text
+            historyIndex = 0
+        } else if let index = historyIndex, index + 1 < historyEntries.count {
+            historyIndex = index + 1
+        } else {
+            return
+        }
+        guard let index = historyIndex, historyEntries.indices.contains(index) else { return }
+        applyHistoryText(historyEntries[index])
+    }
+
+    /// 下箭头：回到更近一条历史；越过最新一条后恢复进入导航前的草稿。
+    func recallNextInput() {
+        guard let index = historyIndex else { return }
+        if index == 0 {
+            let draft = stashedDraft
+            resetHistoryNavigation()
+            applyHistoryText(draft)
+            return
+        }
+        historyIndex = index - 1
+        guard let next = historyIndex, historyEntries.indices.contains(next) else { return }
+        applyHistoryText(historyEntries[next])
+    }
+
+    /// 退出历史导航。用户手动编辑、发送成功或切换会话后调用。
+    private func resetHistoryNavigation() {
+        historyIndex = nil
+        historyEntries = []
+        stashedDraft = ""
+    }
+
+    /// 把一条历史（或暂存草稿）写进输入框。
+    ///
+    /// 与 ``setText(_:)`` 走同一套状态更新，但**不**重置导航状态——它们是导航
+    /// 本身发起的写入；光标放到末尾，方便接着编辑调出的那条输入。
+    private func applyHistoryText(_ value: String) {
+        capability.text = value
+        setTextInternal(value)
+        updateCanSend()
+        onTextWritten?(value)
+        capability.inputCursorPosition = value.count
+        setCursorPositionInternal(value.count)
     }
 
     // MARK: - 用户意图
@@ -642,6 +707,7 @@ final class ConversationInputViewModel: ObservableObject, SuperLog {
         guard capability.text == content else { return }
         capability.text = ""
         capability.collapsedBlocks = []
+        resetHistoryNavigation()
     }
 
     /// 清空错误提示。

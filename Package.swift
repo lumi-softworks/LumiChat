@@ -178,6 +178,7 @@ let package = Package(
                 .product(name: "ProviderLLMManager", package: "LumiProviderLLMManager"),
                 .product(name: "ProviderStorage", package: "LumiProviders"),
                 .product(name: "KitLLM", package: "LumiKitLLM"),
+                .product(name: "KitUserModels", package: "LumiKitUserModels"),
             ],
             path: "Modules/PluginLLMProviderSettings/Sources/PluginLLMProviderSettings",
             resources: [.process("../../Resources/Localizable.xcstrings")]
@@ -469,6 +470,14 @@ let package = Package(
             path: "Modules/PluginConversationInput/Tests/PluginConversationInputTests"
         ),
         .testTarget(
+            name: "PluginConversationSpeedTests",
+            dependencies: [
+                "PluginConversationSpeed",
+                .product(name: "ProviderMessage", package: "LumiProviderMessage"),
+            ],
+            path: "Modules/PluginConversationSpeed/Tests/PluginConversationSpeedTests"
+        ),
+        .testTarget(
             name: "PluginConversationStateTests",
             dependencies: [
                 "PluginConversationState",
@@ -529,6 +538,7 @@ let package = Package(
                 .product(name: "ProviderLLMManager", package: "LumiProviderLLMManager"),
                 .product(name: "ProviderStorage", package: "LumiProviders"),
                 .product(name: "KitLLM", package: "LumiKitLLM"),
+                .product(name: "KitUserModels", package: "LumiKitUserModels"),
             ],
             path: "Modules/PluginLLMProviderSettings/Tests/PluginLLMProviderSettingsTests"
         ),

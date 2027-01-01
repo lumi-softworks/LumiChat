@@ -5,7 +5,7 @@
 PluginModelSelector Model Selector 插件（KernelCore 体系），由旧版 `Plugins/ModelSelectorPlugin` （KernelLumi / LumiPlugin 架构）完美复刻而来。
 
 平台: macOS 14+, iOS 17+
-测试文件: 13 个，用例总数: 67
+测试文件: 14 个，用例总数: 70
 
 核心组件（源码目录）:
 - `Capabilities/`
@@ -43,6 +43,7 @@ PluginModelSelector Model Selector 插件（KernelCore 体系），由旧版 `Pl
 
 - **ModelDownloadStatusTests**（7 条）：由 `downloadingOnlyAppliesToActiveModel`、`pausedOnlyAppliesToActiveModel`、`failedOnlyAppliesToActiveModel` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **Pending download selection**（11 条）：由 `undownloadedModelRequestsConfirmation`、`failedModelRequestsConfirmation`、`downloadedModelSelectsImmediately` 等用例锁定；改动该模块时优先跑对应测试文件。
+- **模型速度统计**（3 条）：由 `loadsAndLooksUpSpeedStats`、`missingMessageManagerYieldsEmptyStats`、`speedWindowIsThirtyDays` 锁定——查询窗口固定为最近 30 天，按 `(providerID, modelName)` 精确匹配返回 token 加权平均速度供模型列表展示；未命中样本或未注入 `MessageManaging` 时快照为空且查询返回 `nil`，不显示速度标签也不崩溃。
 
 ## 测试用例清单
 
@@ -115,27 +116,30 @@ PluginModelSelector Model Selector 插件（KernelCore 体系），由旧版 `Pl
 | 65 | Pending download selection | 没有待确认项时确认是空操作 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `confirmWithoutPendingDoesNothing` |
 | 66 | Pending download selection | 确认文案带体积，缺体积时退回无体积版本 | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `pendingMessageReflectsKnownSize` |
 | 67 | Pending download selection | 下载确认相关词条在编译产物里都有译文 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `downloadConfirmationKeysAreTranslated` |
+| 68 | 模型速度统计 | 加载后按供应商与模型查询速度统计 | Stub 返回 alpha-model 的速度统计 | 调用 `loadModelSpeedStats` 后查询 `speedStat` | 命中项返回 42.5 tok/s 与 3 个样本，未命中项返回 nil | P1 | ✅ 已覆盖 | `loadsAndLooksUpSpeedStats` |
+| 69 | 模型速度统计 | messages 缺失时速度不可用且不崩溃 | 不注入 `MessageManaging` | 调用 `loadModelSpeedStats` 与 `speedStat` | 快照为空，查询返回 nil | P0 | ✅ 已覆盖 | `missingMessageManagerYieldsEmptyStats` |
+| 70 | 模型速度统计 | 速度查询窗口为最近 30 天 | — | 读取 `speedWindow` | 等于 30 天的秒数 | P1 | ✅ 已覆盖 | `speedWindowIsThirtyDays` |
 
-> 说明：全部 **67 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **70 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
-- P0: 已覆盖 8 / 8
-- P1: 已覆盖 56 / 56
+- P0: 已覆盖 9 / 9
+- P1: 已覆盖 58 / 58
 - P2: 已覆盖 3 / 3
-- **合计: 67 / 67**（仅表示清单场景，非源码覆盖率）
+- **合计: 70 / 70**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（8 条）
-- **P1**: 其余功能性用例（56 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（9 条）
+- **P1**: 其余功能性用例（58 条）
 - **P2**: 稳定常量、占位、文案、空集合等边界用例（3 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 67 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 70 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 - 本地化用例依赖 SwiftBuild 编译出的 `.xcstrings`，需确认 `en` 与四种中文变体 `.lproj` 均已产出
 
 ## 测试执行

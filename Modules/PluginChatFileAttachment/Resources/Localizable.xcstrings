@@ -1,254 +1,470 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Attach file" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Attach file"
+  "sourceLanguage": "en",
+  "strings": {
+    "Attach file": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attach file"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "附加文件"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "附加文件"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "附加文件"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "附加文件"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "附加文件"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "附加文件"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "附加文件"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "附加文件"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ファイルを添付"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファイルを添付"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "파일 첨부"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "파일 첨부"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Datei anhängen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datei anhängen"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Joindre un fichier"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Joindre un fichier"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Adjuntar archivo"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adjuntar archivo"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Allega file"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allega file"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anexar arquivo"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anexar arquivo"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Прикрепить файл"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прикрепить файл"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إرفاق الملف"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إرفاق الملف"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dosya ekle"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dosya ekle"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bestand bijvoegen"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestand bijvoegen"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Załącz plik"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Załącz plik"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đính kèm tập tin"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đính kèm tập tin"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แนบไฟล์"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แนบไฟล์"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lampirkan berkas"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lampirkan berkas"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adjunta un fitxer"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Připojit soubor"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vedhæft fil"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επισύναψη αρχείου"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adjuntar archivo"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liitä tiedosto"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Joindre un fichier"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "צרף קובץ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "फ़ाइल अटैच करें"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Priloži datoteku"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fájl csatolása"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lampirkan fail"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legg ved fil"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anexar ficheiro"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atașează fișier"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Priložiť súbor"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bifoga fil"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прикріпити файл"
           }
         }
       }
     },
-    "Chat File Attachment" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chat File Attachment"
+    "Chat File Attachment": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat File Attachment"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "聊天文件附件"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "聊天文件附件"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "聊天文件附件"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "聊天文件附件"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "聊天文件附件"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "聊天文件附件"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "聊天文件附件"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "聊天文件附件"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "チャットファイル添付"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チャットファイル添付"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "채팅 파일 첨부"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "채팅 파일 첨부"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chat-Dateianhang"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat-Dateianhang"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pièce jointe de discussion"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pièce jointe de discussion"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Adjunto de chat"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adjunto de chat"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "File di chat allegato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File di chat allegato"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anexo de arquivo de bate-papo"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anexo de arquivo de bate-papo"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Вложенный файл чата"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вложенный файл чата"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "مرفق ملف الدردشة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرفق ملف الدردشة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sohbet Dosyası Eki"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sohbet Dosyası Eki"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chatbestandsbijlage"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chatbestandsbijlage"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Załącznik pliku czatu"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Załącznik pliku czatu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tệp đính kèm tệp trò chuyện"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tệp đính kèm tệp trò chuyện"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไฟล์แนบแชท"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไฟล์แนบแชท"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lampiran File Obrolan"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lampiran File Obrolan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fitxer adjunt al xat"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Příloha chatu"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chatfilvedhæftning"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επισυναπτόμενο αρχείο συνομιλίας"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archivo adjunto del chat"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chatin tiedostoliite"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pièce jointe du clavardage"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "קובץ מצורף לצ'אט"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "चैट फ़ाइल अटैचमेंट"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privitak datoteke u razgovoru"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Csevegésfájl-melléklet"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lampiran Fail Sembang"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chatfilvedlegg"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anexo de ficheiro do chat"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atașament de fișier din chat"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Príloha chatu"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chattfilbilaga"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вкладення файлу в чаті"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

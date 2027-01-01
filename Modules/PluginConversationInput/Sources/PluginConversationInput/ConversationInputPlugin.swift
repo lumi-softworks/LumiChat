@@ -7,6 +7,7 @@ import ProviderConversationState
 import ProviderConversationInput
 import ProviderConversationInputBlock
 import ProviderLLMManager
+import ProviderMessage
 import ProviderMessageSender
 import LumiLoggingKit
 import SwiftUI
@@ -59,6 +60,8 @@ public final class ConversationInputPlugin: SuperPlugin, SuperLog {
         let editing = kernel.resolveProvider((any MessageEditingProviding).self)
         // LLM 管理也是可选依赖：缺失时跳过大模型发送确认。
         let llmManager = kernel.resolveProvider((any LLMManaging).self)
+        // 消息读取是可选依赖：缺失时上箭头历史导航没有数据源。
+        let messages = kernel.resolveProvider((any MessageManaging).self)
 
         // 组装层：Capability → ViewModel → Observer → View。
         let capability = ConversationInputCapabilityAdapter(
@@ -68,7 +71,8 @@ public final class ConversationInputPlugin: SuperPlugin, SuperLog {
             conversations: conversations,
             conversationState: conversationState,
             editing: editing,
-            llmManager: llmManager
+            llmManager: llmManager,
+            messages: messages
         )
         self.capability = capability
 

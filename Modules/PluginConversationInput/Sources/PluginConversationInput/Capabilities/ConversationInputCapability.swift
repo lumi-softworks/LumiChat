@@ -96,6 +96,13 @@ protocol ConversationInputCapability: AnyObject {
     /// 结束编辑会话，不改动时间线。
     func cancelEditing()
 
+    // MARK: - Input history
+
+    /// 当前会话已发送的用户消息正文，最新的在前。
+    ///
+    /// 上箭头历史导航的数据源；没有会话或没有历史时返回空数组。
+    func userMessageHistory() -> [String]
+
     // MARK: - Conversation / sending state
 
     var selectedConversationID: UUID? { get }
@@ -148,6 +155,9 @@ protocol ConversationInputCapability: AnyObject {
 }
 
 extension ConversationInputCapability {
+    /// 默认没有历史：未接线的实现（含既有测试替身）无需改动即可编译。
+    func userMessageHistory() -> [String] { [] }
+
     /// 默认不做大模型确认：未接入 LLM 管理能力的实现（含既有测试替身）
     /// 无需改动即可编译，行为与接入前一致。
     func localModelMemoryWarning(for conversationID: UUID?) -> LocalModelMemoryWarning? {
@@ -166,6 +176,8 @@ final class ConversationInputCapabilityAdapter: ConversationInputCapability {
     private let editing: (any MessageEditingProviding)?
     /// LLM 管理能力。可选依赖：缺失时跳过大模型确认，发送照常。
     private let llmManager: (any LLMManaging)?
+    /// 会话消息读取能力（上箭头历史导航的数据源）。可选依赖：缺失时没有历史。
+    private let messages: (any MessageManaging)?
     /// 草稿里的折叠块区间。草稿级状态，随正文一起清空。
     private var storedCollapsedBlocks: [CollapsedContentBlock] = []
     /// 草稿提交中标记。两条发送入口共用，见协议声明。
@@ -179,7 +191,8 @@ final class ConversationInputCapabilityAdapter: ConversationInputCapability {
         conversations: (any ConversationManaging)?,
         conversationState: (any ConversationStateProviding)?,
         editing: (any MessageEditingProviding)? = nil,
-        llmManager: (any LLMManaging)? = nil
+        llmManager: (any LLMManaging)? = nil,
+        messages: (any MessageManaging)? = nil
     ) {
         self.input = input
         self.blocks = blocks
@@ -188,6 +201,7 @@ final class ConversationInputCapabilityAdapter: ConversationInputCapability {
         self.conversationState = conversationState
         self.editing = editing
         self.llmManager = llmManager
+        self.messages = messages
     }
 
     // MARK: - Input
@@ -350,6 +364,25 @@ final class ConversationInputCapabilityAdapter: ConversationInputCapability {
     func cancelEditing() {
         guard let session = storedEditSession else { return }
         editing?.cancelEditing(in: session.draft.conversationID)
+    }
+
+    // MARK: - Input history
+
+    func userMessageHistory() -> [String] {
+        guard let messages, let conversationID = selectedConversationID else { return [] }
+        var seen = Set<String>()
+        var result: [String] = []
+        // 最新在前；同一正文只保留最近一次，避免连发相同内容时反复出现。
+        let ordered = messages.messages(for: conversationID)
+            .sorted { $0.createdAt < $1.createdAt }
+        for message in ordered.reversed() {
+            guard message.role == .user else { continue }
+            let content = message.content
+            guard !content.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { continue }
+            guard seen.insert(content).inserted else { continue }
+            result.append(content)
+        }
+        return result
     }
 
     // MARK: - Conversation / sending state
