@@ -203,10 +203,13 @@ struct ModelListItem: View {
     }
 
     /// 悬浮说明：解释统计口径，帮助用户理解「为什么是平均速度」。
+    ///
+    /// 样本数走占位符替换而不是 `String(format:)`：`%@` 会让 CoreFoundation
+    /// 把参数当对象指针解释，直接传 `Int` 会在渲染模型列表时野指针崩溃。
     private func speedTooltip(_ stat: ModelSpeedStat) -> String {
-        String(
-            format: pluginLocalization.string("Average generation speed over the last 30 days (token-weighted, %@ samples)"),
-            stat.sampleCount
+        ModelSpeedTooltipFormatter.text(
+            template: pluginLocalization.string("Average generation speed over the last 30 days (token-weighted, %@ samples)"),
+            sampleCount: stat.sampleCount
         )
     }
 
